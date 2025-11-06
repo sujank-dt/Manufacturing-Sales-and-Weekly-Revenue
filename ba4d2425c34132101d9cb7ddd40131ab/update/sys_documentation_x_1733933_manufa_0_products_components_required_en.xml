@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="components_required" label="Components Required" language="en" table="x_1733933_manufa_0_products">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>components_required</element>
+            <help/>
+            <hint/>
+            <label>Components Required</label>
+            <language>en</language>
+            <name>x_1733933_manufa_0_products</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:43:55</sys_created_on>
+            <sys_id>0c74b8adc34132101d9cb7ddd40131ea</sys_id>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>Components Required</sys_name>
+            <sys_package display_value="Manufacturing Sales &amp;amp; Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Manufacturing Sales &amp;amp; Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+            <sys_update_name>sys_documentation_x_1733933_manufa_0_products_components_required_en</sys_update_name>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:43:56</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

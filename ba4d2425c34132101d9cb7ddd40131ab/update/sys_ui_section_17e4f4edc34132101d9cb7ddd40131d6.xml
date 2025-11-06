@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="17e4f4edc34132101d9cb7ddd40131d6" sys_domain="global" table="x_1733933_manufa_0_customers" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:52:53</sys_created_on>
+            <sys_id>d376bc61c38132101d9cb7ddd40131ad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1733933_manufa_0_customers" sys_domain="global" view="Default view">17e4f4edc34132101d9cb7ddd40131d6</sys_ui_section>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:52:53</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>customer_name</element>
+            <position>1</position>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:52:53</sys_created_on>
+            <sys_id>5b76bc61c38132101d9cb7ddd40131ad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1733933_manufa_0_customers" sys_domain="global" view="Default view">17e4f4edc34132101d9cb7ddd40131d6</sys_ui_section>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:52:53</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>phone_no</element>
+            <position>2</position>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:52:53</sys_created_on>
+            <sys_id>df76bc61c38132101d9cb7ddd40131ad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1733933_manufa_0_customers" sys_domain="global" view="Default view">17e4f4edc34132101d9cb7ddd40131d6</sys_ui_section>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:52:53</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>address</element>
+            <position>3</position>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:52:53</sys_created_on>
+            <sys_id>5776bc61c38132101d9cb7ddd40131ae</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1733933_manufa_0_customers" sys_domain="global" view="Default view">17e4f4edc34132101d9cb7ddd40131d6</sys_ui_section>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:52:53</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>4</position>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:52:53</sys_created_on>
+            <sys_id>db76bc61c38132101d9cb7ddd40131ae</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1733933_manufa_0_customers" sys_domain="global" view="Default view">17e4f4edc34132101d9cb7ddd40131d6</sys_ui_section>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:52:53</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>spoc</element>
+            <position>5</position>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:52:53</sys_created_on>
+            <sys_id>5b76fc61c38132101d9cb7ddd4013112</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1733933_manufa_0_customers" sys_domain="global" view="Default view">17e4f4edc34132101d9cb7ddd40131d6</sys_ui_section>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:52:53</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>account_owner</element>
+            <position>6</position>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:52:53</sys_created_on>
+            <sys_id>df76fc61c38132101d9cb7ddd4013112</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1733933_manufa_0_customers" sys_domain="global" view="Default view">17e4f4edc34132101d9cb7ddd40131d6</sys_ui_section>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:52:53</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_1733933_manufa_0_customers</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:46:03</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>17e4f4edc34132101d9cb7ddd40131d6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1733933_manufa_0_customers</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Manufacturing Sales &amp;amp; Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Manufacturing Sales &amp;amp; Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+            <sys_update_name>sys_ui_section_17e4f4edc34132101d9cb7ddd40131d6</sys_update_name>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:46:03</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

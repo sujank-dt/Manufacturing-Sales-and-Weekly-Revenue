@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="ae43f8a1c30132101d9cb7ddd401315f" sys_domain="global" table="x_1733933_manufa_0_products" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:43:57</sys_created_on>
+            <sys_id>2874f8adc34132101d9cb7ddd4013189</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1733933_manufa_0_products" sys_domain="global" view="Default view">ae43f8a1c30132101d9cb7ddd401315f</sys_ui_section>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:43:57</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>product_name</element>
+            <position>1</position>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:43:57</sys_created_on>
+            <sys_id>ac74f8adc34132101d9cb7ddd4013189</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1733933_manufa_0_products" sys_domain="global" view="Default view">ae43f8a1c30132101d9cb7ddd401315f</sys_ui_section>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:43:57</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>cost_per_unit</element>
+            <position>2</position>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:43:57</sys_created_on>
+            <sys_id>2474f8adc34132101d9cb7ddd401318a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1733933_manufa_0_products" sys_domain="global" view="Default view">ae43f8a1c30132101d9cb7ddd401315f</sys_ui_section>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:43:57</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:43:57</sys_created_on>
+            <sys_id>a874f8adc34132101d9cb7ddd401318a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1733933_manufa_0_products" sys_domain="global" view="Default view">ae43f8a1c30132101d9cb7ddd401315f</sys_ui_section>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:43:57</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>required_time_for_manufacturing_in_days</element>
+            <position>4</position>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:43:57</sys_created_on>
+            <sys_id>2074f8adc34132101d9cb7ddd401318b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1733933_manufa_0_products" sys_domain="global" view="Default view">ae43f8a1c30132101d9cb7ddd401315f</sys_ui_section>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:43:57</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>components_required</element>
+            <position>5</position>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:43:57</sys_created_on>
+            <sys_id>a474f8adc34132101d9cb7ddd401318b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1733933_manufa_0_products" sys_domain="global" view="Default view">ae43f8a1c30132101d9cb7ddd401315f</sys_ui_section>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:43:57</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_1733933_manufa_0_products</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>tejas</sys_created_by>
+            <sys_created_on>2025-11-06 05:38:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ae43f8a1c30132101d9cb7ddd401315f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1733933_manufa_0_products</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Manufacturing Sales &amp;amp; Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Manufacturing Sales &amp;amp; Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+            <sys_update_name>sys_ui_section_ae43f8a1c30132101d9cb7ddd401315f</sys_update_name>
+            <sys_updated_by>tejas</sys_updated_by>
+            <sys_updated_on>2025-11-06 05:38:54</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

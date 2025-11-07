@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_design_topic">
+    <sys_cb_design_topic action="INSERT_OR_UPDATE">
+        <compiled_topic display_value="check_my_sales">f42bf521c34932101d9cb7ddd4013167</compiled_topic>
+        <design_definition>{"type":"FlowTopic","triggers":[{"type":"Trigger","name":"7cc30305161f4dd7bcd74817681f8e47","triggerType":"request","applicability":{"type":"Applicability","mode":"script","value":"true"},"id":"7cc30305161f4dd7bcd74817681f8e47"}],"goals":[{"name":"primary","trigger_id":"7cc30305161f4dd7bcd74817681f8e47","nodes":[{"type":"StartGoal","goal_id":"primary","greeting_msg":{"type":"String","mode":"string","value":""},"id":"cdd4781174e4452793cf47edb2b7e56b","name":"Start","expert_mode":false},{"type":"TerminateGoal","goal_id":"primary","confirmation_msg":{"type":"String","mode":"string","value":""},"id":"26822b0be1c14cc0990d2ae0f91d72a6","name":"End","expert_mode":false}],"edges":[{"type":"Edge","source_node_id":"cdd4781174e4452793cf47edb2b7e56b","target_node_id":"26822b0be1c14cc0990d2ae0f91d72a6","id":"a779ada9c4f5407fb42eb62f7feaa694"}],"id":"primary"}],"script_variables":[],"glide_variables":[{"type":"Reference","table":"sys_user","auto_select":false,"id":"current-user","name":"user","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false}],"applicability":{"type":"Applicability","mode":"script","value":"true"},"roles":["x_1733933_eps_te_0.user","x_1733933_manufa_0.admin"],"scope":"ba4d2425c34132101d9cb7ddd40131ab","domain":"global","topic_type":"STANDARD","channels":[],"dialog_acts_enabled":false,"id":"191b75edc30932101d9cb7ddd401311d","name":"check_my_sales","key_phrases":["check_my_sales"],"nlu_provider":"","nlu_model":"","nlu_model_label":"","nlu_intent":"","nlu_intent_label":"","flexible_conversation_switching":false,"autopilot_topic":false,"design_categories":[],"triggerable_by_notification":false,"description":"Allows user to view sales assigned to them in the app","model_type":"nlu_keyword","foundational":false,"modify_confirmation_enabled":false,"context_profiles":[],"title":"Check My Sales","library":false,"readOnly":false,"nluMapping":"[]"}</design_definition>
+        <design_topic_id>191b75edc30932101d9cb7ddd401311d</design_topic_id>
+        <graph>{
+  "graph_api_version": "1.0.82",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "cdd4781174e4452793cf47edb2b7e56b": {
+          "id": "cdd4781174e4452793cf47edb2b7e56b",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "26822b0be1c14cc0990d2ae0f91d72a6": {
+          "id": "26822b0be1c14cc0990d2ae0f91d72a6",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        }
+      },
+      "edges": [
+        {
+          "id": "a779ada9c4f5407fb42eb62f7feaa694",
+          "edgeType": "Edge",
+          "source": "cdd4781174e4452793cf47edb2b7e56b",
+          "target": "26822b0be1c14cc0990d2ae0f91d72a6",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    }
+  }
+}</graph>
+        <name>check_my_sales</name>
+        <sys_class_name>sys_cb_design_topic</sys_class_name>
+        <sys_created_by>likith</sys_created_by>
+        <sys_created_on>2025-11-06 10:52:49</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>812bf521c34932101d9cb7ddd4013194</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>FlowTopic</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_cb_design_topic_812bf521c34932101d9cb7ddd4013194</sys_update_name>
+        <sys_updated_by>likith</sys_updated_by>
+        <sys_updated_on>2025-11-06 10:52:49</sys_updated_on>
+        <type>FlowTopic</type>
+    </sys_cb_design_topic>
+</record_update>

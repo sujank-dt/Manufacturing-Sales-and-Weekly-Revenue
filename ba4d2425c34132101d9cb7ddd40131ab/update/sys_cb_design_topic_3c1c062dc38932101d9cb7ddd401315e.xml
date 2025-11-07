@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_design_topic">
+    <sys_cb_design_topic action="INSERT_OR_UPDATE">
+        <compiled_topic display_value="_PRVW__a3cff73316e14e0c9c113403fdcb2738">741c42e9c38932101d9cb7ddd40131b3</compiled_topic>
+        <design_definition>{"type":"FlowTopic","triggers":[{"type":"Trigger","name":"de29671a8ef54357b03002a02f7d42a4","triggerType":"request","applicability":{"type":"Applicability","mode":"script","value":"true"},"id":"de29671a8ef54357b03002a02f7d42a4"}],"goals":[{"name":"primary","trigger_id":"de29671a8ef54357b03002a02f7d42a4","nodes":[{"type":"StartGoal","goal_id":"primary","greeting_msg":{"type":"String","mode":"string","value":""},"id":"a5ab1fde60274e80acd11ade5325ef0b","name":"Start","expert_mode":false},{"type":"TerminateGoal","goal_id":"primary","confirmation_msg":{"type":"String","mode":"string","value":""},"id":"093e9239da4b439eb573a88f90f58457","name":"End","expert_mode":false},{"type":"TextOutputPrompt","value":[{"type":"String","mode":"string","value":"gs.getMessageLang(\"Hi — I can show your sales summary. Do you want Today, This week, or Custom dates?\", vaContext.getRequesterLang())"}],"request_feedback":true,"isCollapsible":true,"id":"3871c661d93545fc905609f25edef4b2","name":"Welcome Message","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"secure":false},{"type":"ChoiceInputPrompt","expression_mode":"simple","metadataScript":"","cardName":"","cardFields":[],"id":"d52a90a702544ad5bddc4b0ba422ebe5","name":"Task type","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"variable_id":"7228ab6abb3244d694959acd60716f4f","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Select what you need to know\", vaContext.getRequesterLang())"},"request_feedback":false,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"description":""}],"edges":[{"type":"Edge","source_node_id":"a5ab1fde60274e80acd11ade5325ef0b","target_node_id":"3871c661d93545fc905609f25edef4b2","id":"3a7e0d8115e44bc69d29651847c1bfeb"},{"type":"Edge","source_node_id":"3871c661d93545fc905609f25edef4b2","target_node_id":"d52a90a702544ad5bddc4b0ba422ebe5","id":"383e6f0bada24240a0e11f907cc1322a"},{"type":"Edge","source_node_id":"d52a90a702544ad5bddc4b0ba422ebe5","target_node_id":"093e9239da4b439eb573a88f90f58457","id":"c4902b64000a452a944e939580e99f00"}],"id":"primary"}],"script_variables":[{"type":"String","name":"LiveAgent_application","value":{"type":"String","mode":"string"},"list":false,"id":"abf07c1cba5f4c17adc9916250217c1b","formatType":"text","secure":false,"sensitive":false,"aiInput":false}],"glide_variables":[{"type":"Reference","table":"sys_user","auto_select":false,"id":"current-user","name":"user","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"Choice","choices":[{"name":"today","element":"today"},{"name":"this week","element":"this week"}],"id":"7228ab6abb3244d694959acd60716f4f","name":"task_type","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false,"label":"Task Type"}],"applicability":{"type":"Applicability","mode":"script","value":"true"},"roles":["x_1733933_manufa_0.admin","x_1733933_manufa_0.user"],"scope":"ba4d2425c34132101d9cb7ddd40131ab","domain":"global","topic_type":"STANDARD","channels":[],"dialog_acts_enabled":true,"id":"eb1a8629c38932101d9cb7ddd401312c","name":"_PRVW__a3cff73316e14e0c9c113403fdcb2738","key_phrases":["check_sales_summary"],"nlu_provider":"","nlu_model":"","nlu_model_label":"","nlu_intent":"","nlu_intent_label":"","flexible_conversation_switching":false,"autopilot_topic":false,"design_categories":[],"triggerable_by_notification":false,"description":"Allows admin to check weekly revenue and user sales summary","model_type":"nlu_keyword","foundational":false,"modify_confirmation_enabled":true,"context_profiles":[],"title":"Check Sales Summary","library":false,"csTopicId":"997b42e9c38932101d9cb7ddd401312c","readOnly":false,"nluMapping":"[]"}</design_definition>
+        <design_topic_id>eb1a8629c38932101d9cb7ddd401312c</design_topic_id>
+        <graph>{
+  "graph_api_version": "1.0.82",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "a5ab1fde60274e80acd11ade5325ef0b": {
+          "id": "a5ab1fde60274e80acd11ade5325ef0b",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "093e9239da4b439eb573a88f90f58457": {
+          "id": "093e9239da4b439eb573a88f90f58457",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "3871c661d93545fc905609f25edef4b2": {
+          "id": "3871c661d93545fc905609f25edef4b2",
+          "stepType": "TextOutput",
+          "name": "Welcome Message",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Hi — I can show your sales summary. Do you want Today, This week, or Custom dates?"
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "43d85fbe454f4836b12aa261d5734b89"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "d52a90a702544ad5bddc4b0ba422ebe5": {
+          "name": "Task type",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Select what you need to know"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "variableId": "7228ab6abb3244d694959acd60716f4f",
+          "detailDescription": "",
+          "id": "d52a90a702544ad5bddc4b0ba422ebe5",
+          "stepType": "ChoicePrompt",
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false
+        }
+      },
+      "edges": [
+        {
+          "id": "3a7e0d8115e44bc69d29651847c1bfeb",
+          "edgeType": "Edge",
+          "source": "a5ab1fde60274e80acd11ade5325ef0b",
+          "target": "3871c661d93545fc905609f25edef4b2",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "383e6f0bada24240a0e11f907cc1322a",
+          "edgeType": "Edge",
+          "source": "3871c661d93545fc905609f25edef4b2",
+          "target": "d52a90a702544ad5bddc4b0ba422ebe5",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "c4902b64000a452a944e939580e99f00",
+          "edgeType": "Edge",
+          "source": "d52a90a702544ad5bddc4b0ba422ebe5",
+          "target": "093e9239da4b439eb573a88f90f58457",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "abf07c1cba5f4c17adc9916250217c1b": {
+      "id": "abf07c1cba5f4c17adc9916250217c1b",
+      "name": "LiveAgent_application",
+      "value": {
+        "mode": "simple",
+        "value": null
+      },
+      "varType": "script",
+      "category": "vaVars"
+    },
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "7228ab6abb3244d694959acd60716f4f": {
+      "id": "7228ab6abb3244d694959acd60716f4f",
+      "name": "task_type",
+      "label": "Task Type",
+      "varType": "choice",
+      "choices": [
+        {
+          "label": "today",
+          "value": "today"
+        },
+        {
+          "label": "this week",
+          "value": "this week"
+        }
+      ],
+      "category": "vaInputs",
+      "nodeId": "d52a90a702544ad5bddc4b0ba422ebe5",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <name>_PRVW__a3cff73316e14e0c9c113403fdcb2738</name>
+        <sys_class_name>sys_cb_design_topic</sys_class_name>
+        <sys_created_by>likith</sys_created_by>
+        <sys_created_on>2025-11-06 12:06:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>3c1c062dc38932101d9cb7ddd401315e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>FlowTopic</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_cb_design_topic_3c1c062dc38932101d9cb7ddd401315e</sys_update_name>
+        <sys_updated_by>likith</sys_updated_by>
+        <sys_updated_on>2025-11-06 12:06:48</sys_updated_on>
+        <type>FlowTopic</type>
+    </sys_cb_design_topic>
+</record_update>

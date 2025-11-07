@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1733933_manufa_0.Weekly Report Include.</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>Weekly Report Include.</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[(function executeWeeklyRevenueJob() {
+    try {
+        var today = new GlideDateTime();
+        var currentDay = today.getDayOfWeek(); // 1=Sunday, 2=Monday ... 7=Saturday
+ 
+        // --- Calculate the current week's Monday (start) and Saturday (end) ---
+        var gdtWeekStart = new GlideDateTime(today);
+        var gdtWeekEnd = new GlideDateTime(today);
+ 
+        // Move back to Monday
+        var daysToMonday = (currentDay == 1) ? 6 : (currentDay - 2);
+        gdtWeekStart.addDaysUTC(-daysToMonday);
+        gdtWeekStart.setDisplayValue(gdtWeekStart.getLocalDate().getDisplayValue() + " 00:00:00");
+ 
+        // Move forward to Saturday
+        var daysToSaturday = (currentDay == 7) ? 0 : (7 - currentDay);
+        gdtWeekEnd.addDaysUTC(daysToSaturday - 1); // Adjust because Sunday=1 in SN
+        gdtWeekEnd.setDisplayValue(gdtWeekEnd.getLocalDate().getDisplayValue() + " 23:59:59");
+ 
+        gs.info("Weekly Financial Job: Week Start = " + gdtWeekStart + ", Week End = " + gdtWeekEnd);
+ 
+        // --- Check if a weekly financial record already exists for this week ---
+        var finGR = new GlideRecord('x_1733933_manufa_0_weekly_financial_reports');
+        finGR.addQuery('week_start', gdtWeekStart);
+        finGR.addQuery('week_end', gdtWeekEnd);
+        finGR.query();
+ 
+        var weeklyRecordExists = finGR.next();
+ 
+        // --- Calculate total sales and total revenue for this week ---
+        var salesGR = new GlideAggregate('x_1733933_manufa_0_sales');
+        salesGR.addAggregate('COUNT');
+        salesGR.addAggregate('SUM', 'total_amount');
+        salesGR.addQuery('sale_date', '>=', gdtWeekStart);
+        salesGR.addQuery('sale_date', '<=', gdtWeekEnd);
+        salesGR.query();
+ 
+        var totalSales = 0;
+        var totalRevenue = 0;
+ 
+        if (salesGR.next()) {
+            totalSales = salesGR.getAggregate('COUNT');
+            totalRevenue = salesGR.getAggregate('SUM', 'total_amount');
+        }
+ 
+        // --- Create or Update the weekly record ---
+        if (weeklyRecordExists) {
+            finGR.total_sales_count = totalSales;
+            finGR.total_revenue = totalRevenue;
+            finGR.update();
+            gs.info("Updated existing weekly financial record for week starting " + gdtWeekStart);
+        } else {
+            var newFin = new GlideRecord('x_1733933_manufa_0_weekly_financial_reports');
+            newFin.initialize();
+            newFin.week_start = gdtWeekStart;
+            newFin.week_end = gdtWeekEnd;
+            newFin.total_sales_count = totalSales;
+            newFin.total_revenue = totalRevenue;
+            newFin.insert();
+            gs.info("Created new weekly financial record for week starting " + gdtWeekStart);
+        }
+ 
+    } catch (ex) {
+        gs.error("Error in Weekly Financial Job: " + ex.message);
+    }
+})();]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-06 11:02:36</sys_created_on>
+        <sys_id>644d7525c34932101d9cb7ddd401310f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Weekly Report Include.</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_script_include_644d7525c34932101d9cb7ddd401310f</sys_update_name>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-06 11:02:36</sys_updated_on>
+    </sys_script_include>
+</record_update>

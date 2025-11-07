@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>false</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1733933_manufa_0_sales</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Creates Weekly revenue records</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+    try {
+        // Validate that current and sale_date exist
+        if (!current || !current.sale_date) {
+            gs.warn("Weekly Revenue BR: Skipped because sale_date is missing.");
+            return;
+        }
+
+        var saleDate = new GlideDateTime(current.sale_date);
+        if (!saleDate.isValid()) {
+            gs.warn("Weekly Revenue BR: Invalid sale_date value for record " + current.getDisplayValue('number'));
+            return;
+        }
+
+        // --- Determine Monday–Saturday range for this sale ---
+        var dayOfWeek = saleDate.getDayOfWeek(); // Sunday=1, Monday=2 ... Saturday=7
+
+        var gdtWeekStart = new GlideDateTime(saleDate);
+        var daysToMonday = (dayOfWeek == 1) ? 6 : (dayOfWeek - 2);
+        gdtWeekStart.addDaysUTC(-daysToMonday);
+        gdtWeekStart.setDisplayValue(gdtWeekStart.getLocalDate().getDisplayValue() + " 00:00:00");
+
+        var gdtWeekEnd = new GlideDateTime(gdtWeekStart);
+        gdtWeekEnd.addDaysUTC(5); // Monday + 5 = Saturday
+        gdtWeekEnd.setDisplayValue(gdtWeekEnd.getLocalDate().getDisplayValue() + " 23:59:59");
+
+        // --- Check if weekly record already exists ---
+        var finGR = new GlideRecord('x_1733933_manufa_0_weekly_financial_reports');
+        finGR.addQuery('week_start', gdtWeekStart);
+        finGR.addQuery('week_end', gdtWeekEnd);
+        finGR.query();
+
+        var saleAmount = parseFloat(current.total_amount || 0);
+
+        if (finGR.next()) {
+            // Update existing weekly record
+            finGR.total_sales_count = parseInt(finGR.total_sales_count || 0) + 1;
+            finGR.total_revenue = parseFloat(finGR.total_revenue || 0) + saleAmount;
+            finGR.update();
+            gs.info("Weekly Revenue BR: Updated weekly record for " + gdtWeekStart.getDate());
+        } else {
+            // Create new weekly record
+            var newFin = new GlideRecord('x_1733933_manufa_0_weekly_financial_reports');
+            newFin.initialize();
+            newFin.week_start = gdtWeekStart;
+            newFin.week_end = gdtWeekEnd;
+            newFin.total_sales_count = 1;
+            newFin.total_revenue = saleAmount;
+            newFin.insert();
+            gs.info("Weekly Revenue BR: Created new weekly record for " + gdtWeekStart.getDate());
+        }
+
+    } catch (ex) {
+        gs.error("Error in Weekly Revenue Business Rule: " + ex.message);
+    }
+})(current, previous);
+]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-06 11:15:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>68def9a5c34932101d9cb7ddd401310b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Creates Weekly revenue records</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_script_68def9a5c34932101d9cb7ddd401310b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-06 11:29:32</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=68def9a5c34932101d9cb7ddd401310b"/>
+</record_update>

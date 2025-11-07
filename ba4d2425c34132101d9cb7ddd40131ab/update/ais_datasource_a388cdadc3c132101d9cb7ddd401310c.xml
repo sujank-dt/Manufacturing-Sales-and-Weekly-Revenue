@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource">
+    <ais_datasource action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <conflict>false</conflict>
+        <filter/>
+        <force_late_binding>false</force_late_binding>
+        <name>Weekly Financial Reports Table</name>
+        <retention_policy/>
+        <source>x_1733933_manufa_0_weekly_financial_reports</source>
+        <sys_class_name>ais_datasource</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-06 07:11:49</sys_created_on>
+        <sys_id>a388cdadc3c132101d9cb7ddd401310c</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Weekly Financial Reports Table</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>ais_datasource_a388cdadc3c132101d9cb7ddd401310c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-07 10:41:30</sys_updated_on>
+        <type>internal</type>
+    </ais_datasource>
+</record_update>

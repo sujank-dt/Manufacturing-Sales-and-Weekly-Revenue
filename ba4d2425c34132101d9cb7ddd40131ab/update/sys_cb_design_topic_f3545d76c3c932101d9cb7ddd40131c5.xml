@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_design_topic">
+    <sys_cb_design_topic action="INSERT_OR_UPDATE">
+        <compiled_topic display_value="_PRVW__bd909f6c41874dc3ac1424455a617789">77545d76c3c932101d9cb7ddd40131c2</compiled_topic>
+        <design_definition>{"type":"FlowTopic","triggers":[{"type":"Trigger","name":"b1a4d28187c14861a07386e6ed0fd5d9","triggerType":"request","applicability":{"type":"Applicability","mode":"script","value":"true"},"id":"b1a4d28187c14861a07386e6ed0fd5d9"}],"goals":[{"name":"primary","trigger_id":"b1a4d28187c14861a07386e6ed0fd5d9","nodes":[{"type":"StartGoal","goal_id":"primary","greeting_msg":{"type":"String","mode":"string","value":""},"id":"c46cbd2b8deb4a3e8b333cb51fec6978","name":"Start","expert_mode":false},{"type":"TerminateGoal","goal_id":"primary","confirmation_msg":{"type":"String","mode":"string","value":""},"id":"b7e7a1968e93419e8758affbba42fbf6","name":"End","expert_mode":false},{"type":"InputPrompt","variable_id":"8a0e422d2ce94056879aede0ea33c3d9","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Do you want me to display all the Weekly revenue records?\", vaContext.getRequesterLang())"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"request_feedback":false,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"metadataScript":"","cardName":"","cardFields":[],"id":"94b3d08b066e4896b19042f564eabe6e","name":"Weekly Revenue","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"description":""},{"type":"TerminateGoal","goal_id":"primary","id":"af8fa3206c6e4266bce755604bad667d","name":"ImplicitEnd__951204b37fb649da9903eef05d80f2c7","expert_mode":false},{"type":"Decision","name":"Decision","branches":[{"type":"Branch","label":"true","expression":{"type":"Applicability","mode":"query","value":"weekly_revenue=true"},"id":"353a95a6856d42559459cf0bcfe0fe25","name":"true","expert_mode":false},{"type":"Branch","label":"false","expression":{"type":"Applicability","mode":"query","value":"weekly_revenue=false"},"id":"18c6d7c9c8c5489a9394c0dc01696161","name":"false","expert_mode":false}],"id":"ad34fbe7ed994edb99e6c2ec091923d7","goal_id":"primary","expert_mode":false}],"edges":[{"type":"Edge","source_node_id":"ad34fbe7ed994edb99e6c2ec091923d7","target_node_id":"b7e7a1968e93419e8758affbba42fbf6","branch_id":"353a95a6856d42559459cf0bcfe0fe25","id":"7673411f4ae44ef2b085bd897be8a061","name":"353a95a6856d42559459cf0bcfe0fe25"},{"type":"Edge","source_node_id":"ad34fbe7ed994edb99e6c2ec091923d7","target_node_id":"af8fa3206c6e4266bce755604bad667d","branch_id":"18c6d7c9c8c5489a9394c0dc01696161","id":"d1ca178a7b13473eb0fbb0ca8a2d564c","name":"18c6d7c9c8c5489a9394c0dc01696161"},{"type":"Edge","source_node_id":"c46cbd2b8deb4a3e8b333cb51fec6978","target_node_id":"94b3d08b066e4896b19042f564eabe6e","id":"86ed07aeef9d4b06b108495208ca372b"},{"type":"Edge","source_node_id":"94b3d08b066e4896b19042f564eabe6e","target_node_id":"ad34fbe7ed994edb99e6c2ec091923d7","id":"ccc175f12113447eac7d69995fadb9c4"}],"id":"primary"}],"script_variables":[],"glide_variables":[{"type":"Reference","table":"sys_user","auto_select":false,"id":"current-user","name":"user","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"True/False","id":"8a0e422d2ce94056879aede0ea33c3d9","name":"weekly_revenue","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false}],"applicability":{"type":"Applicability","mode":"script","value":"true"},"roles":[],"scope":"ba4d2425c34132101d9cb7ddd40131ab","domain":"global","topic_type":"STANDARD","channels":[],"dialog_acts_enabled":false,"id":"65a21db2c3c932101d9cb7ddd40131da","name":"_PRVW__bd909f6c41874dc3ac1424455a617789","key_phrases":["Weekly Revenue"],"nlu_provider":"","nlu_model":"","nlu_model_label":"","nlu_intent":"","nlu_intent_label":"","flexible_conversation_switching":false,"autopilot_topic":false,"design_categories":[],"triggerable_by_notification":false,"description":"Displays all the Weekly revenue records","model_type":"nlu_keyword","foundational":false,"modify_confirmation_enabled":false,"context_profiles":[],"title":"Weekly Revenue","library":false,"csTopicId":"66541d76c3c932101d9cb7ddd40131a6","readOnly":false,"nluMapping":"[]"}</design_definition>
+        <design_topic_id>65a21db2c3c932101d9cb7ddd40131da</design_topic_id>
+        <graph>{
+  "graph_api_version": "1.0.82",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "c46cbd2b8deb4a3e8b333cb51fec6978": {
+          "id": "c46cbd2b8deb4a3e8b333cb51fec6978",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "b7e7a1968e93419e8758affbba42fbf6": {
+          "id": "b7e7a1968e93419e8758affbba42fbf6",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "94b3d08b066e4896b19042f564eabe6e": {
+          "id": "94b3d08b066e4896b19042f564eabe6e",
+          "stepType": "BooleanPrompt",
+          "name": "Weekly Revenue",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Do you want me to display all the Weekly revenue records?"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "8a0e422d2ce94056879aede0ea33c3d9",
+          "detailDescription": ""
+        },
+        "af8fa3206c6e4266bce755604bad667d": {
+          "id": "af8fa3206c6e4266bce755604bad667d",
+          "stepType": "ImplicitEnd"
+        },
+        "ad34fbe7ed994edb99e6c2ec091923d7": {
+          "id": "ad34fbe7ed994edb99e6c2ec091923d7",
+          "stepType": "Decision",
+          "name": "Decision"
+        }
+      },
+      "edges": [
+        {
+          "id": "7673411f4ae44ef2b085bd897be8a061",
+          "edgeType": "Branch",
+          "source": "ad34fbe7ed994edb99e6c2ec091923d7",
+          "target": "b7e7a1968e93419e8758affbba42fbf6",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.weekly_revenue=true",
+            "mode": "query"
+          },
+          "label": "true"
+        },
+        {
+          "id": "d1ca178a7b13473eb0fbb0ca8a2d564c",
+          "edgeType": "Branch",
+          "source": "ad34fbe7ed994edb99e6c2ec091923d7",
+          "target": "af8fa3206c6e4266bce755604bad667d",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.weekly_revenue=false",
+            "mode": "query"
+          },
+          "label": "false"
+        },
+        {
+          "id": "86ed07aeef9d4b06b108495208ca372b",
+          "edgeType": "Edge",
+          "source": "c46cbd2b8deb4a3e8b333cb51fec6978",
+          "target": "94b3d08b066e4896b19042f564eabe6e",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "ccc175f12113447eac7d69995fadb9c4",
+          "edgeType": "Edge",
+          "source": "94b3d08b066e4896b19042f564eabe6e",
+          "target": "ad34fbe7ed994edb99e6c2ec091923d7",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "8a0e422d2ce94056879aede0ea33c3d9": {
+      "id": "8a0e422d2ce94056879aede0ea33c3d9",
+      "name": "weekly_revenue",
+      "label": "Weekly Revenue",
+      "varType": "boolean",
+      "secure": false,
+      "category": "vaInputs",
+      "nodeId": "94b3d08b066e4896b19042f564eabe6e",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <name>_PRVW__bd909f6c41874dc3ac1424455a617789</name>
+        <sys_class_name>sys_cb_design_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-10 05:15:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>f3545d76c3c932101d9cb7ddd40131c5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>FlowTopic</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_cb_design_topic_f3545d76c3c932101d9cb7ddd40131c5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-10 05:15:51</sys_updated_on>
+        <type>FlowTopic</type>
+    </sys_cb_design_topic>
+</record_update>

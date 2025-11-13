@@ -1,0 +1,688 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_design_topic">
+    <sys_cb_design_topic action="INSERT_OR_UPDATE">
+        <compiled_topic display_value="_PRVW__f7a81e18cc3441cdad61fd752ea5d0d4">f602713ac38d32101d9cb7ddd401310e</compiled_topic>
+        <design_definition>{"type":"FlowTopic","triggers":[{"type":"Trigger","name":"1c2bf6729a1244c3b360c7d5194122f2","triggerType":"request","applicability":{"type":"Applicability","mode":"script","value":"true"},"id":"1c2bf6729a1244c3b360c7d5194122f2"}],"goals":[{"name":"primary","trigger_id":"1c2bf6729a1244c3b360c7d5194122f2","nodes":[{"type":"StartGoal","goal_id":"primary","greeting_msg":{"type":"String","mode":"string","value":""},"id":"8627512e16634f188529be7e0094b073","name":"Start","expert_mode":false},{"type":"TerminateGoal","goal_id":"primary","confirmation_msg":{"type":"String","mode":"string","value":""},"id":"fcb22b8ecea04f2abb3a9901b12bdb6d","name":"End","expert_mode":false},{"type":"InputPrompt","variable_id":"fd27d4f0971c47ccb679a19b578db2a4","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Do you want me to create Sales Record?\", vaContext.getRequesterLang())"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"request_feedback":false,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"metadataScript":"","cardName":"","cardFields":[],"id":"d92b64cd02c442c89e055b696342bb6c","name":"Create Sales Record","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"description":""},{"type":"TerminateGoal","goal_id":"primary","id":"a6dbbbadaf3e46609d746ecfd0e809a8","name":"ImplicitEnd__84f269585e0948acb6834ebc343c1bc0","expert_mode":false},{"type":"Decision","name":"Decision","branches":[{"type":"Branch","label":"false","expression":{"type":"Applicability","mode":"query","value":"create_sales_record=false"},"id":"e31275097bc34a518a7d3f29c9d3e155","name":"false","expert_mode":false},{"type":"Branch","label":"true","expression":{"type":"Applicability","mode":"query","value":"create_sales_record=true"},"id":"e09c2c4ddef14ff89efa2a358034b4c2","name":"true","expert_mode":false}],"id":"0b87df810a5941fdb649ddceee2ccf3f","goal_id":"primary","expert_mode":false},{"type":"CRUDAction","mode":"create","query":"product={{vaInputs.product}}^customer={{vaInputs.customer}}^quantity={{vaInputs.quantity}}^total_amount=^sold_by={{vaInputs.user.sys_id}}^sale_date={{vaInputs.sale_date}}","variable_id":"feacde00382c4104abe4176c081375cf","id":"6aa06cce1d7c423f85d8d3db7188eff9","name":"Create Sales New Record","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"attachments":[{"type":"String","mode":"string","value":""}]},{"type":"TextOutputPrompt","value":[{"type":"String","mode":"string","value":"gs.getMessageLang(\"Matte en aryake illi\", vaContext.getRequesterLang())"}],"request_feedback":true,"isCollapsible":true,"id":"412d1f0c1be14708bf1ab5ef4b094cd0","name":"Dhank You","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"secure":false},{"type":"TextOutputPrompt","value":[{"type":"String","mode":"string","value":"gs.getMessageLang(\"Record Created Successfully\", vaContext.getRequesterLang())"}],"request_feedback":true,"isCollapsible":true,"id":"02b17b5d5de945f9813e6eefc8fb913c","name":"Confirmation","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"secure":false},{"type":"ReferenceChoiceInputPrompt","mode":"glide_record","id":"d367caac64cb4807bea4a8dadf1e8a83","name":"Product","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"variable_id":"39997811901d4cb581fff05139030494","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Please select your product\", vaContext.getRequesterLang())"},"request_feedback":false,"skippable":{"type":"Applicability","mode":"script","value":"false"},"metadataScript":"","cardName":"","cardFields":[],"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"expression_mode":"simple","no_options_found_message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"No Records\", vaContext.getRequesterLang())"},"condition":{"type":"Condition","mode":"glide_query","value":"product_nameISNOTEMPTY"},"description":""},{"type":"InputPrompt","variable_id":"9a216af45d6940738ec28e16f619ee72","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Enter the quantity of the product?\", vaContext.getRequesterLang())"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"request_feedback":true,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"metadataScript":"","cardName":"","cardFields":[],"id":"2dbb30f000974f3183a8db5c21afa33d","name":"Quantity","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"formatType":"Text","validationScript":"","description":""},{"type":"ReferenceChoiceInputPrompt","mode":"glide_record","id":"73607faf0ad9435fb4f065e0e4ebe0ba","name":"Customer","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"variable_id":"62b190b5c6724fbd949a3c286bd48503","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Select the customer for whom are you selling the product to:-\", vaContext.getRequesterLang())"},"request_feedback":false,"skippable":{"type":"Applicability","mode":"script","value":"false"},"metadataScript":"","cardName":"","cardFields":[],"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"expression_mode":"simple","no_options_found_message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"There are no customers\", vaContext.getRequesterLang())"},"condition":{"type":"Condition","mode":"glide_query","value":"customer_nameISNOTEMPTY"},"description":""},{"type":"InputPrompt","variable_id":"9d90120c6f184cddbe0c4f39036f171c","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Enter the Sale date here:-\", vaContext.getRequesterLang())"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"request_feedback":false,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"metadataScript":"","cardName":"","cardFields":[],"id":"861dc82dcf0440df9b590691f7a9525f","name":"Sale Date","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"description":""}],"edges":[{"type":"Edge","source_node_id":"0b87df810a5941fdb649ddceee2ccf3f","target_node_id":"412d1f0c1be14708bf1ab5ef4b094cd0","branch_id":"e31275097bc34a518a7d3f29c9d3e155","id":"559217fab0434761aa6dd181c2d5b912","name":"e31275097bc34a518a7d3f29c9d3e155"},{"type":"Edge","source_node_id":"8627512e16634f188529be7e0094b073","target_node_id":"d92b64cd02c442c89e055b696342bb6c","id":"375eb9402f0c4442b76f9b1c72667728"},{"type":"Edge","source_node_id":"d92b64cd02c442c89e055b696342bb6c","target_node_id":"0b87df810a5941fdb649ddceee2ccf3f","id":"66c9292635a241eeb925c7bdb90e888f"},{"type":"Edge","source_node_id":"412d1f0c1be14708bf1ab5ef4b094cd0","target_node_id":"a6dbbbadaf3e46609d746ecfd0e809a8","id":"9d3f2c1c41a1453f9e4c95e6455d2b9f"},{"type":"Edge","source_node_id":"6aa06cce1d7c423f85d8d3db7188eff9","target_node_id":"02b17b5d5de945f9813e6eefc8fb913c","id":"6aefd85f7429481ba1f9708ca680744e"},{"type":"Edge","source_node_id":"02b17b5d5de945f9813e6eefc8fb913c","target_node_id":"fcb22b8ecea04f2abb3a9901b12bdb6d","id":"09e919981ca742fd915398e393b04d92"},{"type":"Edge","source_node_id":"0b87df810a5941fdb649ddceee2ccf3f","target_node_id":"d367caac64cb4807bea4a8dadf1e8a83","branch_id":"e09c2c4ddef14ff89efa2a358034b4c2","id":"d810ff02ca6742a2a5cd454e79d07d2d","name":"e09c2c4ddef14ff89efa2a358034b4c2"},{"type":"Edge","source_node_id":"d367caac64cb4807bea4a8dadf1e8a83","target_node_id":"2dbb30f000974f3183a8db5c21afa33d","id":"60d7e8abccbd4413a9d8d8494b2a3ee5"},{"type":"Edge","source_node_id":"2dbb30f000974f3183a8db5c21afa33d","target_node_id":"73607faf0ad9435fb4f065e0e4ebe0ba","id":"4199662d52594418873026501f23a510"},{"type":"Edge","source_node_id":"73607faf0ad9435fb4f065e0e4ebe0ba","target_node_id":"861dc82dcf0440df9b590691f7a9525f","id":"c388c8fc9e5345dc9fa81c4cf1981172"},{"type":"Edge","source_node_id":"861dc82dcf0440df9b590691f7a9525f","target_node_id":"6aa06cce1d7c423f85d8d3db7188eff9","id":"6aee8439c0334ef89384e655a7806a9f"}],"id":"primary"}],"script_variables":[],"glide_variables":[{"type":"Reference","table":"sys_user","auto_select":false,"id":"current-user","name":"user","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"True/False","id":"fd27d4f0971c47ccb679a19b578db2a4","name":"create_sales_record","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"Reference","table":"x_1733933_manufa_0_sales","auto_select":false,"id":"feacde00382c4104abe4176c081375cf","name":"create_sales_new_record","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"Reference","table":"x_1733933_manufa_0_products","reference_qualifier_condition":"product_nameISNOTEMPTY","auto_select":false,"id":"39997811901d4cb581fff05139030494","name":"product","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"String","name":"quantity","list":false,"id":"9a216af45d6940738ec28e16f619ee72","formatType":"Text","validationScript":"","secure":false,"sensitive":false,"aiInput":false},{"type":"Reference","table":"x_1733933_manufa_0_customers","reference_qualifier_condition":"customer_nameISNOTEMPTY","auto_select":false,"id":"62b190b5c6724fbd949a3c286bd48503","name":"customer","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"Date/Time","mode":"date_time","id":"9d90120c6f184cddbe0c4f39036f171c","name":"sale_date","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false}],"applicability":{"type":"Applicability","mode":"script","value":"true"},"roles":[],"scope":"ba4d2425c34132101d9cb7ddd40131ab","domain":"global","topic_type":"STANDARD","channels":[],"dialog_acts_enabled":false,"id":"1ce7adb6c34d32101d9cb7ddd401311a","name":"_PRVW__f7a81e18cc3441cdad61fd752ea5d0d4","key_phrases":["Demo","Create Sale"],"nlu_provider":"","nlu_model":"","nlu_model_label":"","nlu_intent":"","nlu_intent_label":"","flexible_conversation_switching":false,"autopilot_topic":false,"design_categories":[],"triggerable_by_notification":false,"description":"","model_type":"nlu_keyword","foundational":false,"modify_confirmation_enabled":false,"context_profiles":[],"title":"Demo","library":false,"readOnly":false,"nluMapping":"[]"}</design_definition>
+        <design_topic_id>1ce7adb6c34d32101d9cb7ddd401311a</design_topic_id>
+        <graph>{
+  "graph_api_version": "1.0.82",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "8627512e16634f188529be7e0094b073": {
+          "id": "8627512e16634f188529be7e0094b073",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "fcb22b8ecea04f2abb3a9901b12bdb6d": {
+          "id": "fcb22b8ecea04f2abb3a9901b12bdb6d",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "d92b64cd02c442c89e055b696342bb6c": {
+          "id": "d92b64cd02c442c89e055b696342bb6c",
+          "stepType": "BooleanPrompt",
+          "name": "Create Sales Record",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Do you want me to create Sales Record?"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "fd27d4f0971c47ccb679a19b578db2a4",
+          "detailDescription": ""
+        },
+        "a6dbbbadaf3e46609d746ecfd0e809a8": {
+          "id": "a6dbbbadaf3e46609d746ecfd0e809a8",
+          "stepType": "ImplicitEnd"
+        },
+        "0b87df810a5941fdb649ddceee2ccf3f": {
+          "id": "0b87df810a5941fdb649ddceee2ccf3f",
+          "stepType": "Decision",
+          "name": "Decision"
+        },
+        "6aa06cce1d7c423f85d8d3db7188eff9": {
+          "id": "6aa06cce1d7c423f85d8d3db7188eff9",
+          "stepType": "CrudAction",
+          "name": "Create Sales New Record",
+          "template": {
+            "query": {
+              "terms": [
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "product",
+                  "expression": "{{vaInputs.product}}",
+                  "id": "b23b0f50af8444d899c5396f0f572d0b"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "customer",
+                  "expression": "{{vaInputs.customer}}",
+                  "id": "c4967b8b28124368a1718a0458cb4e68"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "quantity",
+                  "expression": "{{vaInputs.quantity}}",
+                  "id": "bd4b088e60be4d1d89f979f0fff1b02f"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "total_amount",
+                  "expression": "",
+                  "id": "336c2025e6164ba3b6203469d66ac51d"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "sold_by",
+                  "expression": "{{vaInputs.user.sys_id}}",
+                  "id": "f716f7d8eb964523b3222b303e6a0db3"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "sale_date",
+                  "expression": "{{vaInputs.sale_date}}",
+                  "id": "cbedfefe8d3b4f738c3ad70cee35adbf"
+                }
+              ]
+            },
+            "queryString": "product={{vaInputs.product}}^customer={{vaInputs.customer}}^quantity={{vaInputs.quantity}}^total_amount=^sold_by={{vaInputs.user.sys_id}}^sale_date={{vaInputs.sale_date}}"
+          },
+          "mode": "create",
+          "record": "",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "attachments": [
+            {
+              "value": "",
+              "mode": "simple"
+            }
+          ],
+          "variableId": "feacde00382c4104abe4176c081375cf"
+        },
+        "412d1f0c1be14708bf1ab5ef4b094cd0": {
+          "id": "412d1f0c1be14708bf1ab5ef4b094cd0",
+          "stepType": "TextOutput",
+          "name": "Dhank You",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Matte en aryake illi"
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "ab4f6c9aa1ba41db8c1edad865b30e5d"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "02b17b5d5de945f9813e6eefc8fb913c": {
+          "id": "02b17b5d5de945f9813e6eefc8fb913c",
+          "stepType": "TextOutput",
+          "name": "Confirmation",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Record Created Successfully"
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "c2a510232070440ba0697d61dac02ed5"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "d367caac64cb4807bea4a8dadf1e8a83": {
+          "name": "Product",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please select your product"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "variableId": "39997811901d4cb581fff05139030494",
+          "detailDescription": "",
+          "id": "d367caac64cb4807bea4a8dadf1e8a83",
+          "stepType": "ReferenceChoicePrompt",
+          "mode": "glide_record",
+          "script": "",
+          "metadataScript": "",
+          "cardData": {},
+          "isMultipleSelect": false,
+          "noRecordsResponseMsg": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "No Records"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "condition": {
+            "mode": "glide_query",
+            "value": "product_nameISNOTEMPTY"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false
+        },
+        "2dbb30f000974f3183a8db5c21afa33d": {
+          "id": "2dbb30f000974f3183a8db5c21afa33d",
+          "stepType": "TextPrompt",
+          "name": "Quantity",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Enter the quantity of the product?"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "9a216af45d6940738ec28e16f619ee72",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "73607faf0ad9435fb4f065e0e4ebe0ba": {
+          "name": "Customer",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Select the customer for whom are you selling the product to:-"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "variableId": "62b190b5c6724fbd949a3c286bd48503",
+          "detailDescription": "",
+          "id": "73607faf0ad9435fb4f065e0e4ebe0ba",
+          "stepType": "ReferenceChoicePrompt",
+          "mode": "glide_record",
+          "script": "",
+          "metadataScript": "",
+          "cardData": {},
+          "isMultipleSelect": false,
+          "noRecordsResponseMsg": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "There are no customers "
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "condition": {
+            "mode": "glide_query",
+            "value": "customer_nameISNOTEMPTY"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false
+        },
+        "861dc82dcf0440df9b590691f7a9525f": {
+          "id": "861dc82dcf0440df9b590691f7a9525f",
+          "stepType": "DateTimePrompt",
+          "name": "Sale Date",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Enter the Sale date here:- "
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "9d90120c6f184cddbe0c4f39036f171c",
+          "detailDescription": ""
+        }
+      },
+      "edges": [
+        {
+          "id": "559217fab0434761aa6dd181c2d5b912",
+          "edgeType": "Branch",
+          "source": "0b87df810a5941fdb649ddceee2ccf3f",
+          "target": "412d1f0c1be14708bf1ab5ef4b094cd0",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.create_sales_record=false",
+            "mode": "query"
+          },
+          "label": "false"
+        },
+        {
+          "id": "375eb9402f0c4442b76f9b1c72667728",
+          "edgeType": "Edge",
+          "source": "8627512e16634f188529be7e0094b073",
+          "target": "d92b64cd02c442c89e055b696342bb6c",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "66c9292635a241eeb925c7bdb90e888f",
+          "edgeType": "Edge",
+          "source": "d92b64cd02c442c89e055b696342bb6c",
+          "target": "0b87df810a5941fdb649ddceee2ccf3f",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "9d3f2c1c41a1453f9e4c95e6455d2b9f",
+          "edgeType": "Edge",
+          "source": "412d1f0c1be14708bf1ab5ef4b094cd0",
+          "target": "a6dbbbadaf3e46609d746ecfd0e809a8",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "6aefd85f7429481ba1f9708ca680744e",
+          "edgeType": "Edge",
+          "source": "6aa06cce1d7c423f85d8d3db7188eff9",
+          "target": "02b17b5d5de945f9813e6eefc8fb913c",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "09e919981ca742fd915398e393b04d92",
+          "edgeType": "Edge",
+          "source": "02b17b5d5de945f9813e6eefc8fb913c",
+          "target": "fcb22b8ecea04f2abb3a9901b12bdb6d",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "d810ff02ca6742a2a5cd454e79d07d2d",
+          "edgeType": "Branch",
+          "source": "0b87df810a5941fdb649ddceee2ccf3f",
+          "target": "d367caac64cb4807bea4a8dadf1e8a83",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.create_sales_record=true",
+            "mode": "query"
+          },
+          "label": "true"
+        },
+        {
+          "id": "60d7e8abccbd4413a9d8d8494b2a3ee5",
+          "edgeType": "Edge",
+          "source": "d367caac64cb4807bea4a8dadf1e8a83",
+          "target": "2dbb30f000974f3183a8db5c21afa33d",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "4199662d52594418873026501f23a510",
+          "edgeType": "Edge",
+          "source": "2dbb30f000974f3183a8db5c21afa33d",
+          "target": "73607faf0ad9435fb4f065e0e4ebe0ba",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "c388c8fc9e5345dc9fa81c4cf1981172",
+          "edgeType": "Edge",
+          "source": "73607faf0ad9435fb4f065e0e4ebe0ba",
+          "target": "861dc82dcf0440df9b590691f7a9525f",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "6aee8439c0334ef89384e655a7806a9f",
+          "edgeType": "Edge",
+          "source": "861dc82dcf0440df9b590691f7a9525f",
+          "target": "6aa06cce1d7c423f85d8d3db7188eff9",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "fd27d4f0971c47ccb679a19b578db2a4": {
+      "id": "fd27d4f0971c47ccb679a19b578db2a4",
+      "name": "create_sales_record",
+      "label": "Create Sales Record",
+      "varType": "boolean",
+      "secure": false,
+      "category": "vaInputs",
+      "nodeId": "d92b64cd02c442c89e055b696342bb6c",
+      "isHidden": false
+    },
+    "feacde00382c4104abe4176c081375cf": {
+      "id": "feacde00382c4104abe4176c081375cf",
+      "name": "create_sales_new_record",
+      "label": "Create Sales New Record",
+      "varType": "reference",
+      "table": "x_1733933_manufa_0_sales",
+      "inactive": false,
+      "category": "vaInputs",
+      "nodeId": "6aa06cce1d7c423f85d8d3db7188eff9",
+      "isHidden": false
+    },
+    "39997811901d4cb581fff05139030494": {
+      "id": "39997811901d4cb581fff05139030494",
+      "name": "product",
+      "label": "Product",
+      "varType": "reference",
+      "table": "x_1733933_manufa_0_products",
+      "category": "vaInputs",
+      "autoSelect": false,
+      "autoSelectExpression": "",
+      "nodeId": "d367caac64cb4807bea4a8dadf1e8a83",
+      "isHidden": false
+    },
+    "9a216af45d6940738ec28e16f619ee72": {
+      "id": "9a216af45d6940738ec28e16f619ee72",
+      "name": "quantity",
+      "label": "Quantity",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc2Mjc1ODU1MjU2NyBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "2dbb30f000974f3183a8db5c21afa33d",
+      "isHidden": false
+    },
+    "62b190b5c6724fbd949a3c286bd48503": {
+      "id": "62b190b5c6724fbd949a3c286bd48503",
+      "name": "customer",
+      "label": "Customer",
+      "varType": "reference",
+      "table": "x_1733933_manufa_0_customers",
+      "category": "vaInputs",
+      "autoSelect": false,
+      "autoSelectExpression": "",
+      "nodeId": "73607faf0ad9435fb4f065e0e4ebe0ba",
+      "isHidden": false
+    },
+    "9d90120c6f184cddbe0c4f39036f171c": {
+      "id": "9d90120c6f184cddbe0c4f39036f171c",
+      "name": "sale_date",
+      "label": "Sale Date",
+      "varType": "date_time",
+      "secure": false,
+      "category": "vaInputs",
+      "mode": "date_time",
+      "nodeId": "861dc82dcf0440df9b590691f7a9525f",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <name>_PRVW__f7a81e18cc3441cdad61fd752ea5d0d4</name>
+        <sys_class_name>sys_cb_design_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-10 07:25:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>ba02713ac38d32101d9cb7ddd4013111</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>FlowTopic</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_cb_design_topic_ba02713ac38d32101d9cb7ddd4013111</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-10 07:25:29</sys_updated_on>
+        <type>FlowTopic</type>
+    </sys_cb_design_topic>
+</record_update>

@@ -1,0 +1,655 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_design_topic">
+    <sys_cb_design_topic action="INSERT_OR_UPDATE">
+        <compiled_topic display_value="_PRVW__df69bfdbd21246fbab915cd7db0f9523">aee1ed7ac30d32101d9cb7ddd4013135</compiled_topic>
+        <design_definition>{"type":"FlowTopic","triggers":[{"type":"Trigger","name":"a1ce1b56582f4e7d82a81fce9df551cd","triggerType":"request","applicability":{"type":"Applicability","mode":"script","value":"true"},"id":"a1ce1b56582f4e7d82a81fce9df551cd"}],"goals":[{"name":"primary","trigger_id":"a1ce1b56582f4e7d82a81fce9df551cd","nodes":[{"type":"StartGoal","goal_id":"primary","greeting_msg":{"type":"String","mode":"string","value":""},"id":"c46cbd2b8deb4a3e8b333cb51fec6978","name":"Start","expert_mode":false},{"type":"TerminateGoal","goal_id":"primary","confirmation_msg":{"type":"String","mode":"string","value":""},"id":"b7e7a1968e93419e8758affbba42fbf6","name":"End","expert_mode":false},{"type":"InputPrompt","variable_id":"8a0e422d2ce94056879aede0ea33c3d9","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Do you want me to display all the Weekly revenue records?\", vaContext.getRequesterLang())"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"request_feedback":false,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"metadataScript":"","cardName":"","cardFields":[],"id":"94b3d08b066e4896b19042f564eabe6e","name":"Weekly Revenue","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"description":""},{"type":"Decision","name":"Decision","branches":[{"type":"Branch","label":"false","expression":{"type":"Applicability","mode":"query","value":"weekly_revenue=false"},"id":"6cad4ced4814481a8587099efb25a9bd","name":"false","expert_mode":false},{"type":"Branch","label":"true","expression":{"type":"Applicability","mode":"query","value":"weekly_revenue=true"},"id":"da7478c6cb3c4e6793099f40eb04b503","name":"true","expert_mode":false}],"id":"ad34fbe7ed994edb99e6c2ec091923d7","goal_id":"primary","expert_mode":false},{"type":"TableOutput","mode":"glide_record","conditionType":"simple","query":"total_revenueISNOTEMPTY","sortBy":"","table":"x_1733933_manufa_0_weekly_financial_reports","title":{"type":"String","mode":"string","value":""},"columns":[{"name":"week_number","label":"Week Number"},{"name":"total_sales_count","label":"Total Sales Count"},{"name":"total_revenue","label":"Total Revenue"}],"showColumnHeaders":true,"noResultsMessage":{"type":"String","mode":"string","value":"Currently there are no Weekly Revenue records"},"showLink":false,"id":"63e39cf90018416087317a5eff13587b","name":"Weekly Revenue Records","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false},{"type":"InputPrompt","variable_id":"ebc94eeaba6949af88c140e356a0d971","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Would you like to see the weekly revenue records greater or equal 4000?\", vaContext.getRequesterLang())"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"request_feedback":false,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"metadataScript":"","cardName":"","cardFields":[],"id":"0ee856102aa54751b6b892bb4c9e4f4e","name":"Highest Revenue","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"description":""},{"type":"Decision","name":"Decision","branches":[{"type":"Branch","label":"true","expression":{"type":"Applicability","mode":"query","value":"highest_revenue=true"},"id":"5c4c40a1235540449c787e1c5d93c181","name":"true","expert_mode":false},{"type":"Branch","label":"false","expression":{"type":"Applicability","mode":"query","value":"highest_revenue=false"},"id":"fab89f71aab04caaa5de87ee04da0327","name":"false","expert_mode":false}],"id":"82b94a61acb346e6b7cc93bf62aad09d","goal_id":"primary","expert_mode":false},{"type":"TableOutput","mode":"glide_record","conditionType":"simple","query":"total_revenue&gt;=4000","sortBy":"","table":"x_1733933_manufa_0_weekly_financial_reports","title":{"type":"String","mode":"string","value":""},"columns":[{"name":"week_start","label":"Week Start"},{"name":"total_sales_count","label":"Total Sales Count"},{"name":"total_revenue","label":"Total Revenue"},{"name":"number","label":"Number"}],"showColumnHeaders":true,"noResultsMessage":{"type":"String","mode":"string","value":"There are no revenue records matched required target"},"showLink":true,"id":"68ed7234e98a4961b0d3583dab4aa27c","name":"Highest revenue","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false},{"type":"LinkOutputPrompt","header":{"type":"String","mode":"string","value":"gs.getMessageLang(\"You can track your Weekly Revenue here\", vaContext.getRequesterLang())"},"label":{"type":"String","mode":"string","value":"gs.getMessageLang(\"https://dev293373.service-now.com/now/nav/ui/classic/params/target/x_1733933_manufa_0_weekly_financial_reports_list\", vaContext.getRequesterLang())"},"url":{"type":"String","mode":"string","value":"https://dev293373.service-now.com/now/nav/ui/classic/params/target/x_1733933_manufa_0_weekly_financial_reports_list"},"link_type":"single","multi_link_script":"","id":"950e14bfbe7d461d9247be63ac4ba5cc","name":"table","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false},{"type":"ChoiceInputPrompt","expression_mode":"simple","metadataScript":"","cardName":"","cardFields":[],"id":"afcd226e48bd44968d91a3a92b139669","name":"Test","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"variable_id":"30ddd70264bd4049a31cad5af3bcf323","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"1 or 2\", vaContext.getRequesterLang())"},"request_feedback":false,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"description":""},{"type":"Decision","name":"Decision","branches":[{"type":"Branch","label":"Always","expression":{"type":"Applicability","mode":"query","value":"test=one"},"id":"d273daee3d03468bb2fc14506b474b87","name":"Always","expert_mode":false},{"type":"Branch","label":"Always","expression":{"type":"Applicability","mode":"query","value":"test=two"},"id":"bdf216a702754ba3964520683c3d3a89","name":"Always","expert_mode":false}],"id":"6e2cc75707134371a060ade58ff9d7c4","goal_id":"primary","expert_mode":false},{"type":"TextOutputPrompt","value":[{"type":"String","mode":"string","value":"gs.getMessageLang(\"Your choice is one\", vaContext.getRequesterLang())"}],"request_feedback":true,"isCollapsible":true,"id":"5b8e410f9234488bbf10bed2a73e2774","name":"One","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"secure":false},{"type":"TextOutputPrompt","value":[{"type":"String","mode":"string","value":"gs.getMessageLang(\"Your choice is two\", vaContext.getRequesterLang())"}],"request_feedback":true,"isCollapsible":true,"id":"6035e80dd5e74afa844d2d48f5beee07","name":"Two","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"secure":false}],"edges":[{"type":"Edge","source_node_id":"950e14bfbe7d461d9247be63ac4ba5cc","target_node_id":"b7e7a1968e93419e8758affbba42fbf6","id":"5ea8b8baa49b4eceb920029f7398f163"},{"type":"Edge","source_node_id":"ad34fbe7ed994edb99e6c2ec091923d7","target_node_id":"b7e7a1968e93419e8758affbba42fbf6","branch_id":"6cad4ced4814481a8587099efb25a9bd","id":"d1ca178a7b13473eb0fbb0ca8a2d564c","name":"6cad4ced4814481a8587099efb25a9bd"},{"type":"Edge","source_node_id":"c46cbd2b8deb4a3e8b333cb51fec6978","target_node_id":"94b3d08b066e4896b19042f564eabe6e","id":"86ed07aeef9d4b06b108495208ca372b"},{"type":"Edge","source_node_id":"94b3d08b066e4896b19042f564eabe6e","target_node_id":"ad34fbe7ed994edb99e6c2ec091923d7","id":"ccc175f12113447eac7d69995fadb9c4"},{"type":"Edge","source_node_id":"ad34fbe7ed994edb99e6c2ec091923d7","target_node_id":"63e39cf90018416087317a5eff13587b","branch_id":"da7478c6cb3c4e6793099f40eb04b503","id":"7673411f4ae44ef2b085bd897be8a061","name":"da7478c6cb3c4e6793099f40eb04b503"},{"type":"Edge","source_node_id":"63e39cf90018416087317a5eff13587b","target_node_id":"0ee856102aa54751b6b892bb4c9e4f4e","id":"8c1be7db20da418badb3fbe606db965a"},{"type":"Edge","source_node_id":"0ee856102aa54751b6b892bb4c9e4f4e","target_node_id":"82b94a61acb346e6b7cc93bf62aad09d","id":"4b08ed0e51a7409e8e6d9d2c7e1096e4"},{"type":"Edge","source_node_id":"82b94a61acb346e6b7cc93bf62aad09d","target_node_id":"68ed7234e98a4961b0d3583dab4aa27c","branch_id":"5c4c40a1235540449c787e1c5d93c181","id":"47764a023bda411494f30536557e8f8b","name":"5c4c40a1235540449c787e1c5d93c181"},{"type":"Edge","source_node_id":"68ed7234e98a4961b0d3583dab4aa27c","target_node_id":"950e14bfbe7d461d9247be63ac4ba5cc","id":"7258931ebd6247fcbd9bf881ebe3d393"},{"type":"Edge","source_node_id":"82b94a61acb346e6b7cc93bf62aad09d","target_node_id":"afcd226e48bd44968d91a3a92b139669","branch_id":"fab89f71aab04caaa5de87ee04da0327","id":"f6b31445288f42e4b36b1387f9cd4d82","name":"fab89f71aab04caaa5de87ee04da0327"},{"type":"Edge","source_node_id":"afcd226e48bd44968d91a3a92b139669","target_node_id":"6e2cc75707134371a060ade58ff9d7c4","id":"a6c2c94af0b249c7961cc92396903b4f"},{"type":"Edge","source_node_id":"6e2cc75707134371a060ade58ff9d7c4","target_node_id":"5b8e410f9234488bbf10bed2a73e2774","branch_id":"d273daee3d03468bb2fc14506b474b87","id":"4f18b07cb9c2471a9af8a2f7350427e7","name":"d273daee3d03468bb2fc14506b474b87"},{"type":"Edge","source_node_id":"5b8e410f9234488bbf10bed2a73e2774","target_node_id":"b7e7a1968e93419e8758affbba42fbf6","id":"a3cdab862a3a4093b4065dc8bd811b17"},{"type":"Edge","source_node_id":"6e2cc75707134371a060ade58ff9d7c4","target_node_id":"6035e80dd5e74afa844d2d48f5beee07","branch_id":"bdf216a702754ba3964520683c3d3a89","id":"9aa6a31298194fe88e675ecb124f61c7","name":"bdf216a702754ba3964520683c3d3a89"},{"type":"Edge","source_node_id":"6035e80dd5e74afa844d2d48f5beee07","target_node_id":"b7e7a1968e93419e8758affbba42fbf6","id":"a217ebc06eec47cba65e9873853982f8"}],"id":"primary"}],"script_variables":[],"glide_variables":[{"type":"Reference","table":"sys_user","auto_select":false,"id":"current-user","name":"user","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"True/False","id":"8a0e422d2ce94056879aede0ea33c3d9","name":"weekly_revenue","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"True/False","id":"ebc94eeaba6949af88c140e356a0d971","name":"highest_revenue","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"Choice","choices":[{"name":"one","element":"one"},{"name":"two","element":"two"}],"id":"30ddd70264bd4049a31cad5af3bcf323","name":"test","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false,"label":"Test"}],"applicability":{"type":"Applicability","mode":"script","value":"true"},"roles":[],"scope":"ba4d2425c34132101d9cb7ddd40131ab","domain":"global","topic_type":"STANDARD","channels":[],"dialog_acts_enabled":false,"id":"65a21db2c3c932101d9cb7ddd40131da","name":"_PRVW__df69bfdbd21246fbab915cd7db0f9523","key_phrases":["Weekly Revenue"],"nlu_provider":"","nlu_model":"","nlu_model_label":"","nlu_intent":"","nlu_intent_label":"","flexible_conversation_switching":false,"autopilot_topic":false,"design_categories":[],"triggerable_by_notification":false,"description":"Displays all the Weekly revenue records","model_type":"nlu_keyword","foundational":false,"modify_confirmation_enabled":false,"context_profiles":[],"title":"Weekly Revenue","library":false,"csTopicId":"66541d76c3c932101d9cb7ddd40131a6","readOnly":false,"nluMapping":"[]"}</design_definition>
+        <design_topic_id>65a21db2c3c932101d9cb7ddd40131da</design_topic_id>
+        <graph>{
+  "graph_api_version": "1.0.82",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "c46cbd2b8deb4a3e8b333cb51fec6978": {
+          "id": "c46cbd2b8deb4a3e8b333cb51fec6978",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "b7e7a1968e93419e8758affbba42fbf6": {
+          "id": "b7e7a1968e93419e8758affbba42fbf6",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "94b3d08b066e4896b19042f564eabe6e": {
+          "id": "94b3d08b066e4896b19042f564eabe6e",
+          "stepType": "BooleanPrompt",
+          "name": "Weekly Revenue",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Do you want me to display all the Weekly revenue records?"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "8a0e422d2ce94056879aede0ea33c3d9",
+          "detailDescription": ""
+        },
+        "ad34fbe7ed994edb99e6c2ec091923d7": {
+          "id": "ad34fbe7ed994edb99e6c2ec091923d7",
+          "stepType": "Decision",
+          "name": "Decision"
+        },
+        "63e39cf90018416087317a5eff13587b": {
+          "id": "63e39cf90018416087317a5eff13587b",
+          "stepType": "TableOutput",
+          "name": "Weekly Revenue Records",
+          "header": {
+            "value": "",
+            "mode": "simple"
+          },
+          "displayColumnHeaders": true,
+          "dataSourceType": "table",
+          "script": "",
+          "tableName": "x_1733933_manufa_0_weekly_financial_reports",
+          "sortByColumns": [],
+          "tableCondition": {
+            "mode": "glide_query",
+            "value": "total_revenueISNOTEMPTY"
+          },
+          "columns": [
+            {
+              "key": "week_number",
+              "value": "Week Number",
+              "label": "Week Number"
+            },
+            {
+              "key": "total_sales_count",
+              "value": "Total Sales Count",
+              "label": "Total Sales Count"
+            },
+            {
+              "key": "total_revenue",
+              "value": "Total Revenue",
+              "label": "Total Revenue"
+            }
+          ],
+          "noRecordsResponseMsg": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Currently there are no Weekly Revenue records"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "showLink": false
+        },
+        "0ee856102aa54751b6b892bb4c9e4f4e": {
+          "id": "0ee856102aa54751b6b892bb4c9e4f4e",
+          "stepType": "BooleanPrompt",
+          "name": "Highest Revenue",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Would you like to see the weekly revenue records greater or equal 4000?"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "ebc94eeaba6949af88c140e356a0d971",
+          "detailDescription": ""
+        },
+        "82b94a61acb346e6b7cc93bf62aad09d": {
+          "id": "82b94a61acb346e6b7cc93bf62aad09d",
+          "stepType": "Decision",
+          "name": "Decision"
+        },
+        "68ed7234e98a4961b0d3583dab4aa27c": {
+          "id": "68ed7234e98a4961b0d3583dab4aa27c",
+          "stepType": "TableOutput",
+          "name": "Highest revenue",
+          "header": {
+            "value": "",
+            "mode": "simple"
+          },
+          "displayColumnHeaders": true,
+          "dataSourceType": "table",
+          "script": "",
+          "tableName": "x_1733933_manufa_0_weekly_financial_reports",
+          "sortByColumns": [],
+          "tableCondition": {
+            "mode": "glide_query",
+            "value": "total_revenue&gt;=4000"
+          },
+          "columns": [
+            {
+              "key": "week_start",
+              "value": "Week Start",
+              "label": "Week Start"
+            },
+            {
+              "key": "total_sales_count",
+              "value": "Total Sales Count",
+              "label": "Total Sales Count"
+            },
+            {
+              "key": "total_revenue",
+              "value": "Total Revenue",
+              "label": "Total Revenue"
+            },
+            {
+              "key": "number",
+              "value": "Number",
+              "label": "Number"
+            }
+          ],
+          "noRecordsResponseMsg": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "There are no revenue records matched required target"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "showLink": true
+        },
+        "950e14bfbe7d461d9247be63ac4ba5cc": {
+          "id": "950e14bfbe7d461d9247be63ac4ba5cc",
+          "stepType": "LinkOutput",
+          "name": "table",
+          "url": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "https://dev293373.service-now.com/now/nav/ui/classic/params/target/x_1733933_manufa_0_weekly_financial_reports_list"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "label": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "https://dev293373.service-now.com/now/nav/ui/classic/params/target/x_1733933_manufa_0_weekly_financial_reports_list"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "header": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "You can track your Weekly Revenue here"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "linkType": "single",
+          "introMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "listOfLinks": ""
+        },
+        "afcd226e48bd44968d91a3a92b139669": {
+          "name": "Test",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "1 or 2"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "variableId": "30ddd70264bd4049a31cad5af3bcf323",
+          "detailDescription": "",
+          "id": "afcd226e48bd44968d91a3a92b139669",
+          "stepType": "ChoicePrompt",
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false
+        },
+        "6e2cc75707134371a060ade58ff9d7c4": {
+          "id": "6e2cc75707134371a060ade58ff9d7c4",
+          "stepType": "Decision",
+          "name": "Decision"
+        },
+        "5b8e410f9234488bbf10bed2a73e2774": {
+          "id": "5b8e410f9234488bbf10bed2a73e2774",
+          "stepType": "TextOutput",
+          "name": "One",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Your choice is one"
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "caead884d8f74548b2c909bc22feee8a"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "6035e80dd5e74afa844d2d48f5beee07": {
+          "id": "6035e80dd5e74afa844d2d48f5beee07",
+          "stepType": "TextOutput",
+          "name": "Two",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Your choice is two"
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "5734bbd3ff6f40bfaebdd665b7ff4db7"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        }
+      },
+      "edges": [
+        {
+          "id": "5ea8b8baa49b4eceb920029f7398f163",
+          "edgeType": "Edge",
+          "source": "950e14bfbe7d461d9247be63ac4ba5cc",
+          "target": "b7e7a1968e93419e8758affbba42fbf6",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "d1ca178a7b13473eb0fbb0ca8a2d564c",
+          "edgeType": "Branch",
+          "source": "ad34fbe7ed994edb99e6c2ec091923d7",
+          "target": "b7e7a1968e93419e8758affbba42fbf6",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.weekly_revenue=false",
+            "mode": "query"
+          },
+          "label": "false"
+        },
+        {
+          "id": "86ed07aeef9d4b06b108495208ca372b",
+          "edgeType": "Edge",
+          "source": "c46cbd2b8deb4a3e8b333cb51fec6978",
+          "target": "94b3d08b066e4896b19042f564eabe6e",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "ccc175f12113447eac7d69995fadb9c4",
+          "edgeType": "Edge",
+          "source": "94b3d08b066e4896b19042f564eabe6e",
+          "target": "ad34fbe7ed994edb99e6c2ec091923d7",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "7673411f4ae44ef2b085bd897be8a061",
+          "edgeType": "Branch",
+          "source": "ad34fbe7ed994edb99e6c2ec091923d7",
+          "target": "63e39cf90018416087317a5eff13587b",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.weekly_revenue=true",
+            "mode": "query"
+          },
+          "label": "true"
+        },
+        {
+          "id": "8c1be7db20da418badb3fbe606db965a",
+          "edgeType": "Edge",
+          "source": "63e39cf90018416087317a5eff13587b",
+          "target": "0ee856102aa54751b6b892bb4c9e4f4e",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "4b08ed0e51a7409e8e6d9d2c7e1096e4",
+          "edgeType": "Edge",
+          "source": "0ee856102aa54751b6b892bb4c9e4f4e",
+          "target": "82b94a61acb346e6b7cc93bf62aad09d",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "47764a023bda411494f30536557e8f8b",
+          "edgeType": "Branch",
+          "source": "82b94a61acb346e6b7cc93bf62aad09d",
+          "target": "68ed7234e98a4961b0d3583dab4aa27c",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.highest_revenue=true",
+            "mode": "query"
+          },
+          "label": "true"
+        },
+        {
+          "id": "7258931ebd6247fcbd9bf881ebe3d393",
+          "edgeType": "Edge",
+          "source": "68ed7234e98a4961b0d3583dab4aa27c",
+          "target": "950e14bfbe7d461d9247be63ac4ba5cc",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "f6b31445288f42e4b36b1387f9cd4d82",
+          "edgeType": "Branch",
+          "source": "82b94a61acb346e6b7cc93bf62aad09d",
+          "target": "afcd226e48bd44968d91a3a92b139669",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.highest_revenue=false",
+            "mode": "query"
+          },
+          "label": "false"
+        },
+        {
+          "id": "a6c2c94af0b249c7961cc92396903b4f",
+          "edgeType": "Edge",
+          "source": "afcd226e48bd44968d91a3a92b139669",
+          "target": "6e2cc75707134371a060ade58ff9d7c4",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "4f18b07cb9c2471a9af8a2f7350427e7",
+          "edgeType": "Branch",
+          "source": "6e2cc75707134371a060ade58ff9d7c4",
+          "target": "5b8e410f9234488bbf10bed2a73e2774",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.test=one",
+            "mode": "query"
+          },
+          "label": "Always"
+        },
+        {
+          "id": "a3cdab862a3a4093b4065dc8bd811b17",
+          "edgeType": "Edge",
+          "source": "5b8e410f9234488bbf10bed2a73e2774",
+          "target": "b7e7a1968e93419e8758affbba42fbf6",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "9aa6a31298194fe88e675ecb124f61c7",
+          "edgeType": "Branch",
+          "source": "6e2cc75707134371a060ade58ff9d7c4",
+          "target": "6035e80dd5e74afa844d2d48f5beee07",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.test=two",
+            "mode": "query"
+          },
+          "label": "Always"
+        },
+        {
+          "id": "a217ebc06eec47cba65e9873853982f8",
+          "edgeType": "Edge",
+          "source": "6035e80dd5e74afa844d2d48f5beee07",
+          "target": "b7e7a1968e93419e8758affbba42fbf6",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "8a0e422d2ce94056879aede0ea33c3d9": {
+      "id": "8a0e422d2ce94056879aede0ea33c3d9",
+      "name": "weekly_revenue",
+      "label": "Weekly Revenue",
+      "varType": "boolean",
+      "secure": false,
+      "category": "vaInputs",
+      "nodeId": "94b3d08b066e4896b19042f564eabe6e",
+      "isHidden": false
+    },
+    "ebc94eeaba6949af88c140e356a0d971": {
+      "id": "ebc94eeaba6949af88c140e356a0d971",
+      "name": "highest_revenue",
+      "label": "Highest Revenue",
+      "varType": "boolean",
+      "secure": false,
+      "category": "vaInputs",
+      "nodeId": "0ee856102aa54751b6b892bb4c9e4f4e",
+      "isHidden": false
+    },
+    "30ddd70264bd4049a31cad5af3bcf323": {
+      "id": "30ddd70264bd4049a31cad5af3bcf323",
+      "name": "test",
+      "label": "Test",
+      "varType": "choice",
+      "choices": [
+        {
+          "label": "one",
+          "value": "one"
+        },
+        {
+          "label": "two",
+          "value": "two"
+        }
+      ],
+      "category": "vaInputs",
+      "nodeId": "afcd226e48bd44968d91a3a92b139669",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <name>_PRVW__df69bfdbd21246fbab915cd7db0f9523</name>
+        <sys_class_name>sys_cb_design_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-10 06:15:01</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>aae1ed7ac30d32101d9cb7ddd4013138</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>FlowTopic</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_cb_design_topic_aae1ed7ac30d32101d9cb7ddd4013138</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-10 06:15:01</sys_updated_on>
+        <type>FlowTopic</type>
+    </sys_cb_design_topic>
+</record_update>

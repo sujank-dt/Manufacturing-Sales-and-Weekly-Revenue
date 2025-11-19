@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="DELETE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name>FlowTemplate_Empty</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>weekly_revenue_flow_20</internal_name>
+        <label_cache>[]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>Weekly Revenue Flow 2.0</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 10:39:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1a4b75f7c3cd32101d9cb7ddd40131a5</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_name>Weekly Revenue Flow 2.0</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_hub_flow_1a4b75f7c3cd32101d9cb7ddd40131a5</sys_update_name>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 10:44:26</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record display_value="Created 2025-11-13 04:14:16 PM">c05c357bc3cd32101d9cb7ddd40131ee</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="DELETE" query="documentkey=1a4b75f7c3cd32101d9cb7ddd40131a5"/>
+    <sys_variable_value action="DELETE" query="document_key=1a4b75f7c3cd32101d9cb7ddd40131a5"/>
+    <sys_hub_flow_stage action="DELETE" query="flow=1a4b75f7c3cd32101d9cb7ddd40131a5"/>
+    <sys_flow_cat_variable_model action="DELETE" query="id=1a4b75f7c3cd32101d9cb7ddd40131a5^sys_idNOT IN564b75f7c3cd32101d9cb7ddd40131a6"/>
+    <sys_flow_cat_variable_model action="DELETE">
+        <id>1a4b75f7c3cd32101d9cb7ddd40131a5</id>
+        <name>Weekly Revenue Flow 2.0</name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 10:39:47</sys_created_on>
+        <sys_id>564b75f7c3cd32101d9cb7ddd40131a6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 10:39:47</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="DELETE" query="flow_catalog_model=564b75f7c3cd32101d9cb7ddd40131a6"/>
+    <sys_hub_flow_input action="DELETE" query="model=1a4b75f7c3cd32101d9cb7ddd40131a5"/>
+    <sys_hub_flow_output action="DELETE" query="model=1a4b75f7c3cd32101d9cb7ddd40131a5"/>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=1a4b75f7c3cd32101d9cb7ddd40131a5"/>
+    <sys_hub_trigger_instance_v2 action="DELETE" query="flow=1a4b75f7c3cd32101d9cb7ddd40131a5^sys_idNOT INc77bf9f7c3cd32101d9cb7ddd4013142"/>
+    <sys_hub_trigger_instance_v2 action="DELETE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Weekly Revenue Flow 2.0">1a4b75f7c3cd32101d9cb7ddd40131a5</flow>
+        <generation_source/>
+        <name>Weekly</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 10:40:39</sys_created_on>
+        <sys_id>c77bf9f7c3cd32101d9cb7ddd4013142</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 10:41:23</sys_updated_on>
+        <trigger_definition display_value="Weekly">cf352104c32222002841b63b12d3ae1f</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+1TXWvbMBT9K0HPnrGTtE39NhoCg26FJXQPpZhr6zoRlSVPkpN6If991x9xnSUbDPqwhwW/6H4cnXOi87RnEhKULGIrkSPzmFAOjQK5qgqk6loKjrFrezkoDk6bikXOlOixzOh8hXkhwdFwBtJSURuOhkVhEHhsC7LEZWU/ccIiBAV5jdrhNV06hrc3wYcgpG8U3kZBQB91ubAEXD12Q1RJN0Jyg4pFT88eK8AQmqvv2ve074V6uTQsagJwM72CMJimkzH9gmA8m4bJ9SQJx3wCGM5o6xc3Tvm6C57UtfvTpaEB+OpQceS9O2ceGgT+oGTVT2xISyshh1crfmAHZTBD0pN2ZvTHuDOqLWdzcLAk6NSVpvdNixRt6wTHDErp7oa1duChcEKrdsVBIo/bWpa5+tI6wXqAwf9SWiKBRS20pt7pyJYbvft6ZLkQqnGla0qdguxP4JwRSelqPnuGEnMCinMoCqHWcWH0VjTLxCX3G/v9TOodXWrFWvmQ1sR98hX8BdXnTfkRjKhVfCYYWj54zFb2ToK1b1rIxPh7WTNplXUa4taGQ/8IFwJl94RtakThPtKV2+ObP3hvMZpDNdLZ6Bviy3maOFSxzuJd2/zLOP02Taeox1BdnUdoYQTNvkOQ0uvZH4LEJ4MgnfpxkbG7ZM4wV6cYA0PeJ13T/+H6l8P1/BP8wGKvpQYAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>weekly</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="DELETE" query="flow=1a4b75f7c3cd32101d9cb7ddd40131a5"/>
+    <sys_hub_sub_flow_instance_v2 action="DELETE" query="flow=1a4b75f7c3cd32101d9cb7ddd40131a5"/>
+    <sys_hub_flow_logic_instance_v2 action="DELETE" query="flow=1a4b75f7c3cd32101d9cb7ddd40131a5"/>
+    <sys_hub_pill_compound action="DELETE" query="attached_to=1a4b75f7c3cd32101d9cb7ddd40131a5"/>
+    <sys_hub_flow_variable action="DELETE" query="model=1a4b75f7c3cd32101d9cb7ddd40131a5"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_input_1a4b75f7c3cd32101d9cb7ddd40131a5"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_output_1a4b75f7c3cd32101d9cb7ddd40131a5"/>
+    <sys_flow_trigger_plan action="DELETE" query="plan_id=1a4b75f7c3cd32101d9cb7ddd40131a5"/>
+    <sys_flow_subflow_plan action="DELETE" query="plan_id=1a4b75f7c3cd32101d9cb7ddd40131a5"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</application>
+        <file_path/>
+        <instance_id>4ace896a2b1b5e14eafcfcd2ce91bf97</instance_id>
+        <instance_name>dev293373</instance_name>
+        <name>sys_hub_flow_1a4b75f7c3cd32101d9cb7ddd40131a5</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow"><sys_hub_flow action="INSERT_OR_UPDATE"><access>public</access><acls/><active>false</active><annotation/><attributes/><authored_on_release_version>28100</authored_on_release_version><callable_by_client_api>false</callable_by_client_api><category/><compiler_build/><copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from><copied_from_name>FlowTemplate_Empty</copied_from_name><description/><display_name_after_preview/><flow_priority/><generation_source/><internal_name>weekly_revenue_flow_20</internal_name><label_cache>[]</label_cache><latest_snapshot/><master_snapshot/><master_snapshot_digest/><name>Weekly Revenue Flow 2.0</name><natlang/><outputs/><pre_compiled>false</pre_compiled><remote_trigger_id/><run_as>user</run_as><run_with_roles/><sc_callable>false</sc_callable><show_draft_actions>false</show_draft_actions><show_triggered_flows>false</show_triggered_flows><status>draft</status><substatus/><sys_class_name>sys_hub_flow</sys_class_name><sys_created_by>tejas</sys_created_by><sys_created_on>2025-11-13 10:39:47</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>1a4b75f7c3cd32101d9cb7ddd40131a5</sys_id><sys_mod_count>14</sys_mod_count><sys_name>Weekly Revenue Flow 2.0</sys_name><sys_overrides/><sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package><sys_policy/><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_update_name>sys_hub_flow_1a4b75f7c3cd32101d9cb7ddd40131a5</sys_update_name><sys_updated_by>tejas</sys_updated_by><sys_updated_on>2025-11-13 10:44:26</sys_updated_on><type>flow</type><updation_source/><version>2</version><version_record display_value="Created 2025-11-13 04:14:16 PM">c05c357bc3cd32101d9cb7ddd40131ee</version_record></sys_hub_flow><sys_translated_text action="delete_multiple" query="documentkey=1a4b75f7c3cd32101d9cb7ddd40131a5"/><sys_variable_value action="delete_multiple" query="document_key=1a4b75f7c3cd32101d9cb7ddd40131a5"/><sys_hub_flow_stage action="delete_multiple" query="flow=1a4b75f7c3cd32101d9cb7ddd40131a5"/><sys_flow_cat_variable_model action="delete_multiple" query="id=1a4b75f7c3cd32101d9cb7ddd40131a5^sys_idNOT IN564b75f7c3cd32101d9cb7ddd40131a6"/><sys_flow_cat_variable_model action="INSERT_OR_UPDATE"><id>1a4b75f7c3cd32101d9cb7ddd40131a5</id><name>Weekly Revenue Flow 2.0</name><sys_created_by>tejas</sys_created_by><sys_created_on>2025-11-13 10:39:47</sys_created_on><sys_id>564b75f7c3cd32101d9cb7ddd40131a6</sys_id><sys_mod_count>0</sys_mod_count><sys_scope/><sys_updated_by>tejas</sys_updated_by><sys_updated_on>2025-11-13 10:39:47</sys_updated_on></sys_flow_cat_variable_model><sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=564b75f7c3cd32101d9cb7ddd40131a6"/><sys_hub_flow_input action="delete_multiple" query="model=1a4b75f7c3cd32101d9cb7ddd40131a5"/><sys_hub_flow_output action="delete_multiple" query="model=1a4b75f7c3cd32101d9cb7ddd40131a5"/><sys_hub_alias_mapping action="delete_multiple" query="source_id=1a4b75f7c3cd32101d9cb7ddd40131a5"/><sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=1a4b75f7c3cd32101d9cb7ddd40131a5^sys_idNOT INc77bf9f7c3cd32101d9cb7ddd4013142"/><sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE"><comment/><display_text/><flow display_value="Weekly Revenue Flow 2.0">1a4b75f7c3cd32101d9cb7ddd40131a5</flow><generation_source/><name>Weekly</name><published_version/><remote_sys_id/><sys_created_by>tejas</sys_created_by><sys_created_on>2025-11-13 10:40:39</sys_created_on><sys_id>c77bf9f7c3cd32101d9cb7ddd4013142</sys_id><sys_mod_count>1</sys_mod_count><sys_scope/><sys_updated_by>tejas</sys_updated_by><sys_updated_on>2025-11-13 10:41:23</sys_updated_on><trigger_definition display_value="Weekly">cf352104c32222002841b63b12d3ae1f</trigger_definition><trigger_inputs>H4sIAAAAAAAA/+1TXWvbMBT9K0HPnrGTtE39NhoCg26FJXQPpZhr6zoRlSVPkpN6If991x9xnSUbDPqwhwW/6H4cnXOi87RnEhKULGIrkSPzmFAOjQK5qgqk6loKjrFrezkoDk6bikXOlOixzOh8hXkhwdFwBtJSURuOhkVhEHhsC7LEZWU/ccIiBAV5jdrhNV06hrc3wYcgpG8U3kZBQB91ubAEXD12Q1RJN0Jyg4pFT88eK8AQmqvv2ve074V6uTQsagJwM72CMJimkzH9gmA8m4bJ9SQJx3wCGM5o6xc3Tvm6C57UtfvTpaEB+OpQceS9O2ceGgT+oGTVT2xISyshh1crfmAHZTBD0pN2ZvTHuDOqLWdzcLAk6NSVpvdNixRt6wTHDErp7oa1duChcEKrdsVBIo/bWpa5+tI6wXqAwf9SWiKBRS20pt7pyJYbvft6ZLkQqnGla0qdguxP4JwRSelqPnuGEnMCinMoCqHWcWH0VjTLxCX3G/v9TOodXWrFWvmQ1sR98hX8BdXnTfkRjKhVfCYYWj54zFb2ToK1b1rIxPh7WTNplXUa4taGQ/8IFwJl94RtakThPtKV2+ObP3hvMZpDNdLZ6Bviy3maOFSxzuJd2/zLOP02Taeox1BdnUdoYQTNvkOQ0uvZH4LEJ4MgnfpxkbG7ZM4wV6cYA0PeJ13T/+H6l8P1/BP8wGKvpQYAAA==</trigger_inputs><trigger_outputs/><trigger_type>weekly</trigger_type><updation_source/></sys_hub_trigger_instance_v2><sys_hub_action_instance_v2 action="delete_multiple" query="flow=1a4b75f7c3cd32101d9cb7ddd40131a5"/><sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=1a4b75f7c3cd32101d9cb7ddd40131a5"/><sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=1a4b75f7c3cd32101d9cb7ddd40131a5"/><sys_hub_pill_compound action="delete_multiple" query="attached_to=1a4b75f7c3cd32101d9cb7ddd40131a5"/><sys_hub_flow_variable action="delete_multiple" query="model=1a4b75f7c3cd32101d9cb7ddd40131a5"/><sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_1a4b75f7c3cd32101d9cb7ddd40131a5"/><sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_1a4b75f7c3cd32101d9cb7ddd40131a5"/><sys_flow_trigger_plan action="delete_multiple" query="plan_id=1a4b75f7c3cd32101d9cb7ddd40131a5"/><sys_flow_subflow_plan action="delete_multiple" query="plan_id=1a4b75f7c3cd32101d9cb7ddd40131a5"/></record_update>]]></payload>
+        <payload_hash>26585258</payload_hash>
+        <record_name>Weekly Revenue Flow 2.0</record_name>
+        <reverted_from/>
+        <source>9c640684c3d5b2101d9cb7ddd40131a3</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 10:44:26</sys_created_on>
+        <sys_id>525cb57bc3cd32101d9cb7ddd4013129</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_recorded_at>19a7cd10bba0000001</sys_recorded_at>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-14 05:58:00</sys_updated_on>
+        <type>Flow</type>
+        <update_guid>565cb57b35cd32102193f1093990e328</update_guid>
+        <update_guid_history>565cb57b35cd32102193f1093990e328:26585258,314cf17b4dcd3210305a0a9895892759:512068702,314cf17b4dcd3210305a0a9895892759:512068702,57fbf53b8fcd3210912a31b90aa429c2:720465575,57fbf53b8fcd3210912a31b90aa429c2:720465575,58fb393b52cd32104831742637ee38a3:-811150009,58fb393b52cd32104831742637ee38a3:-811150009,d0bb713b8fcd3210d28dc1dec0532a54:1601390542,d0bb713b8fcd3210d28dc1dec0532a54:1601390542,518b3df753cd3210a6a97cf8c582fda3:-709643617,518b3df753cd3210a6a97cf8c582fda3:-709643617,124bb5f7fdcd32108bcdf5591c89230d:-105364531</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 10:48:36</sys_created_on>
+        <sys_db_object display_value="" name="sys_hub_flow">sys_hub_flow</sys_db_object>
+        <sys_id>1b30508bff7f4134987051966540f944</sys_id>
+        <sys_metadata>1a4b75f7c3cd32101d9cb7ddd40131a5</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Weekly Revenue Flow 2.0</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_scope_delete display_value="">109e77d9a5cd48089e55f324d2f94721</sys_scope_delete>
+        <sys_update_name>sys_hub_flow_1a4b75f7c3cd32101d9cb7ddd40131a5</sys_update_name>
+        <sys_update_version display_value="sys_hub_flow_1a4b75f7c3cd32101d9cb7ddd40131a5">525cb57bc3cd32101d9cb7ddd4013129</sys_update_version>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 10:48:36</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_row">
+    <sp_row action="DELETE">
+        <class_name/>
+        <order>1</order>
+        <semantic_tag/>
+        <sp_column/>
+        <sp_container display_value="Page for MS-WR - Container 1">29563131c341b2101d9cb7ddd40131a6</sp_container>
+        <sys_class_name>sp_row</sys_class_name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-07 05:10:40</sys_created_on>
+        <sys_id>366631f5c301b2101d9cb7ddd4013157</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sp_row_366631f5c301b2101d9cb7ddd4013157</sys_update_name>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-07 05:10:40</sys_updated_on>
+    </sp_row>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</application>
+        <file_path/>
+        <instance_id>4ace896a2b1b5e14eafcfcd2ce91bf97</instance_id>
+        <instance_name>dev293373</instance_name>
+        <name>sp_row_366631f5c301b2101d9cb7ddd4013157</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_row"><sp_row action="INSERT_OR_UPDATE"><class_name/><order>1</order><semantic_tag/><sp_column/><sp_container display_value="Page for MS-WR - Container 1">29563131c341b2101d9cb7ddd40131a6</sp_container><sys_class_name>sp_row</sys_class_name><sys_created_by>tejas</sys_created_by><sys_created_on>2025-11-07 05:10:40</sys_created_on><sys_id>366631f5c301b2101d9cb7ddd4013157</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1</sys_name><sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package><sys_policy/><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_update_name>sp_row_366631f5c301b2101d9cb7ddd4013157</sys_update_name><sys_updated_by>tejas</sys_updated_by><sys_updated_on>2025-11-07 05:10:40</sys_updated_on></sp_row></record_update>]]></payload>
+        <payload_hash>1721515456</payload_hash>
+        <record_name>1</record_name>
+        <reverted_from/>
+        <source>074d6425c34132101d9cb7ddd4013107</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-07 05:10:40</sys_created_on>
+        <sys_id>fe6631f5c301b2101d9cb7ddd4013159</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a5cb953440000001</sys_recorded_at>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-07 05:10:40</sys_updated_on>
+        <type>Row</type>
+        <update_guid>366631f51901b21073b9d8cde8bbcd59</update_guid>
+        <update_guid_history>366631f51901b21073b9d8cde8bbcd59:1721515456</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="1">c8d5768ac38532101d9cb7ddd40131de</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-08 04:26:08</sys_created_on>
+        <sys_db_object display_value="" name="sp_row">sp_row</sys_db_object>
+        <sys_id>60980b27f6c04cc6929f26fb2530f859</sys_id>
+        <sys_metadata>366631f5c301b2101d9cb7ddd4013157</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_scope_delete display_value="">109e77d9a5cd48089e55f324d2f94721</sys_scope_delete>
+        <sys_update_name>sp_row_366631f5c301b2101d9cb7ddd4013157</sys_update_name>
+        <sys_update_version display_value="sp_row_366631f5c301b2101d9cb7ddd4013157">fe6631f5c301b2101d9cb7ddd4013159</sys_update_version>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-08 04:26:08</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

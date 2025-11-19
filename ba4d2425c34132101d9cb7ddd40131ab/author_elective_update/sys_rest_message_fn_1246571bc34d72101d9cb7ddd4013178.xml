@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn">
+    <sys_rest_message_fn action="DELETE">
+        <authentication_type>inherit_from_parent</authentication_type>
+        <basic_auth_password/>
+        <basic_auth_profile/>
+        <basic_auth_user/>
+        <content/>
+        <function_name>Default GET</function_name>
+        <http_method>get</http_method>
+        <lock>false</lock>
+        <oauth2_profile/>
+        <protocol_name/>
+        <qualified_name>Send Revenue Data to Power BI [ Default GET ]</qualified_name>
+        <rest_endpoint>https://api.powerbi.com/beta/21fa68cd-b00a-45bb-92d8-1a20cd3fe9c5/datasets/5efe8306-4c7d-41f8-867d-e97e92aa9ef0/rows?experience=power-bi&amp;key=IP2ieICNnPmdubrecl%2Bz6Js15RNF%2FNY7dlAcJeGYdjQOxlbygLf6TD8</rest_endpoint>
+        <rest_message display_value="Send Revenue Data to Power BI">c7061b1bc34d72101d9cb7ddd4013198</rest_message>
+        <sys_class_name>sys_rest_message_fn</sys_class_name>
+        <sys_created_by>likith</sys_created_by>
+        <sys_created_on>2025-11-12 04:00:24</sys_created_on>
+        <sys_id>1246571bc34d72101d9cb7ddd4013178</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Default GET</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_rest_message_fn_1246571bc34d72101d9cb7ddd4013178</sys_update_name>
+        <sys_updated_by>likith</sys_updated_by>
+        <sys_updated_on>2025-11-12 04:00:24</sys_updated_on>
+        <use_basic_auth>false</use_basic_auth>
+        <use_mid_server/>
+        <use_mutual_auth>false</use_mutual_auth>
+    </sys_rest_message_fn>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</application>
+        <file_path/>
+        <instance_id>4ace896a2b1b5e14eafcfcd2ce91bf97</instance_id>
+        <instance_name>dev293373</instance_name>
+        <name>sys_rest_message_fn_1246571bc34d72101d9cb7ddd4013178</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn"><sys_rest_message_fn action="INSERT_OR_UPDATE"><authentication_type>inherit_from_parent</authentication_type><basic_auth_password/><basic_auth_profile/><basic_auth_user/><content/><function_name>Default GET</function_name><http_method>get</http_method><lock>false</lock><oauth2_profile/><protocol_name/><qualified_name>Send Revenue Data to Power BI [ Default GET ]</qualified_name><rest_endpoint>https://api.powerbi.com/beta/21fa68cd-b00a-45bb-92d8-1a20cd3fe9c5/datasets/5efe8306-4c7d-41f8-867d-e97e92aa9ef0/rows?experience=power-bi&amp;key=IP2ieICNnPmdubrecl%2Bz6Js15RNF%2FNY7dlAcJeGYdjQOxlbygLf6TD8</rest_endpoint><rest_message display_value="Send Revenue Data to Power BI">c7061b1bc34d72101d9cb7ddd4013198</rest_message><sys_class_name>sys_rest_message_fn</sys_class_name><sys_created_by>likith</sys_created_by><sys_created_on>2025-11-12 04:00:24</sys_created_on><sys_id>1246571bc34d72101d9cb7ddd4013178</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Default GET</sys_name><sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package><sys_policy/><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_update_name>sys_rest_message_fn_1246571bc34d72101d9cb7ddd4013178</sys_update_name><sys_updated_by>likith</sys_updated_by><sys_updated_on>2025-11-12 04:00:24</sys_updated_on><use_basic_auth>false</use_basic_auth><use_mid_server/><use_mutual_auth>false</use_mutual_auth></sys_rest_message_fn></record_update>]]></payload>
+        <payload_hash>-1999125846</payload_hash>
+        <record_name>Default GET</record_name>
+        <reverted_from/>
+        <source>9c640684c3d5b2101d9cb7ddd40131a3</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>likith</sys_created_by>
+        <sys_created_on>2025-11-12 04:00:24</sys_created_on>
+        <sys_id>5246df1bc34d72101d9cb7ddd40131c8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_recorded_at>19a7638cb9f0000001</sys_recorded_at>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-14 05:58:01</sys_updated_on>
+        <type>HTTP Method</type>
+        <update_guid>9a46571b8a4d72101bfc9f6c51b1407a</update_guid>
+        <update_guid_history>9a46571b8a4d72101bfc9f6c51b1407a:-1999125846</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>likith</sys_created_by>
+        <sys_created_on>2025-11-12 04:17:53</sys_created_on>
+        <sys_db_object display_value="" name="sys_rest_message_fn">sys_rest_message_fn</sys_db_object>
+        <sys_id>031c3a2eac1846f98df999f3b2840bb1</sys_id>
+        <sys_metadata>1246571bc34d72101d9cb7ddd4013178</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Default GET</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_scope_delete display_value="">109e77d9a5cd48089e55f324d2f94721</sys_scope_delete>
+        <sys_update_name>sys_rest_message_fn_1246571bc34d72101d9cb7ddd4013178</sys_update_name>
+        <sys_update_version display_value="sys_rest_message_fn_1246571bc34d72101d9cb7ddd4013178">5246df1bc34d72101d9cb7ddd40131c8</sys_update_version>
+        <sys_updated_by>likith</sys_updated_by>
+        <sys_updated_on>2025-11-12 04:17:53</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

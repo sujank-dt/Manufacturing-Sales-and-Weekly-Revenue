@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
     <sys_ux_app_route action="INSERT_OR_UPDATE">
-        <app_config display_value="User Workspace App Config">f1880dad26c13210d8d9fadc517cf44c</app_config>
+        <app_config/>
         <description/>
         <extension_point/>
         <fields>globalSearchViewConfigId</fields>

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_screen">
     <sys_ux_screen action="INSERT_OR_UPDATE">
         <active>true</active>
-        <app_config display_value="User Workspace App Config">f1880dad26c13210d8d9fadc517cf44c</app_config>
+        <app_config/>
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
         <disable_interoperable>false</disable_interoperable>
         <event_mappings/>
-        <macroponent display_value="Weekly Financial Reports">4898cdadc3c132101d9cb7ddd40131a9</macroponent>
+        <macroponent display_value="Weekly Financial Reports Record Page">4898cdadc3c132101d9cb7ddd40131a9</macroponent>
         <macroponent_config/>
         <name>Weekly Financial Reports Record Page</name>
         <order>100</order>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-06 07:39:44</sys_created_on>
+        <sys_id>efdec1a9c30532101d9cb7ddd4013162</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.x_1733933_manufa_0.admin</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_security_acl display_value="">789e8d69c30532101d9cb7ddd401314b</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_efdec1a9c30532101d9cb7ddd4013162</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-06 07:39:44</sys_updated_on>
+        <sys_user_role display_value="x_1733933_manufa_0.admin" name="x_1733933_manufa_0.admin">c74d6425c34132101d9cb7ddd401310d</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</application>
+        <file_path/>
+        <instance_id>4ace896a2b1b5e14eafcfcd2ce91bf97</instance_id>
+        <instance_name>dev293373</instance_name>
+        <name>sys_security_acl_role_efdec1a9c30532101d9cb7ddd4013162</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-06 07:39:44</sys_created_on><sys_id>efdec1a9c30532101d9cb7ddd4013162</sys_id><sys_mod_count>0</sys_mod_count><sys_name>.x_1733933_manufa_0.admin</sys_name><sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package><sys_policy/><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_security_acl display_value="">789e8d69c30532101d9cb7ddd401314b</sys_security_acl><sys_update_name>sys_security_acl_role_efdec1a9c30532101d9cb7ddd4013162</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-06 07:39:44</sys_updated_on><sys_user_role display_value="x_1733933_manufa_0.admin" name="x_1733933_manufa_0.admin">c74d6425c34132101d9cb7ddd401310d</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>2143503116</payload_hash>
+        <record_name>.x_1733933_manufa_0.admin</record_name>
+        <reverted_from/>
+        <source>9c640684c3d5b2101d9cb7ddd40131a3</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-06 07:39:44</sys_created_on>
+        <sys_id>6cfe85a9c30532101d9cb7ddd40131c7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_recorded_at>19a581b70ee0000001</sys_recorded_at>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-14 05:58:08</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>a0fe85a914053210eba5a83238ccadc7</update_guid>
+        <update_guid_history>a0fe85a914053210eba5a83238ccadc7:2143503116</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value=".x_1733933_manufa_0.admin">6b046de9c38532101d9cb7ddd401310a</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-06 09:11:58</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>293c67b512c3430eabe9e0213b3f6144</sys_id>
+        <sys_metadata>efdec1a9c30532101d9cb7ddd4013162</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.x_1733933_manufa_0.admin</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_scope_delete display_value="">109e77d9a5cd48089e55f324d2f94721</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_efdec1a9c30532101d9cb7ddd4013162</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_efdec1a9c30532101d9cb7ddd4013162">6cfe85a9c30532101d9cb7ddd40131c7</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-06 09:11:58</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

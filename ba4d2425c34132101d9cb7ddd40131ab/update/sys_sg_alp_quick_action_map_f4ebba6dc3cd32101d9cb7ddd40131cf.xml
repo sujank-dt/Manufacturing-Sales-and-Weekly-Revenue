@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_alp_quick_action_map">
     <sys_sg_alp_quick_action_map action="INSERT_OR_UPDATE">
-        <applet_launcher display_value="">a8eb7a6dc3cd32101d9cb7ddd40131c2</applet_launcher>
+        <applet_launcher/>
         <order/>
         <quick_action_button display_value="Chat">81e9d8247320330018eea18d4ef6a74e</quick_action_button>
         <sys_class_name>sys_sg_alp_quick_action_map</sys_class_name>

@@ -6,7 +6,7 @@
         <disable_auto_reflow>false</disable_auto_reflow>
         <disable_interoperable>false</disable_interoperable>
         <event_mappings/>
-        <macroponent display_value="Sales">3022c37dc309b2101d9cb7ddd40131e8</macroponent>
+        <macroponent display_value="Sales Record Page">3022c37dc309b2101d9cb7ddd40131e8</macroponent>
         <macroponent_config/>
         <name>Sales Record Page</name>
         <order>100</order>

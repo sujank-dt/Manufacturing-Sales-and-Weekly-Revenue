@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1b88b865c38132101d9cb7ddd40131bb" label="Weekly Financial Reports" max_length="40" name="x_1733933_manufa_0_weekly_financial_reports" text_index="true" type="collection">
+        <element label="Week End" max_length="255" name="week_end" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Total Revenue" max_length="255" name="total_revenue" type="integer"/>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element label="Total Sales Count" max_length="255" name="total_sales_count" type="integer"/>
+        <element label="Week Number" max_length="255" name="week_number" type="integer"/>
+        <element display="true" label="Week Start" max_length="255" name="week_start" type="glide_date"/>
+        <index name="index">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_visibility">
     <par_dashboard_visibility action="INSERT_OR_UPDATE">
         <dashboard display_value="User Workspace">fc9801edc3c132101d9cb7ddd4013193</dashboard>
-        <experience display_value="User Workspace">31880dadcec1321008f8e5435c79df4d</experience>
+        <experience/>
         <sys_class_name>par_dashboard_visibility</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-11-06 07:11:56</sys_created_on>

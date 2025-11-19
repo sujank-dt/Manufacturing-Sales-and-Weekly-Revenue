@@ -2,7 +2,7 @@
     <sys_ux_client_script action="INSERT_OR_UPDATE">
         <controller_preset/>
         <includes/>
-        <macroponent display_value="Sales">7b88cdadc3c132101d9cb7ddd4013183</macroponent>
+        <macroponent display_value="Sales Record Page">7b88cdadc3c132101d9cb7ddd4013183</macroponent>
         <name>viewport_gph/initiallyCollapsed</name>
         <preset/>
         <required_translations>[]</required_translations>

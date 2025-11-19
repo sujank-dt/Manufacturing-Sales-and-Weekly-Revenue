@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="db9670a1c38132101d9cb7ddd40131cc" label="Sales" max_length="40" name="x_1733933_manufa_0_sales" text_index="true" type="collection">
+        <element display="true" label="Sale Date" max_length="255" name="sale_date" type="glide_date_time"/>
+        <element label="Customer" max_length="32" name="customer" reference="x_1733933_manufa_0_customers" type="reference"/>
+        <element label="Product" max_length="32" name="product" reference="x_1733933_manufa_0_products" type="reference"/>
+        <element default="javascript:gs.getUserID()" dynamic_default_value="90d1921e5f510100a9ad2572f2b477fe" label="Sold By" max_length="32" name="sold_by" reference="sys_user" reference_qual="roles=x_1733933_manufa_0.user^EQ" reference_qual_condition="roles=x_1733933_manufa_0.user^EQ" type="reference" use_dynamic_default="true"/>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Sale ID" max_length="40" name="number" type="string"/>
+        <element label="Total Amount (in ₹)" max_length="255" name="total_amount" read_only="true" type="integer"/>
+        <element label="Quantity" max_length="255" name="quantity" type="integer"/>
+        <index name="index">
+            <element name="customer"/>
+        </index>
+        <index name="index2">
+            <element name="product"/>
+        </index>
+        <index name="index3">
+            <element name="sold_by"/>
+        </index>
+        <index name="index4">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

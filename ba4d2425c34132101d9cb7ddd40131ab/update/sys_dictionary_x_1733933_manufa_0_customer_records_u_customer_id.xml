@@ -47,7 +47,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-11-06 06:49:01</sys_created_on>
-        <sys_id>a15385a5c3c132101d9cb7ddd4013104</sys_id>
         <sys_name>Customer ID</sys_name>
         <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
         <sys_policy/>

@@ -47,11 +47,10 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>tejas</sys_created_by>
         <sys_created_on>2025-11-06 05:51:28</sys_created_on>
-        <sys_id>6e26b461c38132101d9cb7ddd401311a</sys_id>
         <sys_name>SPOC</sys_name>
-        <sys_package display_value="Manufacturing Sales &amp;amp; Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Manufacturing Sales &amp;amp; Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
         <sys_update_name>sys_dictionary_x_1733933_manufa_0_customers_spoc</sys_update_name>
         <sys_updated_by>tejas</sys_updated_by>
         <sys_updated_on>2025-11-06 05:51:30</sys_updated_on>

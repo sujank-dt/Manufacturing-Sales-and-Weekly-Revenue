@@ -1,0 +1,709 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic">
+    <sys_cb_topic action="DELETE">
+        <applicability/>
+        <applicability_mode>query</applicability_mode>
+        <autopilot_topic>false</autopilot_topic>
+        <category/>
+        <channels/>
+        <connect_queue/>
+        <context_profiles/>
+        <description>The topic is used to collect the information and validate if user is not identified in the system. This is a template topic. The topic author has to clone this and modify this as per the channel requirements.</description>
+        <dialog_acts_enabled>false</dialog_acts_enabled>
+        <expose_on_palette>false</expose_on_palette>
+        <flexible_conversation_switching>false</flexible_conversation_switching>
+        <foundational>false</foundational>
+        <graph>{
+  "graph_api_version": "1.0.82",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "4b3a3d0066cc46339cad411bb24254ec": {
+          "id": "4b3a3d0066cc46339cad411bb24254ec",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          },
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          }
+        },
+        "a7de340bba054d11925d46a71098c66d": {
+          "id": "a7de340bba054d11925d46a71098c66d",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          },
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          }
+        },
+        "aeaa005fa9c049cab23aadee58fa511b": {
+          "id": "aeaa005fa9c049cab23aadee58fa511b",
+          "stepType": "TextPrompt",
+          "name": "User Id",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Enter your user id"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "8e868b57d0034206bc941f2970456489",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "detailDescription": "",
+          "requestFeedback": true,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "hasCardHeader": false
+        },
+        "5981c7d490e64d549673b34d0acb60d3": {
+          "id": "5981c7d490e64d549673b34d0acb60d3",
+          "stepType": "TextPrompt",
+          "name": "OfficePhone",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Enter your office phone number"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "7f396a919fdc44f0a184b2a86795592b",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "detailDescription": "",
+          "requestFeedback": true,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "hasCardHeader": false
+        },
+        "97ce60e3462342fd9418f24adfb70980": {
+          "id": "97ce60e3462342fd9418f24adfb70980",
+          "name": "Script Node",
+          "script": "(function execute() {\n    var gr = new GlideRecord(\"sys_user\");\n    gr.addQuery(\"user_name\", vaInputs.user_id);\n    gr.addQuery(\"phone\", vaInputs.officephone);\n    gr.query();\n    if(gr.next()) {\n        vaVars.global_linkaccount_verification_userid = gr.getValue(\"sys_id\");\n    } else {\n        vaVars.global_linkaccount_verification_userid = \"\";\n    }\n})()\n",
+          "stepType": "ScriptAction",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          }
+        },
+        "3dc768e485a24ba0bb6abc5cb2c7844e": {
+          "id": "3dc768e485a24ba0bb6abc5cb2c7844e",
+          "stepType": "TextOutput",
+          "name": "hello message",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": ""
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.user_id}}",
+                        "displayValue": "Input Variables➛User Id"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": "how can i help you"
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "2847456be76a4851979772b8f714a952"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        }
+      },
+      "edges": [
+        {
+          "id": "4c27f84456a34161b18518bcd4ac97f3",
+          "edgeType": "Edge",
+          "source": "aeaa005fa9c049cab23aadee58fa511b",
+          "target": "5981c7d490e64d549673b34d0acb60d3",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "ec24d67d080e463a83196646fb5486c1",
+          "edgeType": "Edge",
+          "source": "5981c7d490e64d549673b34d0acb60d3",
+          "target": "97ce60e3462342fd9418f24adfb70980",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "8471a2cd5d064a038a4dc4f2daf02e71",
+          "edgeType": "Edge",
+          "source": "97ce60e3462342fd9418f24adfb70980",
+          "target": "a7de340bba054d11925d46a71098c66d",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "8ecf6cdbe64440c4991ffafad0934015",
+          "edgeType": "Edge",
+          "source": "4b3a3d0066cc46339cad411bb24254ec",
+          "target": "3dc768e485a24ba0bb6abc5cb2c7844e",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "975d2379b2ee485981fc23b166c0b40c",
+          "edgeType": "Edge",
+          "source": "3dc768e485a24ba0bb6abc5cb2c7844e",
+          "target": "aeaa005fa9c049cab23aadee58fa511b",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "7e6a10e1c00548bcbfe58148c57df6b0": {
+      "category": "vaInputs",
+      "id": "7e6a10e1c00548bcbfe58148c57df6b0",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "8e868b57d0034206bc941f2970456489": {
+      "id": "8e868b57d0034206bc941f2970456489",
+      "name": "user_id",
+      "label": "User Id",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTY2MjAzMTg3MjU1MyBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "aeaa005fa9c049cab23aadee58fa511b",
+      "isHidden": false
+    },
+    "7f396a919fdc44f0a184b2a86795592b": {
+      "id": "7f396a919fdc44f0a184b2a86795592b",
+      "name": "officephone",
+      "label": "OfficePhone",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTY2MjAzMTg5MDQyMiBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "5981c7d490e64d549673b34d0acb60d3",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <key_phrases>Account Link Validation,Account Link User Validation(Template)</key_phrases>
+        <library>false</library>
+        <live_agent>false</live_agent>
+        <model_type>nlu_keyword</model_type>
+        <modify_confirmation_enabled>false</modify_confirmation_enabled>
+        <name>Account Link Validation</name>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider/>
+        <palette_label/>
+        <roles>public</roles>
+        <root_topic_id>c76c35abeb2951102b57e5306952288d</root_topic_id>
+        <secure_custom_input_control>false</secure_custom_input_control>
+        <source_topic_id>c76c35abeb2951102b57e5306952288d</source_topic_id>
+        <sys_class_name>sys_cb_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-07 05:19:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>306875f1c341b2101d9cb7ddd40131fb</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Account Link Validation</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_cb_topic_306875f1c341b2101d9cb7ddd40131fb</sys_update_name>
+        <sys_updated_by>likith</sys_updated_by>
+        <sys_updated_on>2025-11-07 05:27:46</sys_updated_on>
+        <title>Account Link Validation</title>
+        <triggerable_by_notification>false</triggerable_by_notification>
+        <type>STANDARD</type>
+    </sys_cb_topic>
+    <sys_translated_text action="DELETE" query="documentkey=306875f1c341b2101d9cb7ddd40131fb"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</application>
+        <file_path/>
+        <instance_id>4ace896a2b1b5e14eafcfcd2ce91bf97</instance_id>
+        <instance_name>dev293373</instance_name>
+        <name>sys_cb_topic_306875f1c341b2101d9cb7ddd40131fb</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic"><sys_cb_topic action="INSERT_OR_UPDATE"><applicability/><applicability_mode>query</applicability_mode><autopilot_topic>false</autopilot_topic><category/><channels/><connect_queue/><context_profiles/><description>The topic is used to collect the information and validate if user is not identified in the system. This is a template topic. The topic author has to clone this and modify this as per the channel requirements.</description><dialog_acts_enabled>false</dialog_acts_enabled><expose_on_palette>false</expose_on_palette><flexible_conversation_switching>false</flexible_conversation_switching><foundational>false</foundational><graph>{
+  "graph_api_version": "1.0.82",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "4b3a3d0066cc46339cad411bb24254ec": {
+          "id": "4b3a3d0066cc46339cad411bb24254ec",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          },
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          }
+        },
+        "a7de340bba054d11925d46a71098c66d": {
+          "id": "a7de340bba054d11925d46a71098c66d",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          },
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          }
+        },
+        "aeaa005fa9c049cab23aadee58fa511b": {
+          "id": "aeaa005fa9c049cab23aadee58fa511b",
+          "stepType": "TextPrompt",
+          "name": "User Id",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Enter your user id"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "8e868b57d0034206bc941f2970456489",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "detailDescription": "",
+          "requestFeedback": true,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "hasCardHeader": false
+        },
+        "5981c7d490e64d549673b34d0acb60d3": {
+          "id": "5981c7d490e64d549673b34d0acb60d3",
+          "stepType": "TextPrompt",
+          "name": "OfficePhone",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Enter your office phone number"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "7f396a919fdc44f0a184b2a86795592b",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "detailDescription": "",
+          "requestFeedback": true,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "hasCardHeader": false
+        },
+        "97ce60e3462342fd9418f24adfb70980": {
+          "id": "97ce60e3462342fd9418f24adfb70980",
+          "name": "Script Node",
+          "script": "(function execute() {\n    var gr = new GlideRecord(\"sys_user\");\n    gr.addQuery(\"user_name\", vaInputs.user_id);\n    gr.addQuery(\"phone\", vaInputs.officephone);\n    gr.query();\n    if(gr.next()) {\n        vaVars.global_linkaccount_verification_userid = gr.getValue(\"sys_id\");\n    } else {\n        vaVars.global_linkaccount_verification_userid = \"\";\n    }\n})()\n",
+          "stepType": "ScriptAction",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          }
+        },
+        "3dc768e485a24ba0bb6abc5cb2c7844e": {
+          "id": "3dc768e485a24ba0bb6abc5cb2c7844e",
+          "stepType": "TextOutput",
+          "name": "hello message",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": ""
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.user_id}}",
+                        "displayValue": "Input Variables➛User Id"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": "how can i help you"
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "2847456be76a4851979772b8f714a952"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        }
+      },
+      "edges": [
+        {
+          "id": "4c27f84456a34161b18518bcd4ac97f3",
+          "edgeType": "Edge",
+          "source": "aeaa005fa9c049cab23aadee58fa511b",
+          "target": "5981c7d490e64d549673b34d0acb60d3",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "ec24d67d080e463a83196646fb5486c1",
+          "edgeType": "Edge",
+          "source": "5981c7d490e64d549673b34d0acb60d3",
+          "target": "97ce60e3462342fd9418f24adfb70980",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "8471a2cd5d064a038a4dc4f2daf02e71",
+          "edgeType": "Edge",
+          "source": "97ce60e3462342fd9418f24adfb70980",
+          "target": "a7de340bba054d11925d46a71098c66d",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "8ecf6cdbe64440c4991ffafad0934015",
+          "edgeType": "Edge",
+          "source": "4b3a3d0066cc46339cad411bb24254ec",
+          "target": "3dc768e485a24ba0bb6abc5cb2c7844e",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "975d2379b2ee485981fc23b166c0b40c",
+          "edgeType": "Edge",
+          "source": "3dc768e485a24ba0bb6abc5cb2c7844e",
+          "target": "aeaa005fa9c049cab23aadee58fa511b",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "7e6a10e1c00548bcbfe58148c57df6b0": {
+      "category": "vaInputs",
+      "id": "7e6a10e1c00548bcbfe58148c57df6b0",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "8e868b57d0034206bc941f2970456489": {
+      "id": "8e868b57d0034206bc941f2970456489",
+      "name": "user_id",
+      "label": "User Id",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTY2MjAzMTg3MjU1MyBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "aeaa005fa9c049cab23aadee58fa511b",
+      "isHidden": false
+    },
+    "7f396a919fdc44f0a184b2a86795592b": {
+      "id": "7f396a919fdc44f0a184b2a86795592b",
+      "name": "officephone",
+      "label": "OfficePhone",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTY2MjAzMTg5MDQyMiBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "5981c7d490e64d549673b34d0acb60d3",
+      "isHidden": false
+    }
+  }
+}</graph><key_phrases>Account Link Validation,Account Link User Validation(Template)</key_phrases><library>false</library><live_agent>false</live_agent><model_type>nlu_keyword</model_type><modify_confirmation_enabled>false</modify_confirmation_enabled><name>Account Link Validation</name><nlu_intent/><nlu_intent_label/><nlu_model/><nlu_model_label/><nlu_provider/><palette_label/><roles>public</roles><root_topic_id>c76c35abeb2951102b57e5306952288d</root_topic_id><secure_custom_input_control>false</secure_custom_input_control><source_topic_id>c76c35abeb2951102b57e5306952288d</source_topic_id><sys_class_name>sys_cb_topic</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-07 05:19:17</sys_created_on><sys_domain>global</sys_domain><sys_id>306875f1c341b2101d9cb7ddd40131fb</sys_id><sys_mod_count>2</sys_mod_count><sys_name>Account Link Validation</sys_name><sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package><sys_policy/><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_update_name>sys_cb_topic_306875f1c341b2101d9cb7ddd40131fb</sys_update_name><sys_updated_by>likith</sys_updated_by><sys_updated_on>2025-11-07 05:27:46</sys_updated_on><title>Account Link Validation</title><triggerable_by_notification>false</triggerable_by_notification><type>STANDARD</type></sys_cb_topic><sys_translated_text action="delete_multiple" query="documentkey=306875f1c341b2101d9cb7ddd40131fb"/></record_update>]]></payload>
+        <payload_hash>675215946</payload_hash>
+        <record_name>Account Link Validation</record_name>
+        <reverted_from/>
+        <source>074d6425c34132101d9cb7ddd4013107</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>likith</sys_created_by>
+        <sys_created_on>2025-11-07 05:27:47</sys_created_on>
+        <sys_id>515afdb5c341b2101d9cb7ddd4013149</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a5cc8fc5b0000001</sys_recorded_at>
+        <sys_updated_by>likith</sys_updated_by>
+        <sys_updated_on>2025-11-07 05:27:47</sys_updated_on>
+        <type>Topic</type>
+        <update_guid>dd5a3db5d041b2106aa59c6f6a6af676</update_guid>
+        <update_guid_history>dd5a3db5d041b2106aa59c6f6a6af676:675215946,626839f19841b2104e6c76f052f71c1d:-132145568,fc6875f10f41b210ce2df866e9a814fc:264709910</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>likith</sys_created_by>
+        <sys_created_on>2025-11-10 07:53:31</sys_created_on>
+        <sys_db_object display_value="" name="sys_cb_topic">sys_cb_topic</sys_db_object>
+        <sys_id>3461492d8923427aa6be217169b53ce4</sys_id>
+        <sys_metadata>306875f1c341b2101d9cb7ddd40131fb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Account Link Validation</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_scope_delete display_value="">109e77d9a5cd48089e55f324d2f94721</sys_scope_delete>
+        <sys_update_name>sys_cb_topic_306875f1c341b2101d9cb7ddd40131fb</sys_update_name>
+        <sys_update_version display_value="sys_cb_topic_306875f1c341b2101d9cb7ddd40131fb">515afdb5c341b2101d9cb7ddd4013149</sys_update_version>
+        <sys_updated_by>likith</sys_updated_by>
+        <sys_updated_on>2025-11-10 07:53:31</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn_headers">
+    <sys_rest_message_fn_headers action="DELETE">
+        <name>Content-Type</name>
+        <rest_message_function display_value="">7346935bc34d72101d9cb7ddd4013153</rest_message_function>
+        <sys_class_name>sys_rest_message_fn_headers</sys_class_name>
+        <sys_created_by>likith</sys_created_by>
+        <sys_created_on>2025-11-12 04:11:33</sys_created_on>
+        <sys_id>5056571bc34d72101d9cb7ddd40131b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Content-Type</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_rest_message_fn_headers_5056571bc34d72101d9cb7ddd40131b4</sys_update_name>
+        <sys_updated_by>likith</sys_updated_by>
+        <sys_updated_on>2025-11-12 04:11:33</sys_updated_on>
+        <value>application/json</value>
+    </sys_rest_message_fn_headers>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</application>
+        <file_path/>
+        <instance_id>4ace896a2b1b5e14eafcfcd2ce91bf97</instance_id>
+        <instance_name>dev293373</instance_name>
+        <name>sys_rest_message_fn_headers_5056571bc34d72101d9cb7ddd40131b4</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn_headers"><sys_rest_message_fn_headers action="INSERT_OR_UPDATE"><name>Content-Type</name><rest_message_function display_value="">7346935bc34d72101d9cb7ddd4013153</rest_message_function><sys_class_name>sys_rest_message_fn_headers</sys_class_name><sys_created_by>likith</sys_created_by><sys_created_on>2025-11-12 04:11:33</sys_created_on><sys_id>5056571bc34d72101d9cb7ddd40131b4</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Content-Type</sys_name><sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package><sys_policy/><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_update_name>sys_rest_message_fn_headers_5056571bc34d72101d9cb7ddd40131b4</sys_update_name><sys_updated_by>likith</sys_updated_by><sys_updated_on>2025-11-12 04:11:33</sys_updated_on><value>application/json</value></sys_rest_message_fn_headers></record_update>]]></payload>
+        <payload_hash>-949562365</payload_hash>
+        <record_name>Content-Type</record_name>
+        <reverted_from/>
+        <source>9c640684c3d5b2101d9cb7ddd40131a3</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>likith</sys_created_by>
+        <sys_created_on>2025-11-12 04:11:33</sys_created_on>
+        <sys_id>a1d8171fc34d72101d9cb7ddd4013178</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_recorded_at>19a7642ff390000001</sys_recorded_at>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-14 05:58:01</sys_updated_on>
+        <type>HTTP Headers</type>
+        <update_guid>e5d8171fa84d721058157cecb3df6077</update_guid>
+        <update_guid_history>e5d8171fa84d721058157cecb3df6077:-949562365</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>likith</sys_created_by>
+        <sys_created_on>2025-11-12 04:17:53</sys_created_on>
+        <sys_db_object display_value="" name="sys_rest_message_fn_headers">sys_rest_message_fn_headers</sys_db_object>
+        <sys_id>76fc67f46ce540fc9794cd615b219a90</sys_id>
+        <sys_metadata>5056571bc34d72101d9cb7ddd40131b4</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Content-Type</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_scope_delete display_value="">109e77d9a5cd48089e55f324d2f94721</sys_scope_delete>
+        <sys_update_name>sys_rest_message_fn_headers_5056571bc34d72101d9cb7ddd40131b4</sys_update_name>
+        <sys_update_version display_value="sys_rest_message_fn_headers_5056571bc34d72101d9cb7ddd40131b4">a1d8171fc34d72101d9cb7ddd4013178</sys_update_version>
+        <sys_updated_by>likith</sys_updated_by>
+        <sys_updated_on>2025-11-12 04:17:53</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

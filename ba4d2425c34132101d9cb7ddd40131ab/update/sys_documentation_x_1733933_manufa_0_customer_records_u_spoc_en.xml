@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_spoc" label="SPOC" language="en" table="x_1733933_manufa_0_customer_records">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_spoc</element>
+            <help/>
+            <hint/>
+            <label>SPOC</label>
+            <language>en</language>
+            <name>x_1733933_manufa_0_customer_records</name>
+            <plural>SPOCs</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-06 06:49:01</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>SPOC</sys_name>
+            <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+            <sys_update_name>sys_documentation_x_1733933_manufa_0_customer_records_u_spoc_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-06 06:49:01</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

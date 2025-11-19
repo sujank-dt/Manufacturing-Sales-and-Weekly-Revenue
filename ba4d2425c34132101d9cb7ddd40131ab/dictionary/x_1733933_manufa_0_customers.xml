@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="3ae4f4edc34132101d9cb7ddd4013110" label="Customers" max_length="40" name="x_1733933_manufa_0_customers" type="collection">
+        <element label="Account Owner" max_length="32" name="account_owner" reference="sys_user" reference_qual="roles=x_1733933_manufa_0.user^EQ" reference_qual_condition="roles=x_1733933_manufa_0.user^EQ" type="reference"/>
+        <element label="Phone No" max_length="255" name="phone_no" type="integer"/>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Customer ID" max_length="40" name="number" type="string"/>
+        <element display="true" label="Customer Name" max_length="40" name="customer_name" type="string"/>
+        <element label="SPOC" max_length="40" name="spoc" type="string"/>
+        <element label="Address" max_length="100" name="address" type="string"/>
+        <index name="index">
+            <element name="account_owner"/>
+        </index>
+        <index name="index2">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

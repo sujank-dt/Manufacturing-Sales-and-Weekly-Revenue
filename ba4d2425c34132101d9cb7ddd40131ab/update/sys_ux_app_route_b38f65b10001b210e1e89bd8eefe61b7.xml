@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
     <sys_ux_app_route action="INSERT_OR_UPDATE">
-        <app_config display_value="Manufacturing Sales and Weekly Revenue Portal App Config">f38f65b13301b2102baf6fbcccd8bb85</app_config>
+        <app_config/>
         <description/>
         <extension_point/>
         <fields/>

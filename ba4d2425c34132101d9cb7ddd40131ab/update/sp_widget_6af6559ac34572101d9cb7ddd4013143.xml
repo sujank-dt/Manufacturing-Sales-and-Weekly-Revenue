@@ -33,4 +33,15 @@
         <sys_updated_on>2025-11-08 16:10:15</sys_updated_on>
         <template><![CDATA[<div><!-- your widget template --></div>]]></template>
     </sp_widget>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>6af6559ac34572101d9cb7ddd4013143</id>
+        <sys_created_by>likith</sys_created_by>
+        <sys_created_on>2025-11-08 16:10:16</sys_created_on>
+        <sys_id>2af6559ac34572101d9cb7ddd4013146</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>likith</sys_updated_by>
+        <sys_updated_on>2025-11-08 16:10:16</sys_updated_on>
+        <table>sp_widget</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
 </record_update>

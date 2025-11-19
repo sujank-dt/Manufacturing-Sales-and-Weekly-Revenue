@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="a1437c2dc34132101d9cb7ddd4013176" label="Products" max_length="40" name="x_1733933_manufa_0_products" type="collection">
+        <element label="Cost Per Unit (in ₹)" max_length="255" name="cost_per_unit" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Product ID" max_length="40" name="number" type="string"/>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element display="true" label="Product Name" max_length="40" name="product_name" type="string"/>
+        <element label="Components Required" max_length="100" name="components_required" type="string"/>
+        <element label="Required time for manufacturing in Days" max_length="255" name="required_time_for_manufacturing_in_days" type="integer"/>
+        <index name="index">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

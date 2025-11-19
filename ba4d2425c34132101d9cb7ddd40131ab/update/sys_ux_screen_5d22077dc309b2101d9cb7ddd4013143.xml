@@ -6,7 +6,7 @@
         <disable_auto_reflow>false</disable_auto_reflow>
         <disable_interoperable>false</disable_interoperable>
         <event_mappings/>
-        <macroponent display_value="Weekly Financial Reports">8122077dc309b2101d9cb7ddd401310c</macroponent>
+        <macroponent display_value="Weekly Financial Reports Record Page">8122077dc309b2101d9cb7ddd401310c</macroponent>
         <macroponent_config/>
         <name>Weekly Financial Reports Record Page</name>
         <order>100</order>

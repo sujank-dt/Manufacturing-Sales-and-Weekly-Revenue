@@ -2,7 +2,7 @@
     <par_dashboard_tab action="INSERT_OR_UPDATE">
         <active>true</active>
         <background_color/>
-        <dashboard display_value="User Workspace 2">7922477dc309b2101d9cb7ddd401318a</dashboard>
+        <dashboard display_value="User Workspace">7922477dc309b2101d9cb7ddd401318a</dashboard>
         <name>Tab</name>
         <order>0</order>
         <sys_class_name>par_dashboard_tab</sys_class_name>

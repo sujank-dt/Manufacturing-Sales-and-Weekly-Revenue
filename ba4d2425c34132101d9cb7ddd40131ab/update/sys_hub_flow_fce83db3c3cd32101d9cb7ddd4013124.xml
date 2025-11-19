@@ -2,13 +2,12 @@
     <sys_hub_flow action="INSERT_OR_UPDATE">
         <access>public</access>
         <acls/>
-        <active>false</active>
+        <active>true</active>
         <annotation/>
-        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=naturalLanguage</attributes>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,timeFromCreateToActivate=452800000,viewActivatedIn=naturalLanguage</attributes>
         <authored_on_release_version>28100</authored_on_release_version>
         <callable_by_client_api>false</callable_by_client_api>
         <category/>
-        <compiler_build/>
         <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
         <copied_from_name>FlowTemplate_Empty</copied_from_name>
         <description>Weekly Report Email</description>
@@ -16,21 +15,20 @@
         <flow_priority/>
         <generation_source/>
         <internal_name>weekly_report_email</internal_name>
-        <label_cache>[{"name":"123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.total_revenue","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Total Revenue","reference":"","reference_display":"Total Revenue","type":"integer","base_type":"integer","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"total_revenue","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":[null]}},{"name":"123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.week_end","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Week End","reference":"","reference_display":"Week End","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"week_end","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":[null]}},{"name":"123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.week_start","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Week Start","reference":"","reference_display":"Week Start","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"week_start","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":[null]}},{"name":"123055ce-43f5-407d-b2f4-aaaebc3a6840.Record","label":"1 - Look Up Record➛Weekly Financial Reports Record","reference":"x_1733933_manufa_0_weekly_financial_reports","reference_display":"Weekly Financial Reports Record","type":"reference","base_type":"reference","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"770f797a-a9ed-4d0e-8b93-29860fcbe843.Records","label":"1 - Look Up Records➛Weekly Financial Reports Records","reference":"x_1733933_manufa_0_weekly_financial_reports","reference_display":"Weekly Financial Reports","type":"records","base_type":"records","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"770f797a-a9ed-4d0e-8b93-29860fcbe843.__action_status__.message","label":"1 - Look Up Records➛Action Status➛Message","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{},"attributes":{}},{"name":"123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.total_sales_count","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Total Sales Count","reference":"","reference_display":"Total Sales Count","type":"integer","base_type":"integer","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"total_sales_count","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":[null]}}]</label_cache>
-        <latest_snapshot/>
-        <master_snapshot/>
+        <label_cache>[{"name":"123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.total_sales_count","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Total Sales Count","reference":"","reference_display":"Total Sales Count","type":"integer","base_type":"integer","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"total_sales_count","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":[null]}},{"name":"770f797a-a9ed-4d0e-8b93-29860fcbe843.__action_status__.message","label":"1 - Look Up Records➛Action Status➛Message","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{},"attributes":{}},{"name":"770f797a-a9ed-4d0e-8b93-29860fcbe843.Records","label":"1 - Look Up Records➛Weekly Financial Reports Records","reference":"x_1733933_manufa_0_weekly_financial_reports","reference_display":"Weekly Financial Reports","type":"records","base_type":"records","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"123055ce-43f5-407d-b2f4-aaaebc3a6840.Record","label":"1 - Look Up Record➛Weekly Financial Reports Record","reference":"x_1733933_manufa_0_weekly_financial_reports","reference_display":"Weekly Financial Reports","type":"reference","base_type":"reference","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.week_start","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Week Start","reference":"","reference_display":"Week Start","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"week_start","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":[null]}},{"name":"123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.week_end","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Week End","reference":"","reference_display":"Week End","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"week_end","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":[null]}},{"name":"123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.total_revenue","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Total Revenue","reference":"","reference_display":"Total Revenue","type":"integer","base_type":"integer","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"total_revenue","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":[null]}}]</label_cache>
+        <master_snapshot>73283c29c3dd32101d9cb7ddd40131a4</master_snapshot>
         <master_snapshot_digest/>
         <name>Weekly Report Email</name>
         <natlang/>
         <outputs/>
         <pre_compiled>false</pre_compiled>
-        <remote_trigger_id/>
+        <remote_trigger_id>80383c29c3dd32101d9cb7ddd40131cd</remote_trigger_id>
         <run_as>user</run_as>
         <run_with_roles/>
         <sc_callable>false</sc_callable>
         <show_draft_actions>false</show_draft_actions>
         <show_triggered_flows>false</show_triggered_flows>
-        <status>draft</status>
+        <status>published</status>
         <substatus/>
         <sys_class_name>sys_hub_flow</sys_class_name>
         <sys_created_by>admin</sys_created_by>
@@ -38,7 +36,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>fce83db3c3cd32101d9cb7ddd4013124</sys_id>
-        <sys_mod_count>60</sys_mod_count>
+        <sys_mod_count>64</sys_mod_count>
         <sys_name>Weekly Report Email</sys_name>
         <sys_overrides/>
         <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
@@ -46,14 +44,82 @@
         <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
         <sys_update_name>sys_hub_flow_fce83db3c3cd32101d9cb7ddd4013124</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-11-13 10:51:00</sys_updated_on>
+        <sys_updated_on>2025-11-18 16:16:01</sys_updated_on>
         <type>flow</type>
         <updation_source/>
         <version>2</version>
-        <version_record display_value="Created 2025-11-13 04:20:44 PM">bacd3dfbc3cd32101d9cb7ddd40131fa</version_record>
+        <version_record display_value="Created 2025-11-18 09:46:01 PM">5c387c29c3dd32101d9cb7ddd4013136</version_record>
     </sys_hub_flow>
     <sys_translated_text action="delete_multiple" query="documentkey=fce83db3c3cd32101d9cb7ddd4013124"/>
     <sys_variable_value action="delete_multiple" query="document_key=fce83db3c3cd32101d9cb7ddd4013124"/>
+    <sys_flow_timer_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <day_of_month>1</day_of_month>
+        <day_of_week>5</day_of_week>
+        <name/>
+        <published_version/>
+        <run_period/>
+        <run_start>2025-11-18 16:15:59</run_start>
+        <sys_class_name>sys_flow_timer_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>80383c29c3dd32101d9cb7ddd40131cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <time>1970-01-01 13:30:00</time>
+        <timer_type>3</timer_type>
+        <trigger_definition display_value="Weekly">cf352104c32222002841b63b12d3ae1f</trigger_definition>
+    </sys_flow_timer_trigger>
+    <sys_flow_trigger_auto_script action="delete_multiple" query="name=Trigger:80383c29c3dd32101d9cb7ddd40131cd^sys_idNOT IN0c383c29c3dd32101d9cb7ddd40131cd"/>
+    <sys_flow_trigger_auto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time/>
+        <max_drift/>
+        <name>Trigger:80383c29c3dd32101d9cb7ddd40131cd</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek>5</run_dayofweek>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month/>
+        <run_period/>
+        <run_start>2025-11-18 16:15:59</run_start>
+        <run_time>1970-01-01 13:30:00</run_time>
+        <run_type>weekly</run_type>
+        <run_weekinmonth/>
+        <script><![CDATA[sn_flow_trigger.FlowTriggerAPI.fireTimerTrigger('80383c29c3dd32101d9cb7ddd40131cd');]]></script>
+        <sys_class_name>sys_flow_trigger_auto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_id>0c383c29c3dd32101d9cb7ddd40131cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <time_zone/>
+        <trigger display_value="">80383c29c3dd32101d9cb7ddd40131cd</trigger>
+        <upgrade_safe>true</upgrade_safe>
+    </sys_flow_trigger_auto_script>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=fce83db3c3cd32101d9cb7ddd4013124"/>
     <sys_hub_flow_stage action="delete_multiple" query="flow=fce83db3c3cd32101d9cb7ddd4013124"/>
     <sys_flow_cat_variable_model action="delete_multiple" query="id=fce83db3c3cd32101d9cb7ddd4013124^sys_idNOT IN3ce83db3c3cd32101d9cb7ddd4013125"/>
     <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
@@ -301,6 +367,321 @@
     <sys_hub_flow_variable action="delete_multiple" query="model=fce83db3c3cd32101d9cb7ddd4013124"/>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_fce83db3c3cd32101d9cb7ddd4013124"/>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_fce83db3c3cd32101d9cb7ddd4013124"/>
-    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=fce83db3c3cd32101d9cb7ddd4013124"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name/>
+        <description>Weekly Report Email</description>
+        <flow_priority/>
+        <internal_name>weekly_report_email</internal_name>
+        <label_cache>[{"name":"123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.total_sales_count","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Total Sales Count","reference":"","reference_display":"Total Sales Count","type":"integer","base_type":"integer","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"total_sales_count","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":[null]}},{"name":"770f797a-a9ed-4d0e-8b93-29860fcbe843.__action_status__.message","label":"1 - Look Up Records➛Action Status➛Message","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{},"attributes":{}},{"name":"770f797a-a9ed-4d0e-8b93-29860fcbe843.Records","label":"1 - Look Up Records➛Weekly Financial Reports Records","reference":"x_1733933_manufa_0_weekly_financial_reports","reference_display":"Weekly Financial Reports","type":"records","base_type":"records","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"123055ce-43f5-407d-b2f4-aaaebc3a6840.Record","label":"1 - Look Up Record➛Weekly Financial Reports Record","reference":"x_1733933_manufa_0_weekly_financial_reports","reference_display":"Weekly Financial Reports","type":"reference","base_type":"reference","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.week_start","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Week Start","reference":"","reference_display":"Week Start","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"week_start","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":[null]}},{"name":"123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.week_end","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Week End","reference":"","reference_display":"Week End","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"week_end","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":[null]}},{"name":"123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.total_revenue","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Total Revenue","reference":"","reference_display":"Total Revenue","type":"integer","base_type":"integer","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"total_revenue","usedInstances":{"5c1cc88e-d89b-47ab-a7a7-72e2e298d48c":[null]}}]</label_cache>
+        <master>true</master>
+        <name>Weekly Report Email</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Weekly Report Email">fce83db3c3cd32101d9cb7ddd4013124</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>73283c29c3dd32101d9cb7ddd40131a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=73283c29c3dd32101d9cb7ddd40131a4"/>
+    <sys_variable_value action="delete_multiple" query="document_key=73283c29c3dd32101d9cb7ddd40131a4"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=73283c29c3dd32101d9cb7ddd40131a4"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=73283c29c3dd32101d9cb7ddd40131a4^sys_idNOT INfb283c29c3dd32101d9cb7ddd40131a4"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>73283c29c3dd32101d9cb7ddd40131a4</id>
+        <name>Weekly Report Email</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_id>fb283c29c3dd32101d9cb7ddd40131a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=fb283c29c3dd32101d9cb7ddd40131a4"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=73283c29c3dd32101d9cb7ddd40131a4"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=73283c29c3dd32101d9cb7ddd40131a4"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=73283c29c3dd32101d9cb7ddd40131a4"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=73283c29c3dd32101d9cb7ddd40131a4^sys_idNOT INf7283c29c3dd32101d9cb7ddd40131af"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Weekly Report Email">73283c29c3dd32101d9cb7ddd40131a4</flow>
+        <generation_source/>
+        <name>Weekly</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_id>f7283c29c3dd32101d9cb7ddd40131af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <trigger_definition display_value="Weekly">cf352104c32222002841b63b12d3ae1f</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+1S0WrbMBT9laBnz8hJ2qZ+G5TAHrbCGrqHUsy1dJ2IyZIny0m9kn/fle242ZIVCn2s0YN17tW59xzOwzPTkKNmKbuBdmKLyQ/Enyxiynh0BvSqrZCKEtrMFtmuL5ZgJHjrWpZ612DECmfLFZaVBk/dBeiaQOskOpYmPGJb0A3etfUXSVxEYKA8Ze2aCL2gf6lqImvvB2jpFPUSLjZKS4eGpQ+PEavAEZEPU57/KakwSVwuLiDhczGb0sf5dDFP8stZnkzlDFDOiPC8+rP7+XNWHInEJ49GohwNOLHJIchbo9uxY0M2946U8FSr38Q/56GvQFIisK+N12ywpYfFxiqBt5VX1vSIh1wPb4TVTWm+9TqCoVhAo/3BUEKamviwCiuHJYaNiruN3X0/DFwq08kbitoK0OMNvHcqbzzWwX7UWBJRVkJVKbPOKme3qntMu5TxWtMlLrTd0dBarU0MIiwek0MQLwm/6eB7cCqo+Eo09Hjfqc9+NWFur2PYOOtF78esLBXqIV61cKryn2nA9hDHffSS9JUiV04i3m2Y+b72xoT/P+ID3yHbyfUV/8QTOpPkOuWczptTDVfzV1KdLI5SPSj9exd/Ru+xkvfJcUf1EeT3D/LjH0e4HOW0BQAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>weekly</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=73283c29c3dd32101d9cb7ddd40131a4^sys_idNOT IN73283c29c3dd32101d9cb7ddd40131ac,bb283c29c3dd32101d9cb7ddd40131ae"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Weekly Report Email">73283c29c3dd32101d9cb7ddd40131a4</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_id>73283c29c3dd32101d9cb7ddd40131ac</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <ui_id>123055ce-43f5-407d-b2f4-aaaebc3a6840</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VYUW/iOBD+K1Ge7iTKJQQI9OlOrZBW2itSy+497K0sJ3bAt8bJ2g4trfrfbxwnAUEKRAdSq3v0eOz5Zub7JoZvLy4j7rVLxt44GY8Ho9DzgsDzhsMgxn4UBcM48iLcdzuuwEsKnhpHnMJyhXlu1k/ID4NgHARoiUWeYOShR0p/8DVKmMAiZpgjSbNUagWnCFMZx+uv5eG/Ck9nUnk697VnvGCcSCrc62/fO26GJYTXVLrXLztbp+LnOKIcXGdlAjv56HVWL1GxZ22ft485d3YjlcRA8ToufdJUEAoYEswV7bhQBYJ1Kte1RVJMpoJvDAsmNNzoGucnxZ4h7sgzfgmFrGJq9+olKotmzckt1vhByzzWuSxd40XKYqpsPQhNcM71zbbNOkwzzVJhj9i07emU50txZ8vh1hdUPQJLrgAEzUyiBnmZRvKwSB/vK5TQw6Im5SZPY8zrFdZasijXBs+LSzldwkVAmCxjYo4yma5YcRiwLLtzDotuwtNHCKrYXHRxbIB3oa64OwH7bWH+iiUzWfwJ18BhAMQ4MATZFqo0l0UpVyjmuSo2JBbK3uW+dly1VjccK7XJHEqOfuYGt61DmTGyRTNHYsky/QdcsaJlcq+dSkKDgxQcbygXp4Iwg0Jt6ciIBimNpZ7ezRZMOcbw+z94hW3Q67nqRnTOhICSTRPjYtTzy687PgB5e3dfc5cL1FKyx+tVSfZmu2BNRSzFu2f73HRBKV7/bOLte95Hki8Ef3/qba9HW4IjovTJQZKRDZ8UfHeQreWWKvfl05rnJ0CoeD41zHSi9VuoSponjHLS9I2amI2db1Tv//mNepckB0AE2e4xwZkoHhwA9FLsHxykXuTv8Kyg14b7hQ0G/r4GsKNT57m1Ek6AUynhAWI7M4unAWI17wvK7M76ylgKIDibAILeeQTwUqdZF7Kh5tUb03Sz8n82/njXHyi4dcB/bRJYq5h+25i9130BB60UvE02u3P7BufO/Bh9Q5GdS46ABRwt4yGrX/TIyJzqTfTKi6T6EfMfTfsl41DVqCK9Czxs/YO/raKthy1L0BI6xzJ4f0saAzkUwpKiJM0FQeXLe0Mk08mESaVL5/1Bc09BP8JJQZiOXlCn8HZq75Yf4uN5VKX8lDhVImU05UAiTpGIUyfSLu02Q6t/xsfpuYfWBDNedAN+VGVb7aRSpvKNwXWkkQcYceJUOxGUf1ZQ/33sNUmgcfwdwfohfqGffzTFFEf9Hh6Gge97nu+R0BuFoT8aRskQh/1ko1GElIhhmsLNCVAFrkcVNao+e/vzx47UtoPmBFQVBW9T8Xfueb1QOwYW9NepYB0HXg6UKE05xWJnoszgO/HbpMRf8nXw7qbKh/i/Kmez3UpbU2OtL/VuyNkXwX7m9JOh2Ih6vZFP4qtR6IdX/YQMr8YED67wOBqEAaFxPznnU+D7v8G5EDEoFgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=73283c29c3dd32101d9cb7ddd40131ac"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Weekly Report Email">73283c29c3dd32101d9cb7ddd40131a4</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_id>bb283c29c3dd32101d9cb7ddd40131ae</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <ui_id>5c1cc88e-d89b-47ab-a7a7-72e2e298d48c</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bb283c29c3dd32101d9cb7ddd40131ae"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=73283c29c3dd32101d9cb7ddd40131a4"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=73283c29c3dd32101d9cb7ddd40131a4"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=73283c29c3dd32101d9cb7ddd40131a4^sys_idNOT IN73283c29c3dd32101d9cb7ddd40131b0,77283c29c3dd32101d9cb7ddd40131b0,7b283c29c3dd32101d9cb7ddd40131af,7b283c29c3dd32101d9cb7ddd40131b0,7f283c29c3dd32101d9cb7ddd40131af,f3283c29c3dd32101d9cb7ddd40131b0,f7283c29c3dd32101d9cb7ddd40131b0,fb283c29c3dd32101d9cb7ddd40131af,ff283c29c3dd32101d9cb7ddd40131af"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>73283c29c3dd32101d9cb7ddd40131a4</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{770f797a-a9ed-4d0e-8b93-29860fcbe843.Records}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_id>73283c29c3dd32101d9cb7ddd40131b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>9d4fed5d-eb73-4c5f-a8a5-68d69ec30a9c</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>73283c29c3dd32101d9cb7ddd40131a4</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{770f797a-a9ed-4d0e-8b93-29860fcbe843.Records}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_id>77283c29c3dd32101d9cb7ddd40131b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c021468c-219e-49e3-9a9b-5e3be760df5f</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>73283c29c3dd32101d9cb7ddd40131a4</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.week_end}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_id>7b283c29c3dd32101d9cb7ddd40131af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>6964d863-ae55-43e0-9558-b5d5d667de68</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>73283c29c3dd32101d9cb7ddd40131a4</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.total_revenue}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_id>7b283c29c3dd32101d9cb7ddd40131b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>63e67d12-0331-4029-a9d7-755411a81dbe</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>73283c29c3dd32101d9cb7ddd40131a4</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.total_sales_count}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_id>7f283c29c3dd32101d9cb7ddd40131af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>4b7e00e5-b658-4d9b-abe9-02ea9f41ead9</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>73283c29c3dd32101d9cb7ddd40131a4</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.total_revenue}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_id>f3283c29c3dd32101d9cb7ddd40131b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>5dfca847-e2ac-4f26-8498-60c2598c109f</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>73283c29c3dd32101d9cb7ddd40131a4</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.week_start}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_id>f7283c29c3dd32101d9cb7ddd40131b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>9e4477a9-9a37-4ad9-883b-05e4a5996b58</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>73283c29c3dd32101d9cb7ddd40131a4</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.week_end}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_id>fb283c29c3dd32101d9cb7ddd40131af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>3b5592c9-aa34-4ac6-9aaf-b14597d134e8</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>73283c29c3dd32101d9cb7ddd40131a4</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{123055ce-43f5-407d-b2f4-aaaebc3a6840.Record.week_start}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_id>ff283c29c3dd32101d9cb7ddd40131af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>65e56e47-391a-48df-b9d6-ef7f37e7fac9</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=73283c29c3dd32101d9cb7ddd40131a4"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_73283c29c3dd32101d9cb7ddd40131a4"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_73283c29c3dd32101d9cb7ddd40131a4"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>fce83db3c3cd32101d9cb7ddd4013124</sys_id>
+        <latest_snapshot>73283c29c3dd32101d9cb7ddd40131a4</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=fce83db3c3cd32101d9cb7ddd4013124^sys_idNOT INc8383c29c3dd32101d9cb7ddd40131cf"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan/>
+        <plan_id>fce83db3c3cd32101d9cb7ddd4013124</plan_id>
+        <snapshot>73283c29c3dd32101d9cb7ddd40131a4</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 16:15:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c8383c29c3dd32101d9cb7ddd40131cf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 16:15:59</sys_updated_on>
+        <trigger display_value="">80383c29c3dd32101d9cb7ddd40131cd</trigger>
+    </sys_flow_trigger_plan>
     <sys_flow_subflow_plan action="delete_multiple" query="plan_id=fce83db3c3cd32101d9cb7ddd4013124"/>
 </record_update>

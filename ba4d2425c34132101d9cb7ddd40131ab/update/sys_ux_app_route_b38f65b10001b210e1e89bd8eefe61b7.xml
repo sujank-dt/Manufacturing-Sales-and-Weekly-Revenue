@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="INSERT_OR_UPDATE">
+        <app_config/>
+        <description/>
+        <extension_point/>
+        <fields/>
+        <icon/>
+        <interoperable>false</interoperable>
+        <name>Indicate your decision</name>
+        <optional_parameters/>
+        <order>100</order>
+        <parent_macroponent display_value="Record Page(task)">738f65b13901b210a9a5060dba13ebbe</parent_macroponent>
+        <parent_macroponent_composition_element_id>tab_set_1</parent_macroponent_composition_element_id>
+        <route_type>rec_tasks</route_type>
+        <screen_type display_value="Indicate your decision">738f65b1fc01b2100a83fbeb2e0f81b8</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-07 04:40:48</sys_created_on>
+        <sys_id>b38f65b10001b210e1e89bd8eefe61b7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Indicate your decision</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_ux_app_route_b38f65b10001b210e1e89bd8eefe61b7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-07 04:40:48</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=b38f65b10001b210e1e89bd8eefe61b7"/>
+</record_update>

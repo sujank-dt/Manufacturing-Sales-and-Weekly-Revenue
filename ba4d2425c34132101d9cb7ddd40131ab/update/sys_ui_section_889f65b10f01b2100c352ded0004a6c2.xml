@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="889f65b10f01b2100c352ded0004a6c2" sys_domain="global" table="sysapproval_approver" version="3" view="custom_portal_approval_x_1733933_manufa_0">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>comments</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-07 04:40:44</sys_created_on>
+            <sys_id>009f65b17101b210942a62fcd1080ac2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="sysapproval_approver" sys_domain="global" view="4c9f65b1fa01b21067a1eb49c9ddc1c1">889f65b10f01b2100c352ded0004a6c2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-07 04:40:44</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>sysapproval</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-07 04:40:44</sys_created_on>
+            <sys_id>449f65b1a501b2107b0222191bbaf0c2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="sysapproval_approver" sys_domain="global" view="4c9f65b1fa01b21067a1eb49c9ddc1c1">889f65b10f01b2100c352ded0004a6c2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-07 04:40:44</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>sysapproval_approver</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-07 04:40:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>889f65b10f01b2100c352ded0004a6c2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>sysapproval_approver</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+            <sys_update_name>sys_ui_section_889f65b10f01b2100c352ded0004a6c2</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-07 04:40:44</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Custom portal (x_1733933_manufa_0)" name="custom_portal_approval_x_1733933_manufa_0">4c9f65b1fa01b21067a1eb49c9ddc1c1</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

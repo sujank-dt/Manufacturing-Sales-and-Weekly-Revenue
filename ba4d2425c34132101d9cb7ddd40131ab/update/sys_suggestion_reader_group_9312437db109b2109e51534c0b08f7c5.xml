@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_suggestion_reader_group">
+    <sys_suggestion_reader_group action="INSERT_OR_UPDATE">
+        <click_in_mode>true</click_in_mode>
+        <context_config_id display_value="User Workspace 2 - Workspace Search">9f12437d3009b210b6a4996f87d10cc2</context_config_id>
+        <limit>5</limit>
+        <order>100</order>
+        <section_header>Recent searches</section_header>
+        <suggestion_type>Recent Search Reader Group for Starter Workspace - Workspace Search</suggestion_type>
+        <sys_class_name>sys_suggestion_reader_group</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-07 10:41:25</sys_created_on>
+        <sys_id>9312437db109b2109e51534c0b08f7c5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Recent Search Reader Group for Starter Workspace - Workspace Search</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_suggestion_reader_group_9312437db109b2109e51534c0b08f7c5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-07 10:41:25</sys_updated_on>
+    </sys_suggestion_reader_group>
+</record_update>

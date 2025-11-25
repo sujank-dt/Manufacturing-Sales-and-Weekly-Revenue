@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_analytics_bucket">
+    <sys_analytics_bucket action="INSERT_OR_UPDATE">
+        <analytics_channel display_value="NextExperience">c8ae7e45732130107d804c9885f6a7a5</analytics_channel>
+        <application_name>User Workspace 2</application_name>
+        <bucket_document_id>d712437d6609b21044ff97191dbe30ca</bucket_document_id>
+        <bucket_metadata/>
+        <bucket_metadata_customer_override/>
+        <bucket_table_name>sys_ux_page_registry</bucket_table_name>
+        <bucket_type/>
+        <enable_unauthenticated_user_tracking>false</enable_unauthenticated_user_tracking>
+        <enabled>true</enabled>
+        <internal_name_for_index>x_1733933_manufa_0.sys_ux_page_registry.d712437d6609b21044ff97191dbe30ca</internal_name_for_index>
+        <sys_class_name>sys_analytics_bucket</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-07 10:41:56</sys_created_on>
+        <sys_id>9f32073dc309b2101d9cb7ddd40131db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>User Workspace 2</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_analytics_bucket_9f32073dc309b2101d9cb7ddd40131db</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-07 10:41:56</sys_updated_on>
+    </sys_analytics_bucket>
+</record_update>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description>sys_ux_applicability sys_id for Workspace audience</description>
+        <name>wbApplicabilityConfigId</name>
+        <page display_value="User Workspace">31880dadcec1321008f8e5435c79df4d</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-06 07:11:42</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>71880dadc1c132109b69e88cb448af3f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>wbApplicabilityConfigId</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_ux_page_property_71880dadc1c132109b69e88cb448af3f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-06 07:11:46</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_1733933_manufa_0.31880dadcec1321008f8e5435c79df4d.root.global.wbApplicabilityConfigId</unique_name>
+        <value>72884dadc3c132101d9cb7ddd40131d6</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="DELETE" query="documentkey=71880dadc1c132109b69e88cb448af3f"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</application>
+        <file_path/>
+        <instance_id>4ace896a2b1b5e14eafcfcd2ce91bf97</instance_id>
+        <instance_name>dev293373</instance_name>
+        <name>sys_ux_page_property_71880dadc1c132109b69e88cb448af3f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description>sys_ux_applicability sys_id for Workspace audience</description><name>wbApplicabilityConfigId</name><page display_value="User Workspace">31880dadcec1321008f8e5435c79df4d</page><required_translations/><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-06 07:11:42</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>71880dadc1c132109b69e88cb448af3f</sys_id><sys_mod_count>1</sys_mod_count><sys_name>wbApplicabilityConfigId</sys_name><sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package><sys_policy/><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_update_name>sys_ux_page_property_71880dadc1c132109b69e88cb448af3f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-06 07:11:46</sys_updated_on><type>string</type><unique_name>x_1733933_manufa_0.31880dadcec1321008f8e5435c79df4d.root.global.wbApplicabilityConfigId</unique_name><value>72884dadc3c132101d9cb7ddd40131d6</value></sys_ux_page_property><sys_translated_text action="delete_multiple" query="documentkey=71880dadc1c132109b69e88cb448af3f"/></record_update>]]></payload>
+        <payload_hash>-1496500811</payload_hash>
+        <record_name>wbApplicabilityConfigId</record_name>
+        <reverted_from/>
+        <source>074d6425c34132101d9cb7ddd4013107</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-06 07:11:47</sys_created_on>
+        <sys_id>47884dadc3c132101d9cb7ddd40131de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a5801d74e0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-06 07:11:47</sys_updated_on>
+        <type>UX Page Property</type>
+        <update_guid>4b884dad1bc1321088614a0ee1cd4fdd</update_guid>
+        <update_guid_history>4b884dad1bc1321088614a0ee1cd4fdd:-1496500811,4f884dadc1c13210a59ef79625b4f3db:1179956679</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-07 10:45:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>3333a2179034434c8d7de8d1c5354290</sys_id>
+        <sys_metadata>71880dadc1c132109b69e88cb448af3f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>wbApplicabilityConfigId</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_scope_delete display_value="">109e77d9a5cd48089e55f324d2f94721</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_71880dadc1c132109b69e88cb448af3f</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_71880dadc1c132109b69e88cb448af3f">47884dadc3c132101d9cb7ddd40131de</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-07 10:45:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

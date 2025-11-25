@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="295345a5c3c132101d9cb7ddd401314f" extends="sys_import_set_row" label="Customer records" max_length="40" name="x_1733933_manufa_0_customer_records" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=SPOC" label="SPOC" max_length="40" name="u_spoc" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Phone No" label="Phone No" max_length="40" name="u_phone_no" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Address" label="Address" max_length="40" name="u_address" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Customer ID" label="Customer ID" max_length="40" name="u_customer_id" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Customer Name" label="Customer Name" max_length="40" name="u_customer_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Account Owner" label="Account Owner" max_length="40" name="u_account_owner" type="string"/>
+    </element>
+</database>

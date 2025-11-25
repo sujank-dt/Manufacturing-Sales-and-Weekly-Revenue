@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {  /* widget controller */  var c = this;};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>/* Occupy one-fourth of screen width and maintain height */
+.invisible-space {
+  width: 25vw;      /* 1/4th of screen width */
+  height: 25vh;     /* proportional height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent; /* fully see-through */
+  position: relative;
+}
+
+/* Small dot centered inside */
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(33, 150, 243, 0.6); /* soft blue dot */
+  box-shadow: 0 0 10px rgba(33, 150, 243, 0.5); /* faint glow */
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* On hover, make it glow brighter */
+.dot:hover {
+  background: rgba(33, 150, 243, 0.9);
+  box-shadow: 0 0 25px rgba(33, 150, 243, 0.8);
+  transform: scale(1.3);
+}
+</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>invisible_widget</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {  }]]></link>
+        <name>Invisible Widget</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {  /* populate the 'data' object */  /* e.g., data.table = $sp.getValue('table'); */})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-08 07:16:13</sys_created_on>
+        <sys_id>27bc9f0ac38932101d9cb7ddd4013116</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Invisible Widget</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sp_widget_27bc9f0ac38932101d9cb7ddd4013116</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-08 07:16:49</sys_updated_on>
+        <template><![CDATA[<div class="invisible-space">
+  <div class="dot"></div>
+</div>
+]]></template>
+    </sp_widget>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>27bc9f0ac38932101d9cb7ddd4013116</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-08 07:16:13</sys_created_on>
+        <sys_id>6bbcdf0ac38932101d9cb7ddd401311e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-08 07:16:13</sys_updated_on>
+        <table>sp_widget</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

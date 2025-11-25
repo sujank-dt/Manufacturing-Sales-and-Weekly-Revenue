@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic">
+    <sys_cb_topic action="INSERT_OR_UPDATE">
+        <applicability/>
+        <applicability_mode>query</applicability_mode>
+        <autopilot_topic>false</autopilot_topic>
+        <category/>
+        <channels/>
+        <connect_queue/>
+        <context_profiles/>
+        <description/>
+        <dialog_acts_enabled>false</dialog_acts_enabled>
+        <expose_on_palette>false</expose_on_palette>
+        <flexible_conversation_switching>false</flexible_conversation_switching>
+        <foundational>false</foundational>
+        <graph>{
+  "graph_api_version": "1.0.82",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "50b2882731e3442b871b50b3069b6ba2": {
+          "id": "50b2882731e3442b871b50b3069b6ba2",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "I am Going to Help you find the sales of employees"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          }
+        },
+        "748ae3cca211458da4ed0124240577ad": {
+          "id": "748ae3cca211458da4ed0124240577ad",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "cae146bbc38b4ef39534d6eba0f8f11c": {
+          "id": "cae146bbc38b4ef39534d6eba0f8f11c",
+          "stepType": "TextPrompt",
+          "name": "Employee Name",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please Type Employee Name You Want to Find the sales"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "18b1008c9ab447bfaccf240f1e6bb6d8",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "7c92ead6fd5141a58f54c70ddd54baa9": {
+          "id": "7c92ead6fd5141a58f54c70ddd54baa9",
+          "stepType": "LookupRecord",
+          "name": "Look For Sales Record",
+          "condition": {
+            "mode": "glide_query",
+            "value": "sold_by={{vaInputs.look_up_user.sys_id}}"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "variableId": "cd24bb7d5cec4865bf4476a848347c2d"
+        },
+        "0674076593a34f9c8291facdc489a2f0": {
+          "id": "0674076593a34f9c8291facdc489a2f0",
+          "stepType": "TableOutput",
+          "name": "Get Employee Records",
+          "header": {
+            "value": "",
+            "mode": "simple"
+          },
+          "displayColumnHeaders": true,
+          "dataSourceType": "table",
+          "script": "",
+          "tableName": "x_1733933_manufa_0_sales",
+          "sortByColumns": [
+            {
+              "column": "total_amount",
+              "sortDirection": "ASC"
+            }
+          ],
+          "tableCondition": {
+            "mode": "glide_query",
+            "value": "sold_by={{vaInputs.look_for_sales_record.sold_by}}"
+          },
+          "columns": [
+            {
+              "key": "number",
+              "value": "Sale ID",
+              "label": "Sale ID"
+            },
+            {
+              "key": "customer",
+              "value": "Customer",
+              "label": "Customer"
+            },
+            {
+              "key": "product",
+              "value": "Product",
+              "label": "Product"
+            },
+            {
+              "key": "total_amount",
+              "value": "Total Amount (in ₹)",
+              "label": "Total Amount (in ₹)"
+            }
+          ],
+          "noRecordsResponseMsg": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "No Sales Record or Employee Not Found"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "showLink": true
+        },
+        "1a6755dd82c842e588cc9922bd8daffd": {
+          "id": "1a6755dd82c842e588cc9922bd8daffd",
+          "stepType": "LookupRecord",
+          "name": "Look Up User",
+          "condition": {
+            "mode": "glide_query",
+            "value": "name={{vaInputs.employee_name}}"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "variableId": "500b3543394240648d5fd86942b7a29c"
+        }
+      },
+      "edges": [
+        {
+          "id": "64f32cbdca654ab0947f3bafe47b0db5",
+          "edgeType": "Edge",
+          "source": "0674076593a34f9c8291facdc489a2f0",
+          "target": "748ae3cca211458da4ed0124240577ad",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "04fc8750589e494490a3aba5c646c267",
+          "edgeType": "Edge",
+          "source": "7c92ead6fd5141a58f54c70ddd54baa9",
+          "target": "0674076593a34f9c8291facdc489a2f0",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "092a1eda71594432ba0fbabe037b7a53",
+          "edgeType": "Edge",
+          "source": "50b2882731e3442b871b50b3069b6ba2",
+          "target": "cae146bbc38b4ef39534d6eba0f8f11c",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "27e1dc65c8f447d9a4780f5095b7ebdd",
+          "edgeType": "Edge",
+          "source": "cae146bbc38b4ef39534d6eba0f8f11c",
+          "target": "1a6755dd82c842e588cc9922bd8daffd",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "61546ef58f234fc4a84b460366e83de3",
+          "edgeType": "Edge",
+          "source": "1a6755dd82c842e588cc9922bd8daffd",
+          "target": "7c92ead6fd5141a58f54c70ddd54baa9",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "18b1008c9ab447bfaccf240f1e6bb6d8": {
+      "id": "18b1008c9ab447bfaccf240f1e6bb6d8",
+      "name": "employee_name",
+      "label": "Employee Name",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc2Mjc1NzEyMDc1NiBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "cae146bbc38b4ef39534d6eba0f8f11c",
+      "isHidden": false
+    },
+    "cd24bb7d5cec4865bf4476a848347c2d": {
+      "id": "cd24bb7d5cec4865bf4476a848347c2d",
+      "name": "look_for_sales_record",
+      "label": "Look For Sales Record",
+      "varType": "reference",
+      "table": "x_1733933_manufa_0_sales",
+      "category": "vaInputs",
+      "nodeId": "7c92ead6fd5141a58f54c70ddd54baa9",
+      "isHidden": false
+    },
+    "500b3543394240648d5fd86942b7a29c": {
+      "id": "500b3543394240648d5fd86942b7a29c",
+      "name": "look_up_user",
+      "label": "Look Up User",
+      "varType": "reference",
+      "table": "sys_user",
+      "category": "vaInputs",
+      "nodeId": "1a6755dd82c842e588cc9922bd8daffd",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <key_phrases>Check User Sales</key_phrases>
+        <library>false</library>
+        <live_agent>false</live_agent>
+        <model_type>nlu_keyword</model_type>
+        <modify_confirmation_enabled>false</modify_confirmation_enabled>
+        <name>Check User Sales</name>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider/>
+        <palette_label/>
+        <roles>admin,x_1733933_manufa_0.admin</roles>
+        <root_topic_id/>
+        <secure_custom_input_control>false</secure_custom_input_control>
+        <source_topic_id/>
+        <sys_class_name>sys_cb_topic</sys_class_name>
+        <sys_created_by>rocking.yash</sys_created_by>
+        <sys_created_on>2025-11-10 06:19:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>ec032dbec30d32101d9cb7ddd40131bf</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_name>Check User Sales</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_cb_topic_ec032dbec30d32101d9cb7ddd40131bf</sys_update_name>
+        <sys_updated_by>rocking.yash</sys_updated_by>
+        <sys_updated_on>2025-11-10 07:41:51</sys_updated_on>
+        <title>Check User Sales</title>
+        <triggerable_by_notification>false</triggerable_by_notification>
+        <type>STANDARD</type>
+    </sys_cb_topic>
+    <sys_translated_text action="delete_multiple" query="documentkey=ec032dbec30d32101d9cb7ddd40131bf"/>
+</record_update>

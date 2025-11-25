@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="DELETE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name>FlowTemplate_Empty</copied_from_name>
+        <description>Weekly Revenue Report</description>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>weekly_revenue_report</internal_name>
+        <label_cache>[{"name":"389cd238-ec69-42ce-bf8e-19a552aa5647.Record","label":"1 - Look Up Record➛Weekly Financial Reports Record","reference":"x_1733933_manufa_0_weekly_financial_reports","reference_display":"Weekly Financial Reports","type":"reference","base_type":"reference","usedInstances":{"246a0c8c-a868-45c1-92ca-97fd85410f55":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"389cd238-ec69-42ce-bf8e-19a552aa5647.Record.week_start","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Week Start","reference":"","reference_display":"Week Start","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"week_start","usedInstances":{"246a0c8c-a868-45c1-92ca-97fd85410f55":[null]}},{"name":"389cd238-ec69-42ce-bf8e-19a552aa5647.Record.week_end","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Week End","reference":"","reference_display":"Week End","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"week_end","usedInstances":{"246a0c8c-a868-45c1-92ca-97fd85410f55":[null]}},{"name":"389cd238-ec69-42ce-bf8e-19a552aa5647.Record.total_sales_count","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Total Sales Count","reference":"","reference_display":"Total Sales Count","type":"integer","base_type":"integer","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"total_sales_count","usedInstances":{"246a0c8c-a868-45c1-92ca-97fd85410f55":[null]}},{"name":"389cd238-ec69-42ce-bf8e-19a552aa5647.Record.total_revenue","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Total Revenue","reference":"","reference_display":"Total Revenue","type":"integer","base_type":"integer","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"total_revenue","usedInstances":{"246a0c8c-a868-45c1-92ca-97fd85410f55":[null]}}]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>Weekly Revenue Report</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 07:23:24</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>695e0d3bc38932101d9cb7ddd40131a1</sys_id>
+        <sys_mod_count>39</sys_mod_count>
+        <sys_name>Weekly Revenue Report</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_hub_flow_695e0d3bc38932101d9cb7ddd40131a1</sys_update_name>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 10:24:36</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_translated_text action="DELETE" query="documentkey=695e0d3bc38932101d9cb7ddd40131a1"/>
+    <sys_variable_value action="DELETE" query="document_key=695e0d3bc38932101d9cb7ddd40131a1"/>
+    <sys_hub_flow_stage action="DELETE" query="flow=695e0d3bc38932101d9cb7ddd40131a1"/>
+    <sys_flow_cat_variable_model action="DELETE" query="id=695e0d3bc38932101d9cb7ddd40131a1^sys_idNOT INa95e0d3bc38932101d9cb7ddd40131d5"/>
+    <sys_flow_cat_variable_model action="DELETE">
+        <id>695e0d3bc38932101d9cb7ddd40131a1</id>
+        <name>Weekly Revenue Report</name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 07:23:24</sys_created_on>
+        <sys_id>a95e0d3bc38932101d9cb7ddd40131d5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 07:23:24</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="DELETE" query="flow_catalog_model=a95e0d3bc38932101d9cb7ddd40131d5"/>
+    <sys_hub_flow_input action="DELETE" query="model=695e0d3bc38932101d9cb7ddd40131a1"/>
+    <sys_hub_flow_output action="DELETE" query="model=695e0d3bc38932101d9cb7ddd40131a1"/>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=695e0d3bc38932101d9cb7ddd40131a1"/>
+    <sys_hub_trigger_instance_v2 action="DELETE" query="flow=695e0d3bc38932101d9cb7ddd40131a1^sys_idNOT IN969e057bc38932101d9cb7ddd401312e"/>
+    <sys_hub_trigger_instance_v2 action="DELETE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Weekly Revenue Report">695e0d3bc38932101d9cb7ddd40131a1</flow>
+        <generation_source/>
+        <name>Weekly</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 07:24:33</sys_created_on>
+        <sys_id>969e057bc38932101d9cb7ddd401312e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 09:08:04</sys_updated_on>
+        <trigger_definition display_value="Weekly">cf352104c32222002841b63b12d3ae1f</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+1Ty27bMBD8FYNnRZBsJ3F0KxAYyCEN0BjpIQiEFbmyiVCkSlF21MD/3qVedWsnQIoca+hg7i5nZ0ajx1emIEPFEnYNzcTkk++IzyxgUju0GtSqKZGaAprU5OmuaxagBThjG5Y4W2PAcmuKFRalAkfTOaiKisYKtCyJo4BtQdV431Q3grAIQENxjNoOUfWc/gtZEVjz0JeWVtIs1flGKmFRs+TxKWAlWAJyfsvrXy1HvNM3pHkS/GJxDnE057Mp/aJoupjH2cUsi6diBihmNHf69knq7pRLB/rxxaEWKEZvjhy0COJOq2ac2NAb6Mwq4KWSPwl/Hvm5HEkkx643HtPesa7MN0ZyvCudNLqrOMhUf4cbVRf6a6fDe4051MoNXlOlrggPS0/Zk+gZ5fcbs/s2LFxK3crrm8pwUOMJnLMyqx1W/s2gwoKA0gLKUup1Wlqzle1l4lKEa0WHMFdmR0srudYhcE88JIcgXFL9ui0/gJVexS3B0OV9qz79Ufu9nY6ecdqJ3o8xWkpUffIqbmXpvtCC7ZDUffD7I1hJcuUo/S3D1HW9D4b/7fT3eEPs46vL6CyK6ZnEV0kU0fPPgR9k+IVwOX8n6fHiIOn9tT/5uRMeHKr7nGy3UP/D/fnhfvoFFDXTmuMFAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>weekly</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="DELETE" query="flow=695e0d3bc38932101d9cb7ddd40131a1^sys_idNOT IN71d77173c3cd32101d9cb7ddd4013180,9ea0593fc38932101d9cb7ddd401313d,be26297fc30d32101d9cb7ddd4013185"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Weekly Revenue Report">695e0d3bc38932101d9cb7ddd40131a1</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 10:24:44</sys_created_on>
+        <sys_id>71d77173c3cd32101d9cb7ddd4013180</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 10:24:44</sys_updated_on>
+        <ui_id>bbba517d-0e38-446e-92b5-0e256d1869ea</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XW4/TOBTHv0qU56ZKHOc2b4hhEBILqynwglDl2MdTr5wLjlPojvjuOImTXobpTFftwwpeqvrEl7//5/x60s/3rmDulUt9EvrAgPPQD4PATxKSRYzQJAtzHhDsztySFGBmKqCVYma8JrLtAuYrE00tyebTNkJXQjIFpXv1+cvMrYkyizUo9+r+4NFzT5ckB2mm3o7HH8rRm7obs4q2BZR6KcbgW7vy2j5x3lybJ2ZRJwfNXPiuoWRgdHAiG5i5BSkZ0ZXauFdatSaggLD3pdxMM1ai1N2O0AgFzHktBYNBmFPl/wDVDldV4egVOLDujtQkl+B2W39vxL9GZ4i6bTkYH6i1bBourZ1DmF8TTRZGCNWtmtytBIVmcNDYRlqpX+7Ghgnvay2qclgyKBhWV7ItyneDf+60wU722saIgLqzpbvo4AJfrKpvt6PIG1H2BlpHZEWJnEZEayXyVndy7t1WfHg0DSChz1ZB6lqUd8taVWvRb2xkFvO7ztk5l9U3o6cRd+Wc0O5Oc5MgMr8x8es+/Iko0V3wL7ONWTyzZz6oh1Z8LMXXFt50VccDSqIAhR4KE+rhjKZeisF85DlGOEsporH7Y+Y2m+alJE2zdcykavm17S48+GedWvZmD05366gStX5hBK/BWvNjZnlL6bGKz2Bb4H0BLfvBWZl7hoKRuVedhEcUWey2tbwP3e1O3CIXnAO5xabRUDivBrpWRDvNqmolc3JweDfjGGwmocMdFNyJRvcF8yv6ht1v+0mK9CydncdfaTkZUOvRCYTyBRBFVzcCJDtM6TF6d/N5cXZ3i2qPXAA/BJZwLyEYexhHuWeYDT3qR1lGfIR4gP4DuU9By9KjbSrfImLgK4Lz8vqMw0de/x63coKHkiywpqJNzg5oXYxBiyo+jqqNPMbqi3Lj9AYMgCpoKrmGxtGVQ5zp/InS1Pf9/1FTPJ25Y1xNzl8cqsn4PaLiyM98H3GPxSl4OODII0GWegiFecBiilGcXYAoerQJkWRbvuMb1DnfOp8+fCTqgz39QIxlqR/uNsS3u8ucd8MDy1R4IlNDP9yh5LdlZM/Ni3Oyl9Q9VjKEMY/T1MsRYR5OY2y6j596SYB9ZOoJhVF4ie6Dj5Yr3/+pR2fuPk8f/rD7oIeSTuk+0Z/u85t0H45jHNIk8bCpMfNPLDVEJRB5YcR4gllC4zQ4I1FffgL7EBI09hAAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=71d77173c3cd32101d9cb7ddd4013180"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Weekly Revenue Report">695e0d3bc38932101d9cb7ddd40131a1</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 07:33:33</sys_created_on>
+        <sys_id>9ea0593fc38932101d9cb7ddd401313d</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 10:24:35</sys_updated_on>
+        <ui_id>246a0c8c-a868-45c1-92ca-97fd85410f55</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=9ea0593fc38932101d9cb7ddd401313d"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Weekly Revenue Report">695e0d3bc38932101d9cb7ddd40131a1</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 09:07:31</sys_created_on>
+        <sys_id>be26297fc30d32101d9cb7ddd4013185</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 10:24:06</sys_updated_on>
+        <ui_id>82808adf-cbdf-40d2-a79e-31ccfc783526</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VWTU/jMBD9K1FOu1JUOaQU6GlXoEp7gEqA2ANClhM7rRfXycZOP6j47zuO81HaUErV3YVTlPGM582bN7bvly6nbt9FcRch4h+fniAUBAj1ekFE/DAMelGIwuMz13MlmTDwVEmmsV6kDExTIvLaRlQEJspVKsjirlwhjk6cJ7BHYy5oxqTbv3/w3JRksJtmmdtfri2ZrbEgIRMQfj5OeGQy7QqyCrwBRM6tRdkCvPj0IXO5fZJRgyXwXDbXTFIG6WIiFPPcCZGU6CRb1JaMETqUojGMudSwm2uc54o/wdbBkfGLGZQVMbtW/+KSI2u2GBQUv6zR16y1EFxCRc9e4/9k/Mm6P2WrAf4zkEtZTHKhz/fL6b8355HJaQscppon0GI3MPSTUJSsRInIJ/LKtsitEd61KMuuXLwisFwBsSw1zTPdKFsT34yT2XXF/IDLAle5KJKIiPqPaJ3xMNeGl6UbUxxzJijmUnBpMuksN1Jhgk0gA56QNOVyhNMsmfJiV6hl0hkJ+OnEIpkZLvhIdkhkKu+AiEhnAPaLwnxHMm5YuIRtINgzCccQWubDKsp4qvGM0xHTTfbKiyZ6RsRj23qprnqGivLc50KA+HduKrZEl1zhoi3Gweb8DninrKTFdLyYvehk6+wdr82ZbeuKOjaPhr0PhYHpi1NIxtsZXBU8NMp0wsVreMuTwfZe2hyVmg92Opyi950O9fC8a3Y2h8KI5PPMxFuStUy8odvu1juj5zc6gO7gjCkgUK3o1kcIbWrX96x5PwH/kJqNiqHfFWIVeUnmznWNsRV4KWBe5yjV2z2Yerv/RL0V8a2nfsX/gQ/9/6PjtyR8uv3ZgxolRImk3CBaVbBaKBxBXzWjkG94dTvmypkx9vjtF5kSm7g/Up2QjbiUUPYwNi4/wePL1zUfgL26ujkYfzfZno/IVVZ2ZbQ1uI3m6im5aqveSwccOfQ5r4wPfDNsF0E3bPptt2smao79kyA4CwIoS+YxwQgbiYsFXI+SyIgTAQdyCu8KtTkhPwtPZ1B5wnleee4n71uD7sVzaIfKXgRvVlqKuvhdewWhT/8K+pi3BADiArqNLekqybOClSmORK6KhYxIZffa+055+AP8jX5c8Q8AAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=be26297fc30d32101d9cb7ddd4013185"/>
+    <sys_hub_sub_flow_instance_v2 action="DELETE" query="flow=695e0d3bc38932101d9cb7ddd40131a1"/>
+    <sys_hub_flow_logic_instance_v2 action="DELETE" query="flow=695e0d3bc38932101d9cb7ddd40131a1"/>
+    <sys_hub_pill_compound action="DELETE" query="attached_to=695e0d3bc38932101d9cb7ddd40131a1^sys_idNOT IN1a0359bbc38932101d9cb7ddd401313b,9e0359bbc38932101d9cb7ddd401313b,da0359bbc38932101d9cb7ddd401313b,de0359bbc38932101d9cb7ddd401313a"/>
+    <sys_hub_pill_compound action="DELETE">
+        <attached_to>695e0d3bc38932101d9cb7ddd40131a1</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{389cd238-ec69-42ce-bf8e-19a552aa5647.Record.week_start}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 07:43:56</sys_created_on>
+        <sys_id>1a0359bbc38932101d9cb7ddd401313b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 07:43:56</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>75ee7d51-a9f4-4ad3-b5a4-f5b12e474a20</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="DELETE">
+        <attached_to>695e0d3bc38932101d9cb7ddd40131a1</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{389cd238-ec69-42ce-bf8e-19a552aa5647.Record.week_end}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 07:43:56</sys_created_on>
+        <sys_id>9e0359bbc38932101d9cb7ddd401313b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 07:43:56</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>a55f5ff7-37f9-4d24-b84a-51d620d38f82</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="DELETE">
+        <attached_to>695e0d3bc38932101d9cb7ddd40131a1</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{389cd238-ec69-42ce-bf8e-19a552aa5647.Record.total_sales_count}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 07:43:56</sys_created_on>
+        <sys_id>da0359bbc38932101d9cb7ddd401313b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 07:43:56</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>279086d3-c3ef-4a38-bd6f-51781356bb06</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="DELETE">
+        <attached_to>695e0d3bc38932101d9cb7ddd40131a1</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{389cd238-ec69-42ce-bf8e-19a552aa5647.Record.total_revenue}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 07:43:56</sys_created_on>
+        <sys_id>de0359bbc38932101d9cb7ddd401313a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 07:43:56</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>8d8710b4-20d5-4eef-b2e7-26ef81263a73</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="DELETE" query="model=695e0d3bc38932101d9cb7ddd40131a1"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_input_695e0d3bc38932101d9cb7ddd40131a1"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_output_695e0d3bc38932101d9cb7ddd40131a1"/>
+    <sys_flow_trigger_plan action="DELETE" query="plan_id=695e0d3bc38932101d9cb7ddd40131a1"/>
+    <sys_flow_subflow_plan action="DELETE" query="plan_id=695e0d3bc38932101d9cb7ddd40131a1"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</application>
+        <file_path/>
+        <instance_id>4ace896a2b1b5e14eafcfcd2ce91bf97</instance_id>
+        <instance_name>dev293373</instance_name>
+        <name>sys_hub_flow_695e0d3bc38932101d9cb7ddd40131a1</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow"><sys_hub_flow action="INSERT_OR_UPDATE"><access>public</access><acls/><active>false</active><annotation/><attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=naturalLanguage</attributes><authored_on_release_version>28100</authored_on_release_version><callable_by_client_api>false</callable_by_client_api><category/><compiler_build/><copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from><copied_from_name>FlowTemplate_Empty</copied_from_name><description>Weekly Revenue Report</description><display_name_after_preview/><flow_priority/><generation_source/><internal_name>weekly_revenue_report</internal_name><label_cache>[{"name":"389cd238-ec69-42ce-bf8e-19a552aa5647.Record","label":"1 - Look Up Record➛Weekly Financial Reports Record","reference":"x_1733933_manufa_0_weekly_financial_reports","reference_display":"Weekly Financial Reports","type":"reference","base_type":"reference","usedInstances":{"246a0c8c-a868-45c1-92ca-97fd85410f55":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"389cd238-ec69-42ce-bf8e-19a552aa5647.Record.week_start","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Week Start","reference":"","reference_display":"Week Start","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"week_start","usedInstances":{"246a0c8c-a868-45c1-92ca-97fd85410f55":[null]}},{"name":"389cd238-ec69-42ce-bf8e-19a552aa5647.Record.week_end","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Week End","reference":"","reference_display":"Week End","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"week_end","usedInstances":{"246a0c8c-a868-45c1-92ca-97fd85410f55":[null]}},{"name":"389cd238-ec69-42ce-bf8e-19a552aa5647.Record.total_sales_count","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Total Sales Count","reference":"","reference_display":"Total Sales Count","type":"integer","base_type":"integer","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"total_sales_count","usedInstances":{"246a0c8c-a868-45c1-92ca-97fd85410f55":[null]}},{"name":"389cd238-ec69-42ce-bf8e-19a552aa5647.Record.total_revenue","label":"1 - Look Up Record➛Weekly Financial Reports Record➛Total Revenue","reference":"","reference_display":"Total Revenue","type":"integer","base_type":"integer","parent_table_name":"x_1733933_manufa_0_weekly_financial_reports","column_name":"total_revenue","usedInstances":{"246a0c8c-a868-45c1-92ca-97fd85410f55":[null]}}]</label_cache><latest_snapshot/><master_snapshot/><master_snapshot_digest/><name>Weekly Revenue Report</name><natlang/><outputs/><pre_compiled>false</pre_compiled><remote_trigger_id/><run_as>user</run_as><run_with_roles/><sc_callable>false</sc_callable><show_draft_actions>false</show_draft_actions><show_triggered_flows>false</show_triggered_flows><status>draft</status><substatus/><sys_class_name>sys_hub_flow</sys_class_name><sys_created_by>tejas</sys_created_by><sys_created_on>2025-11-13 07:23:24</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>695e0d3bc38932101d9cb7ddd40131a1</sys_id><sys_mod_count>39</sys_mod_count><sys_name>Weekly Revenue Report</sys_name><sys_overrides/><sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package><sys_policy/><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_update_name>sys_hub_flow_695e0d3bc38932101d9cb7ddd40131a1</sys_update_name><sys_updated_by>tejas</sys_updated_by><sys_updated_on>2025-11-13 10:24:36</sys_updated_on><type>flow</type><updation_source/><version>2</version><version_record/></sys_hub_flow><sys_translated_text action="delete_multiple" query="documentkey=695e0d3bc38932101d9cb7ddd40131a1"/><sys_variable_value action="delete_multiple" query="document_key=695e0d3bc38932101d9cb7ddd40131a1"/><sys_hub_flow_stage action="delete_multiple" query="flow=695e0d3bc38932101d9cb7ddd40131a1"/><sys_flow_cat_variable_model action="delete_multiple" query="id=695e0d3bc38932101d9cb7ddd40131a1^sys_idNOT INa95e0d3bc38932101d9cb7ddd40131d5"/><sys_flow_cat_variable_model action="INSERT_OR_UPDATE"><id>695e0d3bc38932101d9cb7ddd40131a1</id><name>Weekly Revenue Report</name><sys_created_by>tejas</sys_created_by><sys_created_on>2025-11-13 07:23:24</sys_created_on><sys_id>a95e0d3bc38932101d9cb7ddd40131d5</sys_id><sys_mod_count>0</sys_mod_count><sys_scope/><sys_updated_by>tejas</sys_updated_by><sys_updated_on>2025-11-13 07:23:24</sys_updated_on></sys_flow_cat_variable_model><sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=a95e0d3bc38932101d9cb7ddd40131d5"/><sys_hub_flow_input action="delete_multiple" query="model=695e0d3bc38932101d9cb7ddd40131a1"/><sys_hub_flow_output action="delete_multiple" query="model=695e0d3bc38932101d9cb7ddd40131a1"/><sys_hub_alias_mapping action="delete_multiple" query="source_id=695e0d3bc38932101d9cb7ddd40131a1"/><sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=695e0d3bc38932101d9cb7ddd40131a1^sys_idNOT IN969e057bc38932101d9cb7ddd401312e"/><sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE"><comment/><display_text/><flow display_value="Weekly Revenue Report">695e0d3bc38932101d9cb7ddd40131a1</flow><generation_source/><name>Weekly</name><published_version/><remote_sys_id/><sys_created_by>tejas</sys_created_by><sys_created_on>2025-11-13 07:24:33</sys_created_on><sys_id>969e057bc38932101d9cb7ddd401312e</sys_id><sys_mod_count>2</sys_mod_count><sys_scope/><sys_updated_by>tejas</sys_updated_by><sys_updated_on>2025-11-13 09:08:04</sys_updated_on><trigger_definition display_value="Weekly">cf352104c32222002841b63b12d3ae1f</trigger_definition><trigger_inputs>H4sIAAAAAAAA/+1Ty27bMBD8FYNnRZBsJ3F0KxAYyCEN0BjpIQiEFbmyiVCkSlF21MD/3qVedWsnQIoca+hg7i5nZ0ajx1emIEPFEnYNzcTkk++IzyxgUju0GtSqKZGaAprU5OmuaxagBThjG5Y4W2PAcmuKFRalAkfTOaiKisYKtCyJo4BtQdV431Q3grAIQENxjNoOUfWc/gtZEVjz0JeWVtIs1flGKmFRs+TxKWAlWAJyfsvrXy1HvNM3pHkS/GJxDnE057Mp/aJoupjH2cUsi6diBihmNHf69knq7pRLB/rxxaEWKEZvjhy0COJOq2ac2NAb6Mwq4KWSPwl/Hvm5HEkkx643HtPesa7MN0ZyvCudNLqrOMhUf4cbVRf6a6fDe4051MoNXlOlrggPS0/Zk+gZ5fcbs/s2LFxK3crrm8pwUOMJnLMyqx1W/s2gwoKA0gLKUup1Wlqzle1l4lKEa0WHMFdmR0srudYhcE88JIcgXFL9ui0/gJVexS3B0OV9qz79Ufu9nY6ecdqJ3o8xWkpUffIqbmXpvtCC7ZDUffD7I1hJcuUo/S3D1HW9D4b/7fT3eEPs46vL6CyK6ZnEV0kU0fPPgR9k+IVwOX8n6fHiIOn9tT/5uRMeHKr7nGy3UP/D/fnhfvoFFDXTmuMFAAA=</trigger_inputs><trigger_outputs/><trigger_type>weekly</trigger_type><updation_source/></sys_hub_trigger_instance_v2><sys_hub_action_instance_v2 action="delete_multiple" query="flow=695e0d3bc38932101d9cb7ddd40131a1^sys_idNOT IN71d77173c3cd32101d9cb7ddd4013180,9ea0593fc38932101d9cb7ddd401313d,be26297fc30d32101d9cb7ddd4013185"/><sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"><action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type><action_type_parent/><attributes/><comment/><compiled_snapshot/><display_text/><flow display_value="Weekly Revenue Report">695e0d3bc38932101d9cb7ddd40131a1</flow><generation_source/><order>3</order><parent_ui_id/><sys_class_name>sys_hub_action_instance_v2</sys_class_name><sys_created_by>tejas</sys_created_by><sys_created_on>2025-11-13 10:24:44</sys_created_on><sys_id>71d77173c3cd32101d9cb7ddd4013180</sys_id><sys_mod_count>1</sys_mod_count><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_updated_by>tejas</sys_updated_by><sys_updated_on>2025-11-13 10:24:44</sys_updated_on><ui_id>bbba517d-0e38-446e-92b5-0e256d1869ea</ui_id><updation_source/><values>H4sIAAAAAAAA/+2XW4/TOBTHv0qU56ZKHOc2b4hhEBILqynwglDl2MdTr5wLjlPojvjuOImTXobpTFftwwpeqvrEl7//5/x60s/3rmDulUt9EvrAgPPQD4PATxKSRYzQJAtzHhDsztySFGBmKqCVYma8JrLtAuYrE00tyebTNkJXQjIFpXv1+cvMrYkyizUo9+r+4NFzT5ckB2mm3o7HH8rRm7obs4q2BZR6KcbgW7vy2j5x3lybJ2ZRJwfNXPiuoWRgdHAiG5i5BSkZ0ZXauFdatSaggLD3pdxMM1ai1N2O0AgFzHktBYNBmFPl/wDVDldV4egVOLDujtQkl+B2W39vxL9GZ4i6bTkYH6i1bBourZ1DmF8TTRZGCNWtmtytBIVmcNDYRlqpX+7Ghgnvay2qclgyKBhWV7ItyneDf+60wU722saIgLqzpbvo4AJfrKpvt6PIG1H2BlpHZEWJnEZEayXyVndy7t1WfHg0DSChz1ZB6lqUd8taVWvRb2xkFvO7ztk5l9U3o6cRd+Wc0O5Oc5MgMr8x8es+/Iko0V3wL7ONWTyzZz6oh1Z8LMXXFt50VccDSqIAhR4KE+rhjKZeisF85DlGOEsporH7Y+Y2m+alJE2zdcykavm17S48+GedWvZmD05366gStX5hBK/BWvNjZnlL6bGKz2Bb4H0BLfvBWZl7hoKRuVedhEcUWey2tbwP3e1O3CIXnAO5xabRUDivBrpWRDvNqmolc3JweDfjGGwmocMdFNyJRvcF8yv6ht1v+0mK9CydncdfaTkZUOvRCYTyBRBFVzcCJDtM6TF6d/N5cXZ3i2qPXAA/BJZwLyEYexhHuWeYDT3qR1lGfIR4gP4DuU9By9KjbSrfImLgK4Lz8vqMw0de/x63coKHkiywpqJNzg5oXYxBiyo+jqqNPMbqi3Lj9AYMgCpoKrmGxtGVQ5zp/InS1Pf9/1FTPJ25Y1xNzl8cqsn4PaLiyM98H3GPxSl4OODII0GWegiFecBiilGcXYAoerQJkWRbvuMb1DnfOp8+fCTqgz39QIxlqR/uNsS3u8ucd8MDy1R4IlNDP9yh5LdlZM/Ni3Oyl9Q9VjKEMY/T1MsRYR5OY2y6j596SYB9ZOoJhVF4ie6Dj5Yr3/+pR2fuPk8f/rD7oIeSTuk+0Z/u85t0H45jHNIk8bCpMfNPLDVEJRB5YcR4gllC4zQ4I1FffgL7EBI09hAAAA==</values></sys_hub_action_instance_v2><sys_hub_alias_mapping action="delete_multiple" query="source_id=71d77173c3cd32101d9cb7ddd4013180"/><sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"><action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type><action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent><attributes/><comment/><compiled_snapshot/><display_text/><flow display_value="Weekly Revenue Report">695e0d3bc38932101d9cb7ddd40131a1</flow><generation_source/><order>2</order><parent_ui_id/><sys_class_name>sys_hub_action_instance_v2</sys_class_name><sys_created_by>tejas</sys_created_by><sys_created_on>2025-11-13 07:33:33</sys_created_on><sys_id>9ea0593fc38932101d9cb7ddd401313d</sys_id><sys_mod_count>8</sys_mod_count><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_updated_by>tejas</sys_updated_by><sys_updated_on>2025-11-13 10:24:35</sys_updated_on><ui_id>246a0c8c-a868-45c1-92ca-97fd85410f55</ui_id><updation_source/><values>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</values></sys_hub_action_instance_v2><sys_hub_alias_mapping action="delete_multiple" query="source_id=9ea0593fc38932101d9cb7ddd401313d"/><sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"><action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type><action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent><attributes/><comment/><compiled_snapshot/><display_text/><flow display_value="Weekly Revenue Report">695e0d3bc38932101d9cb7ddd40131a1</flow><generation_source/><order>1</order><parent_ui_id/><sys_class_name>sys_hub_action_instance_v2</sys_class_name><sys_created_by>tejas</sys_created_by><sys_created_on>2025-11-13 09:07:31</sys_created_on><sys_id>be26297fc30d32101d9cb7ddd4013185</sys_id><sys_mod_count>4</sys_mod_count><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_updated_by>tejas</sys_updated_by><sys_updated_on>2025-11-13 10:24:06</sys_updated_on><ui_id>82808adf-cbdf-40d2-a79e-31ccfc783526</ui_id><updation_source/><values>H4sIAAAAAAAA/9VWTU/jMBD9K1FOu1JUOaQU6GlXoEp7gEqA2ANClhM7rRfXycZOP6j47zuO81HaUErV3YVTlPGM582bN7bvly6nbt9FcRch4h+fniAUBAj1ekFE/DAMelGIwuMz13MlmTDwVEmmsV6kDExTIvLaRlQEJspVKsjirlwhjk6cJ7BHYy5oxqTbv3/w3JRksJtmmdtfri2ZrbEgIRMQfj5OeGQy7QqyCrwBRM6tRdkCvPj0IXO5fZJRgyXwXDbXTFIG6WIiFPPcCZGU6CRb1JaMETqUojGMudSwm2uc54o/wdbBkfGLGZQVMbtW/+KSI2u2GBQUv6zR16y1EFxCRc9e4/9k/Mm6P2WrAf4zkEtZTHKhz/fL6b8355HJaQscppon0GI3MPSTUJSsRInIJ/LKtsitEd61KMuuXLwisFwBsSw1zTPdKFsT34yT2XXF/IDLAle5KJKIiPqPaJ3xMNeGl6UbUxxzJijmUnBpMuksN1Jhgk0gA56QNOVyhNMsmfJiV6hl0hkJ+OnEIpkZLvhIdkhkKu+AiEhnAPaLwnxHMm5YuIRtINgzCccQWubDKsp4qvGM0xHTTfbKiyZ6RsRj23qprnqGivLc50KA+HduKrZEl1zhoi3Gweb8DninrKTFdLyYvehk6+wdr82ZbeuKOjaPhr0PhYHpi1NIxtsZXBU8NMp0wsVreMuTwfZe2hyVmg92Opyi950O9fC8a3Y2h8KI5PPMxFuStUy8odvu1juj5zc6gO7gjCkgUK3o1kcIbWrX96x5PwH/kJqNiqHfFWIVeUnmznWNsRV4KWBe5yjV2z2Yerv/RL0V8a2nfsX/gQ/9/6PjtyR8uv3ZgxolRImk3CBaVbBaKBxBXzWjkG94dTvmypkx9vjtF5kSm7g/Up2QjbiUUPYwNi4/wePL1zUfgL26ujkYfzfZno/IVVZ2ZbQ1uI3m6im5aqveSwccOfQ5r4wPfDNsF0E3bPptt2smao79kyA4CwIoS+YxwQgbiYsFXI+SyIgTAQdyCu8KtTkhPwtPZ1B5wnleee4n71uD7sVzaIfKXgRvVlqKuvhdewWhT/8K+pi3BADiArqNLekqybOClSmORK6KhYxIZffa+055+AP8jX5c8Q8AAA==</values></sys_hub_action_instance_v2><sys_hub_alias_mapping action="delete_multiple" query="source_id=be26297fc30d32101d9cb7ddd4013185"/><sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=695e0d3bc38932101d9cb7ddd40131a1"/><sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=695e0d3bc38932101d9cb7ddd40131a1"/><sys_hub_pill_compound action="delete_multiple" query="attached_to=695e0d3bc38932101d9cb7ddd40131a1^sys_idNOT IN1a0359bbc38932101d9cb7ddd401313b,9e0359bbc38932101d9cb7ddd401313b,da0359bbc38932101d9cb7ddd401313b,de0359bbc38932101d9cb7ddd401313a"/><sys_hub_pill_compound action="INSERT_OR_UPDATE"><attached_to>695e0d3bc38932101d9cb7ddd40131a1</attached_to><extra_info/><order>0</order><prescription>{{389cd238-ec69-42ce-bf8e-19a552aa5647.Record.week_start}}</prescription><source_ui_id/><sys_created_by>tejas</sys_created_by><sys_created_on>2025-11-13 07:43:56</sys_created_on><sys_id>1a0359bbc38932101d9cb7ddd401313b</sys_id><sys_mod_count>0</sys_mod_count><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_updated_by>tejas</sys_updated_by><sys_updated_on>2025-11-13 07:43:56</sys_updated_on><transform_compositions>[]</transform_compositions><transform_definition_id/><ui_id>75ee7d51-a9f4-4ad3-b5a4-f5b12e474a20</ui_id></sys_hub_pill_compound><sys_hub_pill_compound action="INSERT_OR_UPDATE"><attached_to>695e0d3bc38932101d9cb7ddd40131a1</attached_to><extra_info/><order>0</order><prescription>{{389cd238-ec69-42ce-bf8e-19a552aa5647.Record.week_end}}</prescription><source_ui_id/><sys_created_by>tejas</sys_created_by><sys_created_on>2025-11-13 07:43:56</sys_created_on><sys_id>9e0359bbc38932101d9cb7ddd401313b</sys_id><sys_mod_count>0</sys_mod_count><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_updated_by>tejas</sys_updated_by><sys_updated_on>2025-11-13 07:43:56</sys_updated_on><transform_compositions>[]</transform_compositions><transform_definition_id/><ui_id>a55f5ff7-37f9-4d24-b84a-51d620d38f82</ui_id></sys_hub_pill_compound><sys_hub_pill_compound action="INSERT_OR_UPDATE"><attached_to>695e0d3bc38932101d9cb7ddd40131a1</attached_to><extra_info/><order>0</order><prescription>{{389cd238-ec69-42ce-bf8e-19a552aa5647.Record.total_sales_count}}</prescription><source_ui_id/><sys_created_by>tejas</sys_created_by><sys_created_on>2025-11-13 07:43:56</sys_created_on><sys_id>da0359bbc38932101d9cb7ddd401313b</sys_id><sys_mod_count>0</sys_mod_count><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_updated_by>tejas</sys_updated_by><sys_updated_on>2025-11-13 07:43:56</sys_updated_on><transform_compositions>[]</transform_compositions><transform_definition_id/><ui_id>279086d3-c3ef-4a38-bd6f-51781356bb06</ui_id></sys_hub_pill_compound><sys_hub_pill_compound action="INSERT_OR_UPDATE"><attached_to>695e0d3bc38932101d9cb7ddd40131a1</attached_to><extra_info/><order>0</order><prescription>{{389cd238-ec69-42ce-bf8e-19a552aa5647.Record.total_revenue}}</prescription><source_ui_id/><sys_created_by>tejas</sys_created_by><sys_created_on>2025-11-13 07:43:56</sys_created_on><sys_id>de0359bbc38932101d9cb7ddd401313a</sys_id><sys_mod_count>0</sys_mod_count><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_updated_by>tejas</sys_updated_by><sys_updated_on>2025-11-13 07:43:56</sys_updated_on><transform_compositions>[]</transform_compositions><transform_definition_id/><ui_id>8d8710b4-20d5-4eef-b2e7-26ef81263a73</ui_id></sys_hub_pill_compound><sys_hub_flow_variable action="delete_multiple" query="model=695e0d3bc38932101d9cb7ddd40131a1"/><sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_695e0d3bc38932101d9cb7ddd40131a1"/><sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_695e0d3bc38932101d9cb7ddd40131a1"/><sys_flow_trigger_plan action="delete_multiple" query="plan_id=695e0d3bc38932101d9cb7ddd40131a1"/><sys_flow_subflow_plan action="delete_multiple" query="plan_id=695e0d3bc38932101d9cb7ddd40131a1"/></record_update>]]></payload>
+        <payload_hash>1161102178</payload_hash>
+        <record_name>Weekly Revenue Report</record_name>
+        <reverted_from/>
+        <source>9c640684c3d5b2101d9cb7ddd40131a3</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 10:24:45</sys_created_on>
+        <sys_id>8ed77173c3cd32101d9cb7ddd40131a7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_recorded_at>19a7cbf06380000001</sys_recorded_at>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-14 05:58:00</sys_updated_on>
+        <type>Flow</type>
+        <update_guid>03b7bd3366cd3210a4b01e1f4c1c427a</update_guid>
+        <update_guid_history>03b7bd3366cd3210a4b01e1f4c1c427a:-279831340,03b7bd3366cd3210a4b01e1f4c1c427a:-279831340,03b7bd3366cd3210a4b01e1f4c1c427a:-279831340,fc8739334ccd32104782d96bd3d4acf3:-1531980482,fc8739334ccd32104782d96bd3d4acf3:-1531980482,cf66fdbf6b8d32103dcf968d53ad231a:1637785143,cf66fdbf6b8d32103dcf968d53ad231a:1637785143,83462d7fd80d3210c968718d12a23927:-1756767490,da46e97fbe0d32108d9fa4013db3af6a:1560581209,d936697fdc0d32108a6115078b972dd7:-1417412716,d936697fdc0d32108a6115078b972dd7:-1417412716,109659778dc9321076f7d42e04b55261:906716142,68569177cdc932105d63a1285e2567dd:-1530052357,68569177cdc932105d63a1285e2567dd:-1530052357,b013513387c93210af55836ff0fbcc23:2065673997,b013513387c93210af55836ff0fbcc23:2065673997,34b0993ff3893210a6ed3304a4daee52:-2125264900,34b0993ff3893210a6ed3304a4daee52:-2125264900,7c70153faa8932107d6f6a08449bea44:-348440033,7c70153faa8932107d6f6a08449bea44:-348440033,b74fc5bba189321091ef2fbdb732fbe0:847292609,b74fc5bba189321091ef2fbdb732fbe0:847292609,073f85bb33893210c0b617e2a22f5f52:1357509078,073f85bb33893210c0b617e2a22f5f52:1357509078,670f01bb53893210a406e072310ccec0:-1364676035,670f01bb53893210a406e072310ccec0:-1364676035,f2dec97b9b8932102be555964eda5da4:1470300596,f2dec97b9b8932102be555964eda5da4:1470300596,36bec57b298932104e1e5ae8ca86a8c1:-2023631760,36bec57b298932104e1e5ae8ca86a8c1:-2023631760,c9ae457b76893210e45d13abf7983dbe:93999526,c9ae457b76893210e45d13abf7983dbe:93999526,215e0d3b77893210173fe75c57b899da:-353837160</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 10:26:46</sys_created_on>
+        <sys_db_object display_value="" name="sys_hub_flow">sys_hub_flow</sys_db_object>
+        <sys_id>5d514a52335141ddb566e584da33a3c1</sys_id>
+        <sys_metadata>695e0d3bc38932101d9cb7ddd40131a1</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Weekly Revenue Report</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_scope_delete display_value="">109e77d9a5cd48089e55f324d2f94721</sys_scope_delete>
+        <sys_update_name>sys_hub_flow_695e0d3bc38932101d9cb7ddd40131a1</sys_update_name>
+        <sys_update_version display_value="sys_hub_flow_695e0d3bc38932101d9cb7ddd40131a1">8ed77173c3cd32101d9cb7ddd40131a7</sys_update_version>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 10:26:46</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

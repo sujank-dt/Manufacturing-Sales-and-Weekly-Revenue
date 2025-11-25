@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+    <sysauto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time>1970-01-01 09:00:00</entered_time>
+        <max_drift/>
+        <name>Weekly Report Generator for Manufacturing Company</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="Tejas ">8485730dc38132101d9cb7ddd4013161</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek>1</run_dayofweek>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month>1</run_month>
+        <run_period>1970-01-01 01:00:00</run_period>
+        <run_start/>
+        <run_time>1970-01-01 03:30:00</run_time>
+        <run_type>daily</run_type>
+        <run_weekinmonth>1</run_weekinmonth>
+        <script><![CDATA[(function () {
+    gs.info("]]>📊<![CDATA[ Weekly Revenue Calculation Started (Scoped-safe)...");
+
+    var SALES_TABLE = "x_1733933_manufa_0_sales";
+    var WEEKLY_TABLE = "x_1733933_manufa_0_weekly_financial_reports";
+
+    // Function to compute Monday–Friday week range for a given sale_date
+    function getWeekRange(saleDateStr) {
+        var gdt = new GlideDateTime(saleDateStr);
+        var dayOfWeek = gdt.getDayOfWeekLocalTime(); // 1=Sun ... 7=Sat
+
+        var weekStart = new GlideDateTime(gdt);
+        var weekEnd = new GlideDateTime(gdt);
+
+        // Existing adjustment logic (respects instance/local timezone)
+        var diffToMonday = (dayOfWeek == 1) ? 1 : (2 - dayOfWeek);
+        weekStart.addDaysLocalTime(diffToMonday);
+
+        // Friday = Monday + 4 days
+        weekEnd.setValue(weekStart);
+        weekEnd.addDaysLocalTime(4);
+
+        // --- Minimal backward shift to fix "one day too late" issue ---
+        // Shift both start and end one day earlier so ranges become Mon->Fri
+        weekStart.addDaysLocalTime(-1);
+        weekEnd.addDaysLocalTime(-1);
+
+        return {
+            weekStart: weekStart.getLocalDate().toString(),
+            weekEnd: weekEnd.getLocalDate().toString()
+        };
+    }
+
+    var salesGR = new GlideRecord(SALES_TABLE);
+    salesGR.query();
+
+    var weekMap = {};
+
+    while (salesGR.next()) {
+        var saleDate = salesGR.getValue("sale_date");
+        if (!saleDate) {
+            gs.warn("⚠️ Skipped record with EMPTY sale_date. sys_id=" + salesGR.getUniqueValue());
+            continue;
+        }
+
+        var totalAmt = parseFloat(salesGR.getValue("total_amount") || 0);
+        var range = getWeekRange(saleDate);
+
+        var key = range.weekStart + "_" + range.weekEnd;
+        if (!weekMap[key]) {
+            weekMap[key] = {
+                weekStart: range.weekStart,
+                weekEnd: range.weekEnd,
+                count: 0,
+                total: 0
+            };
+        }
+
+        weekMap[key].count += 1;
+        weekMap[key].total += totalAmt;
+    }
+
+    for (var key in weekMap) {
+        var w = weekMap[key];
+        var weeklyGR = new GlideRecord(WEEKLY_TABLE);
+        weeklyGR.addQuery("week_start", w.weekStart);
+        weeklyGR.addQuery("week_end", w.weekEnd);
+        weeklyGR.query();
+
+        if (weeklyGR.next()) {
+            weeklyGR.setValue("total_sales_count", w.count);
+            weeklyGR.setValue("total_revenue", w.total);
+            weeklyGR.update();
+            gs.info("✅ Updated Weekly Report: " + w.weekStart + " - " + w.weekEnd);
+        } else {
+            var newRec = new GlideRecord(WEEKLY_TABLE);
+            newRec.initialize();
+            newRec.setValue("week_start", w.weekStart);
+            newRec.setValue("week_end", w.weekEnd);
+            newRec.setValue("total_sales_count", w.count);
+            newRec.setValue("total_revenue", w.total);
+            newRec.insert();
+            gs.info("]]>🆕<![CDATA[ Created Weekly Report: " + w.weekStart + " - " + w.weekEnd);
+        }
+    }
+
+    gs.info("✅ Weekly Revenue Calculation Completed Successfully.");
+})();
+]]></script>
+        <sys_class_name>sysauto_script</sys_class_name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-06 10:49:02</sys_created_on>
+        <sys_id>2a49f96dc30932101d9cb7ddd4013115</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Weekly Report Generator for Manufacturing Company</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sysauto_script_2a49f96dc30932101d9cb7ddd4013115</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-19 04:14:32</sys_updated_on>
+        <time_zone>Asia/Kolkata</time_zone>
+        <upgrade_safe>false</upgrade_safe>
+    </sysauto_script>
+</record_update>

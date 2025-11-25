@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_transform_entry">
+    <sys_transform_entry action="INSERT_OR_UPDATE">
+        <choice_action>create</choice_action>
+        <coalesce>false</coalesce>
+        <coalesce_case_sensitive>false</coalesce_case_sensitive>
+        <coalesce_empty_fields>false</coalesce_empty_fields>
+        <date_format>yyyy-MM-dd HH:mm:ss</date_format>
+        <map display_value="Sales demo data">79e6452dc3c132101d9cb7ddd401314e</map>
+        <reference_value_field/>
+        <source_field>u_quantity</source_field>
+        <source_script><![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]></source_script>
+        <source_table>x_1733933_manufa_0_sales_demo_data</source_table>
+        <sys_class_name>sys_transform_entry</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-06 07:05:03</sys_created_on>
+        <sys_id>5807c52dc3c132101d9cb7ddd401317c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>u_quantity</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_transform_entry_5807c52dc3c132101d9cb7ddd401317c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-06 07:05:03</sys_updated_on>
+        <target_field>quantity</target_field>
+        <target_table>x_1733933_manufa_0_sales</target_table>
+        <use_source_script>false</use_source_script>
+    </sys_transform_entry>
+</record_update>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {  /* widget controller */  var c = this;};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.total-sales-widget {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.7) 0%, rgba(118, 75, 162, 0.7) 100%);
+  color: white;
+  padding: 30px 35px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  min-height: 160px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.total-sales-widget:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+.total-sales-widget::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 70%);
+  animation: pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 0.5; }
+  50% { transform: scale(1.1); opacity: 0.8; }
+}
+
+.total-sales-widget .widget-left {
+  flex: 1;
+  z-index: 1;
+}
+
+.total-sales-widget .widget-icon {
+  font-size: 4em;
+  z-index: 1;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.total-sales-widget h3 {
+  font-size: 1em;
+  font-weight: 600;
+  margin-bottom: 12px;
+  opacity: 0.95;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.total-sales-widget h1 {
+  font-size: 3.5em;
+  font-weight: 700;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.total-sales-widget .widget-footer {
+  font-size: 0.85em;
+  opacity: 0.85;
+  margin-top: 8px;
+  letter-spacing: 0.5px;
+}</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>my_sales_count</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {  }]]></link>
+        <name>My Sales Count</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+    var userID = gs.getUserID();
+    var gr = new GlideAggregate('x_1733933_manufa_0_sales');
+    gr.addQuery('sold_by', userID);
+    gr.addAggregate('COUNT');
+    gr.query();
+    
+    var totalSales = 0;
+    if (gr.next()) {
+        totalSales = gr.getAggregate('COUNT');
+    }
+    
+    data.totalSales = totalSales;
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-08 04:54:08</sys_created_on>
+        <sys_id>de3cb206c3c532101d9cb7ddd40131a9</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name>My Sales Count</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sp_widget_de3cb206c3c532101d9cb7ddd40131a9</sys_update_name>
+        <sys_updated_by>likith</sys_updated_by>
+        <sys_updated_on>2025-11-08 15:56:45</sys_updated_on>
+        <template><![CDATA[<div class="total-sales-widget">
+  <div class="widget-left">
+    <h3>Total Sales</h3>
+    <h1>{{data.totalSales}}</h1>
+    <div class="widget-footer">All Time</div>
+  </div>
+  <div class="widget-icon">]]>📊<![CDATA[</div>
+</div>]]></template>
+    </sp_widget>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>de3cb206c3c532101d9cb7ddd40131a9</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-08 04:54:08</sys_created_on>
+        <sys_id>123cf606c3c532101d9cb7ddd40131d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-08 04:54:08</sys_updated_on>
+        <table>sp_widget</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysevent_email_action">
+    <sysevent_email_action action="DELETE">
+        <action_insert>false</action_insert>
+        <action_update>false</action_update>
+        <active>true</active>
+        <advanced_condition/>
+        <affected_field_on_event/>
+        <category display_value="Uncategorized" name="Uncategorized">c97d83137f4432005f58108c3ffa917a</category>
+        <collection>x_1733933_manufa_0_weekly_financial_reports</collection>
+        <condition/>
+        <content_type>text/html</content_type>
+        <default_digest>false</default_digest>
+        <default_interval/>
+        <description>Sends email for manager </description>
+        <digest_from/>
+        <digest_html/>
+        <digest_reply_to/>
+        <digest_separator_html><![CDATA[<br><hr><br>]]></digest_separator_html>
+        <digest_separator_text><![CDATA[\n--------------------------------------------------------------------------------\n]]></digest_separator_text>
+        <digest_subject/>
+        <digest_template/>
+        <digest_text/>
+        <digest_type>single</digest_type>
+        <digestable>false</digestable>
+        <enable_dynamic_translation>false</enable_dynamic_translation>
+        <event_name/>
+        <event_parm_1>false</event_parm_1>
+        <event_parm_2>false</event_parm_2>
+        <exclude_delegates>false</exclude_delegates>
+        <force_delivery>false</force_delivery>
+        <from/>
+        <generation_type>triggered</generation_type>
+        <importance/>
+        <include_attachments>false</include_attachments>
+        <item>event.parm1</item>
+        <item_table/>
+        <mandatory>false</mandatory>
+        <message/>
+        <message_html><![CDATA[<p><span data-teams="true">Hello Fred</span><span data-teams="true">,</span></p>
+<p><span data-teams="true">Hope you're doing well!<br>Please find below the summary of the Weekly Revenue Report for the period <strong>Week Start</strong>: ${week_start} &ndash; <strong>Week End</strong>: ${week_end}.</span></p>
+<p>&nbsp;</p>
+<p><span data-teams="true"><strong>Total Sales Count:-</strong> Total Sales Count: ${total_sales_count}</span></p>
+<p><span data-teams="true"><strong>Total Revenue :-</strong> Total Revenue: ${total_revenue}</span></p>]]></message_html>
+        <message_list/>
+        <message_text/>
+        <name>Weekly Revenue Notifier</name>
+        <omit_watermark>false</omit_watermark>
+        <order>100</order>
+        <push_message_only>false</push_message_only>
+        <recipient_fields/>
+        <recipient_groups/>
+        <recipient_users/>
+        <reply_to/>
+        <send_self>false</send_self>
+        <sms_alternate/>
+        <style/>
+        <subject>This Weeks Revenuw</subject>
+        <subscribable>false</subscribable>
+        <sys_class_name>sysevent_email_action</sys_class_name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 10:38:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0be93937c3cd32101d9cb7ddd40131c7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Weekly Revenue Notifier</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sysevent_email_action_0be93937c3cd32101d9cb7ddd40131c7</sys_update_name>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 10:38:48</sys_updated_on>
+        <sys_version>2</sys_version>
+        <template/>
+        <type>email</type>
+        <weight>0</weight>
+    </sysevent_email_action>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</application>
+        <file_path/>
+        <instance_id>4ace896a2b1b5e14eafcfcd2ce91bf97</instance_id>
+        <instance_name>dev293373</instance_name>
+        <name>sysevent_email_action_0be93937c3cd32101d9cb7ddd40131c7</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sysevent_email_action"&gt;&lt;sysevent_email_action action="INSERT_OR_UPDATE"&gt;&lt;action_insert&gt;false&lt;/action_insert&gt;&lt;action_update&gt;false&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;advanced_condition/&gt;&lt;affected_field_on_event/&gt;&lt;category display_value="Uncategorized" name="Uncategorized"&gt;c97d83137f4432005f58108c3ffa917a&lt;/category&gt;&lt;collection&gt;x_1733933_manufa_0_weekly_financial_reports&lt;/collection&gt;&lt;condition/&gt;&lt;content_type&gt;text/html&lt;/content_type&gt;&lt;default_digest&gt;false&lt;/default_digest&gt;&lt;default_interval/&gt;&lt;description&gt;Sends email for manager &lt;/description&gt;&lt;digest_from/&gt;&lt;digest_html/&gt;&lt;digest_reply_to/&gt;&lt;digest_separator_html&gt;&lt;![CDATA[&lt;br&gt;&lt;hr&gt;&lt;br&gt;]]&gt;&lt;/digest_separator_html&gt;&lt;digest_separator_text&gt;&lt;![CDATA[\n--------------------------------------------------------------------------------\n]]&gt;&lt;/digest_separator_text&gt;&lt;digest_subject/&gt;&lt;digest_template/&gt;&lt;digest_text/&gt;&lt;digest_type&gt;single&lt;/digest_type&gt;&lt;digestable&gt;false&lt;/digestable&gt;&lt;enable_dynamic_translation&gt;false&lt;/enable_dynamic_translation&gt;&lt;event_name/&gt;&lt;event_parm_1&gt;false&lt;/event_parm_1&gt;&lt;event_parm_2&gt;false&lt;/event_parm_2&gt;&lt;exclude_delegates&gt;false&lt;/exclude_delegates&gt;&lt;force_delivery&gt;false&lt;/force_delivery&gt;&lt;from/&gt;&lt;generation_type&gt;triggered&lt;/generation_type&gt;&lt;importance/&gt;&lt;include_attachments&gt;false&lt;/include_attachments&gt;&lt;item&gt;event.parm1&lt;/item&gt;&lt;item_table/&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;message/&gt;&lt;message_html&gt;&lt;![CDATA[&lt;p&gt;&lt;span data-teams="true"&gt;Hello Fred&lt;/span&gt;&lt;span data-teams="true"&gt;,&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span data-teams="true"&gt;Hope you're doing well!&lt;br&gt;Please find below the summary of the Weekly Revenue Report for the period &lt;strong&gt;Week Start&lt;/strong&gt;: ${week_start} &amp;ndash; &lt;strong&gt;Week End&lt;/strong&gt;: ${week_end}.&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;&lt;span data-teams="true"&gt;&lt;strong&gt;Total Sales Count:-&lt;/strong&gt; Total Sales Count: ${total_sales_count}&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span data-teams="true"&gt;&lt;strong&gt;Total Revenue :-&lt;/strong&gt; Total Revenue: ${total_revenue}&lt;/span&gt;&lt;/p&gt;]]&gt;&lt;/message_html&gt;&lt;message_list/&gt;&lt;message_text/&gt;&lt;name&gt;Weekly Revenue Notifier&lt;/name&gt;&lt;omit_watermark&gt;false&lt;/omit_watermark&gt;&lt;order&gt;100&lt;/order&gt;&lt;push_message_only&gt;false&lt;/push_message_only&gt;&lt;recipient_fields/&gt;&lt;recipient_groups/&gt;&lt;recipient_users/&gt;&lt;reply_to/&gt;&lt;send_self&gt;false&lt;/send_self&gt;&lt;sms_alternate/&gt;&lt;style/&gt;&lt;subject&gt;This Weeks Revenuw&lt;/subject&gt;&lt;subscribable&gt;false&lt;/subscribable&gt;&lt;sys_class_name&gt;sysevent_email_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;tejas&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-13 10:38:48&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;0be93937c3cd32101d9cb7ddd40131c7&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Weekly Revenue Notifier&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0"&gt;ba4d2425c34132101d9cb7ddd40131ab&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Manufacturing Sales and Weekly Revenue"&gt;ba4d2425c34132101d9cb7ddd40131ab&lt;/sys_scope&gt;&lt;sys_update_name&gt;sysevent_email_action_0be93937c3cd32101d9cb7ddd40131c7&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;tejas&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-13 10:38:48&lt;/sys_updated_on&gt;&lt;sys_version&gt;2&lt;/sys_version&gt;&lt;template/&gt;&lt;type&gt;email&lt;/type&gt;&lt;weight&gt;0&lt;/weight&gt;&lt;/sysevent_email_action&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>445102608</payload_hash>
+        <record_name>Weekly Revenue Notifier</record_name>
+        <reverted_from/>
+        <source>9c640684c3d5b2101d9cb7ddd40131a3</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 10:38:49</sys_created_on>
+        <sys_id>081bbdb7c3cd32101d9cb7ddd40131ed</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_recorded_at>19a7ccbe7cc0000001</sys_recorded_at>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-14 05:58:00</sys_updated_on>
+        <type>Notification</type>
+        <update_guid>4c1bbdb78ccd321094808326cba97aec</update_guid>
+        <update_guid_history>4c1bbdb78ccd321094808326cba97aec:445102608</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-13 10:48:03</sys_created_on>
+        <sys_db_object display_value="" name="sysevent_email_action">sysevent_email_action</sys_db_object>
+        <sys_id>6c49fb3055b340c790cd19c525c23979</sys_id>
+        <sys_metadata>0be93937c3cd32101d9cb7ddd40131c7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Weekly Revenue Notifier</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_parent display_value="Weekly Financial Reports">1b88b865c38132101d9cb7ddd40131bb</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_scope_delete display_value="">109e77d9a5cd48089e55f324d2f94721</sys_scope_delete>
+        <sys_update_name>sysevent_email_action_0be93937c3cd32101d9cb7ddd40131c7</sys_update_name>
+        <sys_update_version display_value="sysevent_email_action_0be93937c3cd32101d9cb7ddd40131c7">081bbdb7c3cd32101d9cb7ddd40131ed</sys_update_version>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-13 10:48:03</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

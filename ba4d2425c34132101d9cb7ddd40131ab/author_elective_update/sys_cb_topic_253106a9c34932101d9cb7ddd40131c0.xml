@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic">
+    <sys_cb_topic action="DELETE">
+        <applicability/>
+        <applicability_mode>query</applicability_mode>
+        <autopilot_topic>false</autopilot_topic>
+        <category/>
+        <channels/>
+        <connect_queue/>
+        <context_profiles/>
+        <description>This topic allows users to view their sales summary and total revenue for today, this week, or custom dates. It retrieves data from the Sales and Weekly Financial Reports tables.
+</description>
+        <dialog_acts_enabled>false</dialog_acts_enabled>
+        <expose_on_palette>false</expose_on_palette>
+        <flexible_conversation_switching>false</flexible_conversation_switching>
+        <foundational>false</foundational>
+        <graph>{
+  "graph_api_version": "1.0.82",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "c49ad3b54b3a4e0f8c3bd5d59ee664d5": {
+          "id": "c49ad3b54b3a4e0f8c3bd5d59ee664d5",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "5b0275610b5b4d26ad21ee042aba38e6": {
+          "id": "5b0275610b5b4d26ad21ee042aba38e6",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "e9c215c378f147598169f1ab7497d0d1": {
+          "id": "e9c215c378f147598169f1ab7497d0d1",
+          "stepType": "TextOutput",
+          "name": "Welcome Message",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Hi — I can show your sales summary. Do you want Today, This week, or Custom dates?"
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "7fe0946e3ff54eb4bb90df1b6ef378df"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "1ac5415a20e24c70a53f697f6362596f": {
+          "name": "Task Type",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please choose one of the options below:"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "variableId": "41db53c3796a41fdac30bbd3d94f2d65",
+          "detailDescription": "",
+          "id": "1ac5415a20e24c70a53f697f6362596f",
+          "stepType": "ChoicePrompt",
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false
+        }
+      },
+      "edges": [
+        {
+          "id": "44a700ab5f1d426fbc63d620e2dce62e",
+          "edgeType": "Edge",
+          "source": "c49ad3b54b3a4e0f8c3bd5d59ee664d5",
+          "target": "e9c215c378f147598169f1ab7497d0d1",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "84c4633bc0104141bcf1a99bd9411141",
+          "edgeType": "Edge",
+          "source": "e9c215c378f147598169f1ab7497d0d1",
+          "target": "1ac5415a20e24c70a53f697f6362596f",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "ba50aa067b3f4bcd9fe604d9981afe51",
+          "edgeType": "Edge",
+          "source": "1ac5415a20e24c70a53f697f6362596f",
+          "target": "5b0275610b5b4d26ad21ee042aba38e6",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "41db53c3796a41fdac30bbd3d94f2d65": {
+      "id": "41db53c3796a41fdac30bbd3d94f2d65",
+      "name": "task_type",
+      "label": "Task Type",
+      "varType": "choice",
+      "choices": [
+        {
+          "label": "Today",
+          "value": "Today"
+        },
+        {
+          "label": "This week",
+          "value": "This week"
+        },
+        {
+          "label": "Custom dates",
+          "value": "Custom dates",
+          "checked": true,
+          "meta": {}
+        },
+        {
+          "label": "Exit",
+          "value": "Exit",
+          "checked": true,
+          "meta": {}
+        }
+      ],
+      "category": "vaInputs",
+      "nodeId": "1ac5415a20e24c70a53f697f6362596f",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <key_phrases>check_my_sales</key_phrases>
+        <library>false</library>
+        <live_agent>false</live_agent>
+        <model_type>nlu_keyword</model_type>
+        <modify_confirmation_enabled>false</modify_confirmation_enabled>
+        <name>check_my_sales</name>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider/>
+        <palette_label/>
+        <roles>x_1733933_manufa_0.user,x_1733933_manufa_0.admin</roles>
+        <root_topic_id/>
+        <secure_custom_input_control>false</secure_custom_input_control>
+        <source_topic_id/>
+        <sys_class_name>sys_cb_topic</sys_class_name>
+        <sys_created_by>likith</sys_created_by>
+        <sys_created_on>2025-11-06 11:19:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>253106a9c34932101d9cb7ddd40131c0</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>check_my_sales</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_cb_topic_253106a9c34932101d9cb7ddd40131c0</sys_update_name>
+        <sys_updated_by>likith</sys_updated_by>
+        <sys_updated_on>2025-11-06 11:31:15</sys_updated_on>
+        <title>Check My Sales</title>
+        <triggerable_by_notification>false</triggerable_by_notification>
+        <type>STANDARD</type>
+    </sys_cb_topic>
+    <sys_translated_text action="DELETE" query="documentkey=253106a9c34932101d9cb7ddd40131c0"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</application>
+        <file_path/>
+        <instance_id>4ace896a2b1b5e14eafcfcd2ce91bf97</instance_id>
+        <instance_name>dev293373</instance_name>
+        <name>sys_cb_topic_253106a9c34932101d9cb7ddd40131c0</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic"><sys_cb_topic action="INSERT_OR_UPDATE"><applicability/><applicability_mode>query</applicability_mode><autopilot_topic>false</autopilot_topic><category/><channels/><connect_queue/><context_profiles/><description>This topic allows users to view their sales summary and total revenue for today, this week, or custom dates. It retrieves data from the Sales and Weekly Financial Reports tables.
+</description><dialog_acts_enabled>false</dialog_acts_enabled><expose_on_palette>false</expose_on_palette><flexible_conversation_switching>false</flexible_conversation_switching><foundational>false</foundational><graph>{
+  "graph_api_version": "1.0.82",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "c49ad3b54b3a4e0f8c3bd5d59ee664d5": {
+          "id": "c49ad3b54b3a4e0f8c3bd5d59ee664d5",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "5b0275610b5b4d26ad21ee042aba38e6": {
+          "id": "5b0275610b5b4d26ad21ee042aba38e6",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "e9c215c378f147598169f1ab7497d0d1": {
+          "id": "e9c215c378f147598169f1ab7497d0d1",
+          "stepType": "TextOutput",
+          "name": "Welcome Message",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Hi — I can show your sales summary. Do you want Today, This week, or Custom dates?"
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "7fe0946e3ff54eb4bb90df1b6ef378df"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "1ac5415a20e24c70a53f697f6362596f": {
+          "name": "Task Type",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please choose one of the options below:"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "variableId": "41db53c3796a41fdac30bbd3d94f2d65",
+          "detailDescription": "",
+          "id": "1ac5415a20e24c70a53f697f6362596f",
+          "stepType": "ChoicePrompt",
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false
+        }
+      },
+      "edges": [
+        {
+          "id": "44a700ab5f1d426fbc63d620e2dce62e",
+          "edgeType": "Edge",
+          "source": "c49ad3b54b3a4e0f8c3bd5d59ee664d5",
+          "target": "e9c215c378f147598169f1ab7497d0d1",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "84c4633bc0104141bcf1a99bd9411141",
+          "edgeType": "Edge",
+          "source": "e9c215c378f147598169f1ab7497d0d1",
+          "target": "1ac5415a20e24c70a53f697f6362596f",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "ba50aa067b3f4bcd9fe604d9981afe51",
+          "edgeType": "Edge",
+          "source": "1ac5415a20e24c70a53f697f6362596f",
+          "target": "5b0275610b5b4d26ad21ee042aba38e6",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "41db53c3796a41fdac30bbd3d94f2d65": {
+      "id": "41db53c3796a41fdac30bbd3d94f2d65",
+      "name": "task_type",
+      "label": "Task Type",
+      "varType": "choice",
+      "choices": [
+        {
+          "label": "Today",
+          "value": "Today"
+        },
+        {
+          "label": "This week",
+          "value": "This week"
+        },
+        {
+          "label": "Custom dates",
+          "value": "Custom dates",
+          "checked": true,
+          "meta": {}
+        },
+        {
+          "label": "Exit",
+          "value": "Exit",
+          "checked": true,
+          "meta": {}
+        }
+      ],
+      "category": "vaInputs",
+      "nodeId": "1ac5415a20e24c70a53f697f6362596f",
+      "isHidden": false
+    }
+  }
+}</graph><key_phrases>check_my_sales</key_phrases><library>false</library><live_agent>false</live_agent><model_type>nlu_keyword</model_type><modify_confirmation_enabled>false</modify_confirmation_enabled><name>check_my_sales</name><nlu_intent/><nlu_intent_label/><nlu_model/><nlu_model_label/><nlu_provider/><palette_label/><roles>x_1733933_manufa_0.user,x_1733933_manufa_0.admin</roles><root_topic_id/><secure_custom_input_control>false</secure_custom_input_control><source_topic_id/><sys_class_name>sys_cb_topic</sys_class_name><sys_created_by>likith</sys_created_by><sys_created_on>2025-11-06 11:19:21</sys_created_on><sys_domain>global</sys_domain><sys_id>253106a9c34932101d9cb7ddd40131c0</sys_id><sys_mod_count>2</sys_mod_count><sys_name>check_my_sales</sys_name><sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package><sys_policy/><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_update_name>sys_cb_topic_253106a9c34932101d9cb7ddd40131c0</sys_update_name><sys_updated_by>likith</sys_updated_by><sys_updated_on>2025-11-06 11:31:15</sys_updated_on><title>Check My Sales</title><triggerable_by_notification>false</triggerable_by_notification><type>STANDARD</type></sys_cb_topic><sys_translated_text action="delete_multiple" query="documentkey=253106a9c34932101d9cb7ddd40131c0"/></record_update>]]></payload>
+        <payload_hash>-1794597739</payload_hash>
+        <record_name>check_my_sales</record_name>
+        <reverted_from/>
+        <source>9c640684c3d5b2101d9cb7ddd40131a3</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>likith</sys_created_by>
+        <sys_created_on>2025-11-06 11:31:15</sys_created_on>
+        <sys_id>33e346adc34932101d9cb7ddd40131f7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_recorded_at>19a58ef64dc0000001</sys_recorded_at>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-14 05:58:08</sys_updated_on>
+        <type>Topic</type>
+        <update_guid>37e346ad8d493210ee4c77b2e14393f6</update_guid>
+        <update_guid_history>37e346ad8d493210ee4c77b2e14393f6:-1794597739,5b83c6a5d4493210a77cb523d23553db:-408283078,a13106a95f49321092eb1ce5b5bd35c2:911999130</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>likith</sys_created_by>
+        <sys_created_on>2025-11-06 11:45:10</sys_created_on>
+        <sys_db_object display_value="" name="sys_cb_topic">sys_cb_topic</sys_db_object>
+        <sys_id>94eb07262dfe4341b1fc3d5f2ef4a6d1</sys_id>
+        <sys_metadata>253106a9c34932101d9cb7ddd40131c0</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>check_my_sales</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_scope_delete display_value="">109e77d9a5cd48089e55f324d2f94721</sys_scope_delete>
+        <sys_update_name>sys_cb_topic_253106a9c34932101d9cb7ddd40131c0</sys_update_name>
+        <sys_update_version display_value="sys_cb_topic_253106a9c34932101d9cb7ddd40131c0">33e346adc34932101d9cb7ddd40131f7</sys_update_version>
+        <sys_updated_by>likith</sys_updated_by>
+        <sys_updated_on>2025-11-06 11:45:10</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

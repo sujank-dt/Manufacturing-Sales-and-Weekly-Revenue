@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">3522477dc309b2101d9cb7ddd401319c</canvas>
+        <component display_value="Rich text">2d56f06d55f46bbd4e79b5e624beb940</component>
+        <component_props>{"html":"&lt;p&gt;Virtual Agent&lt;/p&gt;","bareBorder":false}</component_props>
+        <h>13</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-10 05:55:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bc7d5576c30d32101d9cb7ddd40131f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>par_dashboard_widget_bc7d5576c30d32101d9cb7ddd40131f7</sys_update_name>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-10 05:55:31</sys_updated_on>
+        <visualization/>
+        <w>13</w>
+        <widget_props/>
+        <x>0</x>
+        <y>27</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</application>
+        <file_path/>
+        <instance_id>4ace896a2b1b5e14eafcfcd2ce91bf97</instance_id>
+        <instance_name>dev293373</instance_name>
+        <name>par_dashboard_widget_bc7d5576c30d32101d9cb7ddd40131f7</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">3522477dc309b2101d9cb7ddd401319c</canvas><component display_value="Rich text">2d56f06d55f46bbd4e79b5e624beb940</component><component_props>{"html":"&lt;p&gt;Virtual Agent&lt;/p&gt;","bareBorder":false}</component_props><h>13</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>tejas</sys_created_by><sys_created_on>2025-11-10 05:55:31</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>bc7d5576c30d32101d9cb7ddd40131f7</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package><sys_policy/><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_update_name>par_dashboard_widget_bc7d5576c30d32101d9cb7ddd40131f7</sys_update_name><sys_updated_by>tejas</sys_updated_by><sys_updated_on>2025-11-10 05:55:31</sys_updated_on><visualization/><w>13</w><widget_props/><x>0</x><y>27</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>1832083975</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>9c640684c3d5b2101d9cb7ddd40131a3</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-10 05:55:31</sys_created_on>
+        <sys_id>307d5576c30d32101d9cb7ddd40131fb</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_recorded_at>19a6c5574bc0000001</sys_recorded_at>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-14 05:58:00</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>347d5576e70d32103c0a8123521d49fa</update_guid>
+        <update_guid_history>347d5576e70d32103c0a8123521d49fa:1832083975</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">efa06f1bc38d72101d9cb7ddd4013127</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tejas</sys_created_by>
+        <sys_created_on>2025-11-12 04:45:50</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>6cbf005d5f7d4426b736cdbdfbb4c0f9</sys_id>
+        <sys_metadata>bc7d5576c30d32101d9cb7ddd40131f7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_scope_delete display_value="">109e77d9a5cd48089e55f324d2f94721</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_bc7d5576c30d32101d9cb7ddd40131f7</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_bc7d5576c30d32101d9cb7ddd40131f7">307d5576c30d32101d9cb7ddd40131fb</sys_update_version>
+        <sys_updated_by>tejas</sys_updated_by>
+        <sys_updated_on>2025-11-12 04:45:50</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

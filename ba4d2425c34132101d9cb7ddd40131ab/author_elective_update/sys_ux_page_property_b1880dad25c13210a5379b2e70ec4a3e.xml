@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description>Ribbon Config ID</description>
+        <name>ribbonConfigId</name>
+        <page display_value="">31880dadcec1321008f8e5435c79df4d</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-06 07:11:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>b1880dad25c13210a5379b2e70ec4a3e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ribbonConfigId</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sys_ux_page_property_b1880dad25c13210a5379b2e70ec4a3e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-06 07:11:44</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_1733933_manufa_0.31880dadcec1321008f8e5435c79df4d.root.ribbonConfigId</unique_name>
+        <value>39880dad79c13210d5485d0223c5223e</value>
+    </sys_ux_page_property>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</application>
+        <file_path/>
+        <instance_id>4ace896a2b1b5e14eafcfcd2ce91bf97</instance_id>
+        <instance_name>dev293373</instance_name>
+        <name>sys_ux_page_property_b1880dad25c13210a5379b2e70ec4a3e</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description>Ribbon Config ID</description><name>ribbonConfigId</name><page display_value="">31880dadcec1321008f8e5435c79df4d</page><required_translations/><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-06 07:11:44</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>b1880dad25c13210a5379b2e70ec4a3e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>ribbonConfigId</sys_name><sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package><sys_policy/><sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope><sys_update_name>sys_ux_page_property_b1880dad25c13210a5379b2e70ec4a3e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-06 07:11:44</sys_updated_on><type>string</type><unique_name>x_1733933_manufa_0.31880dadcec1321008f8e5435c79df4d.root.ribbonConfigId</unique_name><value>39880dad79c13210d5485d0223c5223e</value></sys_ux_page_property></record_update>]]></payload>
+        <payload_hash>-1354104056</payload_hash>
+        <record_name>ribbonConfigId</record_name>
+        <reverted_from/>
+        <source>2965b530c30032101d9cb7ddd40131f4</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-09-15 09:29:30</sys_created_on>
+        <sys_id>97f287fdc309b2101d9cb7ddd40131a1</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>1994cb53c900000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>UX Page Property</type>
+        <update_guid>57f287fd5109b2104271b5c9ca7cb6a1</update_guid>
+        <update_guid_history>57f287fd5109b2104271b5c9ca7cb6a1:-1354104056</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-07 10:45:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>d6ae6e39ff124f9cadad28f2a49ad964</sys_id>
+        <sys_metadata>b1880dad25c13210a5379b2e70ec4a3e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ribbonConfigId</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_scope_delete display_value="">109e77d9a5cd48089e55f324d2f94721</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_b1880dad25c13210a5379b2e70ec4a3e</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_b1880dad25c13210a5379b2e70ec4a3e">97f287fdc309b2101d9cb7ddd40131a1</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-07 10:45:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

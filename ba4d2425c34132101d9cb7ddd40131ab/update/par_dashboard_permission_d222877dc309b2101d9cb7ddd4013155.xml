@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="INSERT_OR_UPDATE">
+        <can_read>true</can_read>
+        <can_share>false</can_share>
+        <can_write>false</can_write>
+        <dashboard display_value="User Workspace">7922477dc309b2101d9cb7ddd401318a</dashboard>
+        <group/>
+        <owner>false</owner>
+        <role display_value="x_1733933_manufa_0.admin" name="x_1733933_manufa_0.admin">c74d6425c34132101d9cb7ddd401310d</role>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-07 10:41:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d222877dc309b2101d9cb7ddd4013155</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>7922477dc309b2101d9cb7ddd401318a</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>par_dashboard_permission_d222877dc309b2101d9cb7ddd4013155</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-07 10:41:36</sys_updated_on>
+        <user/>
+    </par_dashboard_permission>
+</record_update>

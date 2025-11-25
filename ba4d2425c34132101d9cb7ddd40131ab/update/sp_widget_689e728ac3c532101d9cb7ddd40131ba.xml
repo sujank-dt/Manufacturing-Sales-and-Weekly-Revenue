@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {  /* widget controller */  var c = this;};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.weekly-sales-widget {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, rgba(17, 153, 142, 0.7) 0%, rgba(56, 239, 125, 0.7) 100%);
+  color: white;
+  padding: 30px 35px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  min-height: 160px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.weekly-sales-widget:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+.weekly-sales-widget::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+  animation: shine 3s ease-in-out infinite;
+}
+
+@keyframes shine {
+  0% { left: -100%; }
+  50%, 100% { left: 100%; }
+}
+
+.weekly-sales-widget .widget-left {
+  flex: 1;
+  z-index: 1;
+}
+
+.weekly-sales-widget .widget-icon {
+  font-size: 4em;
+  z-index: 1;
+  animation: slideIn 1s ease-out;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(-30px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.weekly-sales-widget h3 {
+  font-size: 1em;
+  font-weight: 600;
+  margin-bottom: 12px;
+  opacity: 0.95;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.weekly-sales-widget h1 {
+  font-size: 3.5em;
+  font-weight: 700;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.weekly-sales-widget .widget-footer {
+  font-size: 0.85em;
+  opacity: 0.85;
+  margin-top: 8px;
+  letter-spacing: 0.5px;
+}</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>weekly_sales_count</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {  }]]></link>
+        <name>Weekly Sales Count</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+    var userID = gs.getUserID();
+    var today = new GlideDateTime();
+    
+    // Get start of the current week (Monday)
+    var startOfWeek = new GlideDateTime();
+    startOfWeek.setDisplayValue(gs.beginningOfThisWeek());
+    
+    // Get end of current week (Sunday)
+    var endOfWeek = new GlideDateTime();
+    endOfWeek.setDisplayValue(gs.endOfThisWeek());
+
+    var gr = new GlideAggregate('x_1733933_manufa_0_sales');
+    gr.addQuery('sold_by', userID);
+    gr.addQuery('sale_date', '>=', startOfWeek);
+    gr.addQuery('sale_date', '<=', endOfWeek);
+    gr.addAggregate('COUNT');
+    gr.query();
+
+    var weeklySales = 0;
+    if (gr.next()) {
+        weeklySales = gr.getAggregate('COUNT');
+    }
+
+    data.weeklySales = weeklySales;
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-08 05:04:23</sys_created_on>
+        <sys_id>689e728ac3c532101d9cb7ddd40131ba</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Weekly Sales Count</sys_name>
+        <sys_package display_value="Manufacturing Sales and Weekly Revenue" source="x_1733933_manufa_0">ba4d2425c34132101d9cb7ddd40131ab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Manufacturing Sales and Weekly Revenue">ba4d2425c34132101d9cb7ddd40131ab</sys_scope>
+        <sys_update_name>sp_widget_689e728ac3c532101d9cb7ddd40131ba</sys_update_name>
+        <sys_updated_by>likith</sys_updated_by>
+        <sys_updated_on>2025-11-08 15:57:27</sys_updated_on>
+        <template><![CDATA[<div class="weekly-sales-widget">
+  <div class="widget-left">
+    <h3>This Week's Sales</h3>
+    <h1>{{data.weeklySales}}</h1>
+    <div class="widget-footer">Last 7 Days</div>
+  </div>
+  <div class="widget-icon">]]>📈<![CDATA[</div>
+</div>]]></template>
+    </sp_widget>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>689e728ac3c532101d9cb7ddd40131ba</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-08 05:04:23</sys_created_on>
+        <sys_id>a49e728ac3c532101d9cb7ddd40131bd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-08 05:04:23</sys_updated_on>
+        <table>sp_widget</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>
